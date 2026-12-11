@@ -1,0 +1,90 @@
+# Opdaterer ventelistestatus 2× dagligt og udgiver siden på GitHub Pages.
+# Ingen hemmeligheder eller API-nøgler: kun GITHUB_TOKEN, som GitHub selv leverer.
+name: Opdater og udgiv
+
+on:
+  schedule:
+    - cron: "17 4 * * *"    # ca. kl. 05.17 / 06.17 dansk tid
+    - cron: "17 15 * * *"   # ca. kl. 16.17 / 17.17 dansk tid
+  workflow_dispatch:
+    inputs:
+      full:
+        description: "Kør også collect + match (Andelsbasen)"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths: ["pipeline/**", "web/template.html", "data/overrides.json", "tests/**", "run.py"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: opdater
+  cancel-in-progress: false
+
+jobs:
+  opdater:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Installér afhængigheder
+        run: pip install -r requirements.txt
+
+      # Gemte sider (med hentedato) genbruges mellem kørsler; kun sider ældre end 10 t hentes igen.
+      - uses: actions/cache@v4
+        with:
+          path: data/cache
+          key: sidecache-${{ github.run_id }}
+          restore-keys: sidecache-
+
+      - name: Unit-tests (statusregler)
+        run: python run.py --test
+
+      - name: Opdatér data (read → validate → build; collect + match ugentligt)
+        if: github.event_name != 'push'
+        run: python run.py --update ${{ inputs.full && '--full' || '' }}
+
+      - name: Byg siden (uden netværk) ved kodeændringer
+        if: github.event_name == 'push'
+        run: python run.py --step build
+
+      - name: Browsertest af siden
+        run: |
+          pip install playwright==1.*
+          python -m playwright install --with-deps chromium
+          python tests/test_web.py
+
+      - name: Gem opdaterede data i repoet
+        run: |
+          git config user.name "andelsbolig-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/recs.json data/validated.json data/foreninger.json data/candidates.json \
+                  data/read/reads.json data/review_queue.json data/update_state.json web/index.html web/andelsforeninger.kml
+          git diff --cached --quiet || git commit -m "Automatisk opdatering $(TZ=Europe/Copenhagen date '+%Y-%m-%d %H:%M')"
+          git push
+
+      - name: Saml filerne til hjemmesiden
+        run: mkdir -p _site && cp web/index.html web/andelsforeninger.kml _site/
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  udgiv:
+    needs: opdater
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4

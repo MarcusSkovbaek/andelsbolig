@@ -1,0 +1,75 @@
+{
+ "runde": 1,
+ "dato": "2026-12-10",
+ "note": "Validatorens (Opus) opgørelse af runde 1. Reviewernes enkeltfiler blev ved en fejl overskrevet af inputfilerne (samme filnavn); opgørelsen her blev lavet fra outputfilerne, før de blev overskrevet.",
+ "stikproever": 161,
+ "enige_status_og_acc": 152,
+ "enighed_pct": 94.4,
+ "enige_status": 153,
+ "status_enighed_pct": 95.0,
+ "uenigheder": [
+  {
+   "id": 181,
+   "pipeline": "open/indstilling",
+   "reviewer": "nv",
+   "validator": "reviewer har ret – Waitly-slug '2016-ab-den-kongelige-familie' har tal, navnet ikke har (SPEC: præcist inkl. tal)",
+   "regel_rettet": "slug-tal skal passe"
+  },
+  {
+   "id": 206,
+   "pipeline": "open/alle",
+   "reviewer": "closed/indstilling",
+   "validator": "egen side ls.probo.dk (oplyst på Waitly-siden, præcist navn) siger lukket; Waitly-knap aktiv → konflikt",
+   "regel_rettet": "hjemmeside oplyst på tilknyttet Waitly-side + præcist navn tilknyttes"
+  },
+  {
+   "id": 160,
+   "pipeline": "open",
+   "reviewer": "nv",
+   "validator": "pipelinen har ret – stikprøvens cache-tekst var tom pga. cache-nøgle (skråstreg); siden siger 'Ventelisten er åben'",
+   "regel_rettet": "stikprøve-script finder cache-varianter"
+  },
+  {
+   "id": 150,
+   "pipeline": "open/indstilling",
+   "reviewer": "open/alle",
+   "validator": "pipelinen har ret – udtrykkelig sætning: 'Du skal i stedet indstilles af en andelshaver, for at blive opskrevet på den eksterne venteliste.'",
+   "regel_rettet": null
+  },
+  {
+   "id": 89,
+   "pipeline": "nv/indstilling",
+   "reviewer": "open/indstilling",
+   "validator": "reviewer har ret – SPEC regel 2: åben også for indstillede",
+   "regel_rettet": "opskrivningsprocedure ved indstilling → open, acc indstilling"
+  },
+  {
+   "id": 123,
+   "pipeline": "nv/indstilling",
+   "reviewer": "open/indstilling",
+   "validator": "som 89",
+   "regel_rettet": "som 89"
+  },
+  {
+   "id": 143,
+   "pipeline": "open",
+   "reviewer": "nv",
+   "validator": "pipelinen har ret – stikprøvens cache-tekst var tom pga. cache-nøgle; siden siger 'kun ... i december måned', aflæst 10.12.",
+   "regel_rettet": "stikprøve-script"
+  },
+  {
+   "id": 93,
+   "pipeline": "open",
+   "reviewer": "nv",
+   "validator": "reviewer har ret – navnets tilføjelse (Irlandsvej) står ikke på Waitly-siden, som lister andre gader",
+   "regel_rettet": "parentes-gadenavn skal stå på siden"
+  },
+  {
+   "id": 127,
+   "pipeline": "open",
+   "reviewer": "closed",
+   "validator": "delvist – egen side siger 'Ekstern – for nuværende lukket' men har også aktiv signup-knap til ekstern liste; Waitly-knap aktiv → modstridende → nv",
+   "regel_rettet": "lukket-overskrift 'Ekstern – for nuværende lukket' fanges"
+  }
+ ]
+}

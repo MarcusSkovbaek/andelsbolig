@@ -1,0 +1,192 @@
+[
+ {
+  "id": "F01",
+  "område": "kode",
+  "alvor": "høj",
+  "fil": "pipeline/common.py",
+  "linje": 177,
+  "fund": "requests følger omdirigeringer automatisk. Hentning af en omdirigeret URL på en anden vært sker, før værten tjekkes mod BLOCKED_HOSTS (linje 180), og uden robots.txt-tjek og uden 1 req/s-regulering for den nye vært. app.waitly.dk kan derfor blive hentet, hvis en side omdirigerer dertil, selv om fejlen bagefter registreres.",
+  "eksempel": "Lokal test: server A på 127.0.0.1:8101 svarer 302 til 127.0.0.1:8102/signup/x. Med BLOCKED_HOSTS={'127.0.0.1:8102'} gav common.fetch('http://127.0.0.1:8101/start') fejlen 'omdirigeret til app.waitly.dk – ikke hentet', men server B modtog GET /signup/x og ingen /robots.txt.",
+  "forslag": "Brug allow_redirects=False og følg omdirigeringer manuelt (maks. 5). Kør robots_ok, BLOCKED_HOSTS og _wait for hver ny vært, før næste anmodning sendes."
+ },
+ {
+  "id": "F02",
+  "område": "kode",
+  "alvor": "høj",
+  "fil": "pipeline/classify.py",
+  "linje": 276,
+  "fund": "Tilknytningsregel C bruger delstreng-match uden ordgrænse (core in hay). Foreningen 'A/B Strand' knyttes dermed til domænet abstrandbo.dk. Det er netop den kendte fejl 'Strandbo fik A/B Strand', men omvendt, og den er ikke dækket af test.",
+  "eksempel": "affiliation({'n':'A/B Strand','ad':'Strandvejen 5','a':'Østerbro'}, {'url':'https://abstrandbo.dk/venteliste','addresses':[]}) giver ok=True, rule='C'. Samme for 'A/B Jæger' mod abjaegerbo.dk.",
+  "forslag": "Kræv at domæne-labelen efter fjernelse af præfiks (ab/abf/af) og bindestreger er lig med foreningens kernenavn, eller at kernenavnet afgrænses af bindestreg eller ende. Tilføj test med Strand/Strandbo og Jæger/Jægerbo."
+ },
+ {
+  "id": "F03",
+  "område": "kode",
+  "alvor": "høj",
+  "fil": "pipeline/classify.py",
+  "linje": 40,
+  "fund": "CLOSED_RX[1] ('lukket for tilmelding/opskrivning') har ingen negationsvagt. 'Ikke lukket for tilmelding' giver status closed. Reglen siger, at siden udtrykkeligt skal skrive, at listen er lukket.",
+  "eksempel": "status_of({'ok':True,'sentences':['Ventelisten er ikke lukket for tilmelding.'],'buttons':[]},'2026-12-10') giver s='closed', rule='lukket-tekst'. Samme for 'Der er ikke lukket for tilmelding.'",
+  "forslag": "Afvis match, hvis 'ikke', 'aldrig' eller 'ikke længere' står lige før eller i 3 ord før matchet. Hvis negeret, så behandl som nv. Tilføj test."
+ },
+ {
+  "id": "F04",
+  "område": "kode",
+  "alvor": "høj",
+  "fil": "pipeline/classify.py",
+  "linje": 49,
+  "fund": "OPEN_RX[1] ('åben for opskrivning/tilmelding') har ingen negationsvagt, og CLOSED_RX[5] dækker kun ordet 'venteliste', ikke 'listen/opskrivningen'. 'Listen er ikke åben for opskrivning' giver derfor open (falsk åben).",
+  "eksempel": "status_of({'ok':True,'sentences':['Listen er ikke åben for opskrivning.'],'buttons':[]},'2026-12-10') giver s='open', rule='åben-tekst'. Samme for 'Opskrivningen er ikke åben for tilmelding'. (Med ordet 'Ventelisten' giver den korrekt closed.)",
+  "forslag": "Tilføj negationsvagt (ikke/ej/aldrig inden for 3 ord før 'åben') til alle OPEN_RX, og udvid CLOSED_RX[5] til _LIST. Tilføj test."
+ },
+ {
+  "id": "F05",
+  "område": "kode",
+  "alvor": "middel",
+  "fil": "pipeline/classify.py",
+  "linje": 311,
+  "fund": "_period_ok tolker to måneder som et interval a<=m<=b. 'kun i december og januar' bliver 1..12 (åben hele året), og 'kun i marts og juni' bliver åben i april og maj. Måneder, der er nævnt med 'og/eller', er enkeltmåneder, ikke et interval (kun '-' eller '–' er interval, og det kan løbe over årsskiftet). LIMITED_RX kaster desuden separatoren væk.",
+  "eksempel": "Citat 'Opskrivning er kun mulig i december og januar.' med vdate 2026-07-10 giver open (tidsbegrænset-i-perioden). 'kun mulig i marts og juni' med vdate 2026-04-10 giver open.",
+  "forslag": "Gem separatoren i LIMITED_RX. 'og/eller' skal give mængden {a,b}. '-/–' skal give interval med wrap-around, når a>b. Tilføj test."
+ },
+ {
+  "id": "F06",
+  "område": "kode",
+  "alvor": "middel",
+  "fil": "pipeline/classify.py",
+  "linje": 148,
+  "fund": "host_of() returnerer netloc inkl. port. NEVER_SOURCE-tjekket (linje 205) og 'app.waitly.dk'-tjekket sammenligner med h==, så 'ventelistevalg.dk:8080' eller 'app.waitly.dk:443' slipper igennem. Det samme gælder BLOCKED_HOSTS i common.py:128/169 og read.py:331 (netloc med port) i forhold til forbuddet mod at hente app.waitly.dk.",
+  "eksempel": "affiliation({'n':'A/B Test','ad':'Testvej 5','a':'Nørrebro'}, {'url':'https://ventelistevalg.dk:8080/x','addresses':['Testvej 5, 2200 København N']}) giver ok=True, rule='A'. common.robots_ok-logikken ('app.waitly.dk:443' in BLOCKED_HOSTS) giver False, dvs. ikke blokeret.",
+  "forslag": "Brug urlparse(url).hostname (uden port, med små bogstaver) i host_of, robots_ok, fetch og read.run. Normalisér også en evt. afsluttende '.' i værtsnavnet."
+ },
+ {
+  "id": "F07",
+  "område": "kode",
+  "alvor": "middel",
+  "fil": "pipeline/classify.py",
+  "linje": 174,
+  "fund": "name_key() fjerner parenteser, så to foreninger med forskellige parentes-adresser får samme nøgle og deler samme Waitly-side via regel B (der omgår husnummer-konflikt, linje 289). Én samlesiden 'A/B Sundbyvester' giver begge foreninger status open og samme signup-link, selv om siden ikke kan knyttes til en bestemt af dem.",
+  "eksempel": "data/validated.json: id 92 'A/B Sundbyvester (Gyldenlakvej)' og id 93 '(Irlandsvej)' er begge open via waitly.eu/da/foreninger/2300-koebenhavn-s/a-b-sundbyvester (regel B). Siden viser kontaktadressen 'Sundbyvester Plads 6'.",
+  "forslag": "Hvis Waitly-navnet matcher flere foreninger, så markér som tvetydig (nv eller manuel afgørelse i overrides.json), eller kræv at parentes-delen også matcher sidens adresse. Test at en Waitly-side ikke tildeles flere end én forening uden manuel godkendelse."
+ },
+ {
+  "id": "F08",
+  "område": "kode",
+  "alvor": "middel",
+  "fil": "pipeline/build.py",
+  "linje": 144,
+  "fund": "wait_years() udleder ventetid af ethvert tal i teksten, uden at kræve at tallet står sammen med år/måned (SPEC: kun hvis siden angiver tal + år/måned). 'Ca. 2 salg årligt (ingen ventetid oplyst)' bliver [2,2] år, '12 måneder pr. opskrivning' bliver 1 år. '1 år 6 måneder' regnes som [1,6] år.",
+  "eksempel": "recs.json id 62: wait='Ca. 2 salg årligt (ingen ventetid oplyst)' → wy=[2.0,2.0], så Carla vises under filteret 'Under 3 år' (se også id 100). wait_years('1 år 6 måneder') = [1.0, 6.0].",
+  "forslag": "Parse kun mønstret <tal>[–<tal>] (år|måneder) og læg tal+enhed sammen pr. led. Afvis tekster med 'ingen'. Sæt wy=None ellers."
+ },
+ {
+  "id": "F09",
+  "område": "ui",
+  "alvor": "høj",
+  "fil": "web/template.html",
+  "linje": 32,
+  "fund": "Filterpanelet ligger inde i .bar (position:sticky;top:0) uden max-height/overflow. Når panelet er åbent, er baren højere end viewporten, så de nederste filtre og 'Nulstil alle filtre' aldrig kan nås. På 390×844 er baren 1572 px høj, og alt efter 'Faciliteter' (ventetid, byggeår, listestørrelse, boliger, m², andet) og 'Nulstil' er utilgængeligt. På 1440×900 er baren 971 px, og 'Nulstil' ligger under bunden (top 927).",
+  "eksempel": "Playwright 390×844: klik #fbtn, scrollY=1483: bar [0, 1572], .reset top=1528 (viewport 844). Playwright-klik på .chip[data-k=w] fejler med 'element is outside of the viewport'. Se tests/screens/review_390_filtre_scroll.png.",
+  "forslag": "Gør #panel til en scrollbar skuffe (max-height: calc(100dvh - barhøjde); overflow-y:auto), eller læg panelet uden for den sticky bar og lad kun søgefeltet+knapperne være sticky. På mobil kan panelet være et fuldskærms-ark med 'Vis N foreninger'-knap."
+ },
+ {
+  "id": "F10",
+  "område": "ui",
+  "alvor": "middel",
+  "fil": "web/template.html",
+  "linje": 225,
+  "fund": "Ventetidsfilteret har huller og overlap: w1 kræver wy[1]<=3, w2 kræver wy[0]>=3 && wy[1]<=10, w3 kræver wy[0]>10. En ventetid på [2,5] eller [1,12] hører til ingen gruppe (heller ikke 'Ikke oplyst'), og 'Over 10 år' ([10,10]) havner i '3–10 år' i stedet for 'Over 10 år'.",
+  "eksempel": "recs.json id 54 wait='Over 10 år' (wy=[10,10]) tælles under 'w2 3–10 år'. Playwright: w1=4, w2=2 (id 54 og 61), w3=4 (id 34-37).",
+  "forslag": "Brug et fast punkt (fx midtpunkt eller wy[0]) for alle grupper, og lad w3 være wy[0]>=10. Kør test, så hver oplyst post falder i præcis én gruppe."
+ },
+ {
+  "id": "F11",
+  "område": "kode",
+  "alvor": "lav",
+  "fil": "pipeline/build.py",
+  "linje": 26,
+  "fund": "OLD_STATUS_NOTES-mønstret 'Nuværende link er[^.]*\\.?' og 'Andelsbasen[^.]*' stopper ved første punktum, også i 'kk.dk' og 'andelsbasen.dk'. Resten af sætningen bliver stående som brudstykke i noten på kortet.",
+  "eksempel": "Seed-note id 31: 'Nuværende link er en kk.dk-institution, ikke foreningen. Intet fundet. …' → recs.json note = 'dk-institution, ikke foreningen.'. Id 59 har noten 'dk). Waitly viser kontaktadressen Midgårdsgade 5.'",
+  "forslag": "Del noten i sætninger (split ved '. ' efterfulgt af stort bogstav) og fjern hele sætninger, der matcher. Afvis at gamle noter i seed skal beholdes, hvis de indeholder linkpåstande."
+ },
+ {
+  "id": "F12",
+  "område": "kode",
+  "alvor": "lav",
+  "fil": "pipeline/common.py",
+  "linje": 143,
+  "fund": "robots.txt: rp.can_fetch(UA, url) bruger hele UA-strengen, hvor RobotFileParser kun sammenligner 'mozilla' (før '/'). En gruppe 'User-agent: andelsbolig-ventelister' bliver aldrig anvendt. HTTP 401/403 på robots.txt behandles som 'tilladt' (linje 138), hvor Python-standarden og RFC 9309 regner 401/403 som 'ikke tilladt'.",
+  "eksempel": "RobotFileParser.parse('User-agent: andelsbolig-ventelister\\nDisallow: /') og can_fetch(common.UA,'https://x.dk/a') giver True.",
+  "forslag": "Brug UA-token 'andelsbolig-ventelister' (uden Mozilla-præfiks) til can_fetch, og behandl 401/403 på robots.txt som disallow-all. Respektér Crawl-delay, hvis den er større end 1 s."
+ },
+ {
+  "id": "F13",
+  "område": "kode",
+  "alvor": "lav",
+  "fil": "pipeline/classify.py",
+  "linje": 393,
+  "fund": "access_of() lader en 'Ekstern venteliste' i listetyperne vinde over en sætning som 'Ventelisten er kun for nuværende beboere' (beb_s bruges kun, når der slet ingen listetyper er). SPEC kræver acc=beboere, når siden skriver, at listen kun er for beboere.",
+  "eksempel": "access_of({'lists':[{'name':'Ekstern venteliste','count':3}],'sentences':['Ventelisten er kun for nuværende beboere.']}) giver ('alle', None).",
+  "forslag": "Lad en eksplicit 'kun for beboere/indstilling'-sætning om selve ventelisten (ikke intern liste) gå forud for listetyperne, og tilføj test."
+ },
+ {
+  "id": "F14",
+  "område": "kode",
+  "alvor": "lav",
+  "fil": "pipeline/match.py",
+  "linje": 243,
+  "fund": "match.kind_of bruger delstreng-test (d in h) mod ADMIN_DOMAINS, så 'vg.dk', 'jme.dk' og 'beboer.' rammer fremmede domæner. Sådanne egne domæner får kind='admin', og regel C kræver så navnet i stien, så tilknytningen fejler. classify.kind_of bruger en anden liste end match.kind_of.",
+  "eksempel": "match.kind_of('https://abstrandvg.dk/') == 'admin' og kind_of('https://ab-jme.dk') == 'admin'.",
+  "forslag": "Sammenlign kun på hele domæner (h==d eller h.endswith('.'+d)), og del én liste mellem match.py og classify.py."
+ },
+ {
+  "id": "F15",
+  "område": "kode",
+  "alvor": "lav",
+  "fil": "pipeline/validate.py",
+  "linje": 35,
+  "fund": "SPEC trin 4 kræver, at alle open/closed og afviste matches gennemgås manuelt og registreres i overrides.json. Der findes ingen data/overrides.json endnu. Alle 83 open/closed og de 79 afviste matches står kun som kø i review_queue.json. Validatoren (Opus) har ikke dokumenteret en gennemgang.",
+  "eksempel": "ls data/ viser ingen overrides.json. validate.load_overrides() returnerer {} for alle foreninger.",
+  "forslag": "Opret overrides.json (også med tomme 'items' og en begrundelse pr. gennemgået post), når den manuelle gennemgang er udført."
+ },
+ {
+  "id": "F16",
+  "område": "ui",
+  "alvor": "lav",
+  "fil": "web/template.html",
+  "linje": 371,
+  "fund": "Popup viser kun adgang, når den ikke er 'alle' (SPEC: popup med navn, status, adgang, metro og link). Metrolinjen i popup mangler '(beregnet)', når afstanden er beregnet i browseren (x.calc, linje 372).",
+  "eksempel": "Popup for 'A/B Positiv' viser 'Åben for tilmelding · 813 på listen' uden adgangslinje. 'Metro: … ca. N m' mangler 'beregnet' ved x.calc.",
+  "forslag": "Vis altid 'Adgang: …' i popup, og tilføj '(beregnet)' i x.calc-grenen."
+ },
+ {
+  "id": "F17",
+  "område": "ui",
+  "alvor": "lav",
+  "fil": "web/template.html",
+  "linje": 267,
+  "fund": "Kilde-linkets tekst afkortes til 48 tegn uden ellipsis, så linken ser ud som en forkert URL ('…/a-b-b').",
+  "eksempel": "Kort 'A/B Bentzonsvej 17-19' viser 'waitly.eu/da/foreninger/2000-frederiksberg/a-b-b' som linktekst (href er hel).",
+  "forslag": "Tilføj '…' ved afkortning, eller vis kun domænet plus 'Åbn kilde' og lad hele URL'en stå i title."
+ },
+ {
+  "id": "F18",
+  "område": "ui",
+  "alvor": "lav",
+  "fil": "web/template.html",
+  "linje": 404,
+  "fund": "Ved åbning sender siden hver forenings adresse til tredjepartstjenesten photon.komoot.io, når DAWA ikke giver svar (og 895 poster ligger med geo='seed'). SPEC nævner kun DAWA som geokodning.",
+  "eksempel": "Playwright: 390_ext viser anmodninger til photon.komoot.io, api.dataforsyningen.dk, maps.googleapis.com m.fl. ved sidens åbning.",
+  "forslag": "Fjern Photon-fallback eller gør den til et valg. Gem DAWA-resultater i recs.json under build (geo='dawa'), så siden ikke geokoder 895 adresser ved hver åbning."
+ },
+ {
+  "id": "F19",
+  "område": "kml",
+  "alvor": "lav",
+  "fil": "pipeline/kml.py",
+  "linje": 94,
+  "fund": "Metrolinje M2 tegnes kun fra Christianshavn til Lufthavnen. Strækningen Vanløse–Christianshavn, som M2 deler med M1, mangler for M2 (både i KML og i HTML, template.html:165), så M2 ser ud til ikke at betjene Frederiksberg og Nørreport.",
+  "eksempel": "kml.LINES['M2'] = ['Christianshavn','Amagerbro',…,'Lufthavnen'] (8 stationer). KML-mappen 'Metrolinjer' indeholder derfor én M2-linje uden vestlig del.",
+  "forslag": "Start M2 ved Vanløse, så M1 og M2 deles fra Vanløse til Christianshavn. Gør det samme i template.html."
+ }
+]

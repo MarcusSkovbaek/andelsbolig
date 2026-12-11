@@ -1,0 +1,6 @@
+data/cache/
+data/*.log
+data/foreninger_raw.partial.json
+data/agents_in/
+__pycache__/
+tests/screens/

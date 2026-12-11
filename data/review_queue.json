@@ -1,0 +1,2952 @@
+[
+ {
+  "id": 20,
+  "n": "A/B Den Høje Giraf",
+  "ad": "Vesterbrogade 172",
+  "a": "Frederiksberg C",
+  "why": [
+   "afvist match med statustekst (open): http://www.ab-thor.dk/koeb-og-salg/venteliste/ – Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)"
+  ],
+  "s": "nv",
+  "url": "https://waitly.eu/da",
+  "vq": null,
+  "rule": "tilknytning afvist: Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://waitly.eu/da",
+    "affil": false,
+    "affil_rule": "ingen",
+    "affil_reason": "Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "http://www.ab-thor.dk/koeb-og-salg/venteliste/",
+    "affil": false,
+    "affil_rule": "ingen",
+    "affil_reason": "Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
+    "page_status": "open",
+    "page_vq": "Knap: “A/B Thors eksterne venteliste”",
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 22,
+  "n": "A/B Lykken",
+  "ad": "Lykkesholms Allé 20",
+  "a": "Frederiksberg C",
+  "why": [
+   "afvist match med statustekst (open): https://ab-lykkesholm.dk/venteliste – Siden viser samme gade med husnummer [5], foreningen har [20]"
+  ],
+  "s": "nv",
+  "url": "https://ab-lykkesholm.dk",
+  "vq": null,
+  "rule": "tilknytning afvist: Siden viser samme gade med husnummer [5], foreningen har [20]",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://ab-lykkesholm.dk",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [5], foreningen har [20]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://ab-lykkesholm.dk/venteliste",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [5], foreningen har [20]",
+    "page_status": "open",
+    "page_vq": "Den eksterne venteliste er igen åben for optag.",
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 23,
+  "n": "A/B Lykkesholms Allé 2A / Gl. Kongevej 92",
+  "ad": "Lykkesholms Allé 2A",
+  "a": "Frederiksberg C",
+  "why": [
+   "afvist match med statustekst (open): https://ab-lykkesholm.dk/venteliste – Siden viser samme gade med husnummer [5], foreningen har [2]"
+  ],
+  "s": "nv",
+  "url": "https://ab-lykkesholm.dk",
+  "vq": null,
+  "rule": "tilknytning afvist: Siden viser samme gade med husnummer [5], foreningen har [2]",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://ab-lykkesholm.dk",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [5], foreningen har [2]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://ab-lykkesholm.dk/venteliste",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [5], foreningen har [2]",
+    "page_status": "open",
+    "page_vq": "Den eksterne venteliste er igen åben for optag.",
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 24,
+  "n": "A/B Lykkesholms Allé 16 A-D",
+  "ad": "Lykkesholms Allé 16A",
+  "a": "Frederiksberg C",
+  "why": [
+   "afvist match med statustekst (open): https://ab-lykkesholm.dk/venteliste – Siden viser samme gade med husnummer [5], foreningen har [16]"
+  ],
+  "s": "nv",
+  "url": "https://ab-lykkesholm.dk",
+  "vq": null,
+  "rule": "tilknytning afvist: Siden viser samme gade med husnummer [5], foreningen har [16]",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://ab-lykkesholm.dk",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [5], foreningen har [16]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://ab-lykkesholm.dk/venteliste",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [5], foreningen har [16]",
+    "page_status": "open",
+    "page_vq": "Den eksterne venteliste er igen åben for optag.",
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 26,
+  "n": "A/B Nyvej 1851 (Venneminde)",
+  "ad": "Nyvej 8A",
+  "a": "Frederiksberg C",
+  "why": [
+   "afvist match med statustekst (closed): https://ab-venneminde.probo.dk/8ffd3cf5-63f4-4971-b74b-196df6d51f1f/ – Sidens postnummer [2100, 1620] passer ikke til bydelen Frederiksberg C"
+  ],
+  "s": "nv",
+  "url": "https://ab-venneminde.probo.dk/8ffd3cf5-63f4-4971-b74b-196df6d51f1f/",
+  "vq": null,
+  "rule": "tilknytning afvist: Sidens postnummer [2100, 1620] passer ikke til bydelen Frederiksberg C",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://ab-venneminde.probo.dk/8ffd3cf5-63f4-4971-b74b-196df6d51f1f/",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [2100, 1620] passer ikke til bydelen Frederiksberg C",
+    "page_status": "closed",
+    "page_vq": "Opskrivning som lejlighedssøgende på C-listen er lukket.",
+    "s": "nv"
+   },
+   {
+    "url": "https://ab-venneminde.probo.dk",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [2100, 1620] passer ikke til bydelen Frederiksberg C",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 47,
+  "n": "A/B Møllegade 5",
+  "ad": "Møllegade 5",
+  "a": "Nørrebro",
+  "why": [
+   "afvist match med statustekst (open): https://www.abl1926.dk/ekstern-venteliste/ – Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)"
+  ],
+  "s": "nv",
+  "url": "https://www.abl1926.dk",
+  "vq": null,
+  "rule": "tilknytning afvist: Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://www.abl1926.dk",
+    "affil": false,
+    "affil_rule": "ingen",
+    "affil_reason": "Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://www.abl1926.dk/ekstern-venteliste/",
+    "affil": false,
+    "affil_rule": "ingen",
+    "affil_reason": "Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
+    "page_status": "open",
+    "page_vq": "Knap: “Skriv mig op – Ekstern venteliste”",
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 61,
+  "n": "A/B Borups Plads",
+  "ad": "Borups Plads 28",
+  "a": "Nørrebro",
+  "why": [
+   "status closed",
+   "konflikt"
+  ],
+  "s": "closed",
+  "url": "https://borupsplads.dk/venteliste-2/",
+  "vq": "Det er ikke længere muligt at blive skrevet op på foreningens eksterne venteliste",
+  "rule": "manuel: Konflikt: Waitly-knap uden angivelse af liste mod udtrykkelig og dateret lukketekst for den eksterne liste på foreningens egen side, som også siger at Waitly håndterer listen. Den specifikke tekst vægtes (statusregel 1).",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/a-b-borups-plads",
+    "affil": true,
+    "affil_rule": "A",
+    "affil_reason": "Gade og husnummer passer (borupsplads 28)",
+    "page_status": "open",
+    "page_vq": "Knap: “Tilmeld dig listen”",
+    "s": "open"
+   },
+   {
+    "url": "https://borupsplads.dk",
+    "affil": true,
+    "affil_rule": "A",
+    "affil_reason": "Gade og husnummer passer (borupsplads 28)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://borupsplads.dk/venteliste-2/",
+    "affil": true,
+    "affil_rule": "A",
+    "affil_reason": "Gade og husnummer passer (borupsplads 28)",
+    "page_status": "closed",
+    "page_vq": "Det er ikke længere muligt at blive skrevet op på foreningens eksterne venteliste, da vi vurderer at der vil…",
+    "s": "closed"
+   }
+  ]
+ },
+ {
+  "id": 62,
+  "n": "A/B Carla",
+  "ad": "Prinsesse Charlottes Gade 31",
+  "a": "Nørrebro",
+  "why": [
+   "afvist match med statustekst (open): https://www.andelsnoglen.dk/venteliste – Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)"
+  ],
+  "s": "open",
+  "url": "https://flatr.dk/ventelister/ab-carla",
+  "vq": "Knap: “Start opskrivning”",
+  "rule": "tilmeldingsknap",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://flatr.dk/ventelister/ab-carla",
+    "affil": true,
+    "affil_rule": "C",
+    "affil_reason": "Foreningens eget domæne/administratorside (flatr.dk)",
+    "page_status": "open",
+    "page_vq": "Knap: “Start opskrivning”",
+    "s": "open"
+   },
+   {
+    "url": "https://www.andelsnoglen.dk/andelsboliger/M70XT1",
+    "affil": true,
+    "affil_rule": "A",
+    "affil_reason": "Gade og husnummer passer (prinsessecharlottesgade 31)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://www.andelsnoglen.dk/venteliste",
+    "affil": false,
+    "affil_rule": "ingen",
+    "affil_reason": "Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
+    "page_status": "open",
+    "page_vq": "Knap: “Skriv dig op”",
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 81,
+  "n": "A/B Amagervold",
+  "ad": "Amagerbrogade 9A",
+  "a": "Amager",
+  "why": [
+   "afvist match med statustekst (open): https://waitly.eu/da/foreninger/2300-kobenhavn-s/2029-ab-amagervold – Waitly-sluggen (2029-ab-amagervold) har ikke de samme tal som foreningens navn"
+  ],
+  "s": "open",
+  "url": "https://amagervold.dk/om-amagervold-andelsforening/venteliste/",
+  "vq": "Knap: “Link til Waitly (ekstern)”",
+  "rule": "waitly-signup-knap",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://waitly.eu/da/foreninger/2300-kobenhavn-s/2029-ab-amagervold",
+    "affil": false,
+    "affil_rule": "navn",
+    "affil_reason": "Waitly-sluggen (2029-ab-amagervold) har ikke de samme tal som foreningens navn",
+    "page_status": "open",
+    "page_vq": "Knap: “Tilmeld dig listen”",
+    "s": "nv"
+   },
+   {
+    "url": "https://amagervold.dk",
+    "affil": true,
+    "affil_rule": "C",
+    "affil_reason": "Foreningens eget domæne/administratorside (amagervold.dk)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://amagervold.dk/om-amagervold-andelsforening/venteliste/",
+    "affil": true,
+    "affil_rule": "C",
+    "affil_reason": "Foreningens eget domæne/administratorside (amagervold.dk)",
+    "page_status": "open",
+    "page_vq": "Knap: “Link til Waitly (ekstern)”",
+    "s": "open"
+   }
+  ]
+ },
+ {
+  "id": 93,
+  "n": "A/B Sundbyvester (Irlandsvej)",
+  "ad": "Irlandsvej 64",
+  "a": "Amager",
+  "why": [
+   "afvist match med statustekst (open): https://waitly.eu/da/foreninger/2300-koebenhavn-s/a-b-sundbyvester – Foreningens navn har tilføjelsen (Irlandsvej), som ikke står på Waitly-siden"
+  ],
+  "s": "nv",
+  "url": "https://ab-sundbyvester.probo.dk",
+  "vq": null,
+  "rule": "ingen statustekst",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://waitly.eu/da/foreninger/2300-koebenhavn-s/a-b-sundbyvester",
+    "affil": false,
+    "affil_rule": "navn",
+    "affil_reason": "Foreningens navn har tilføjelsen (Irlandsvej), som ikke står på Waitly-siden",
+    "page_status": "open",
+    "page_vq": "Knap: “Tilmeld dig listen”",
+    "s": "nv"
+   },
+   {
+    "url": "https://ab-sundbyvester.probo.dk",
+    "affil": true,
+    "affil_rule": "C",
+    "affil_reason": "Foreningens eget domæne/administratorside (ab-sundbyvester.probo.dk)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 127,
+  "n": "A/B Enghaven",
+  "ad": "Ny Carlsberg Vej 36",
+  "a": "Vesterbro",
+  "why": [
+   "konflikt"
+  ],
+  "s": "nv",
+  "url": "https://waitly.eu/da/foreninger/1500-koebenhavn-v/andelsboligforeningen-enghaven",
+  "vq": null,
+  "rule": "konflikt mellem sider: https://waitly.eu/da/foreninger/1500-koebenhavn-v/andelsboligforeningen-enghaven=open; https://www.abenghaven.dk/=closed; https://www.abenghaven.dk/ventelister/=closed; http://www.abenghaven.dk/ventelister/=closed",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://waitly.eu/da/foreninger/1500-koebenhavn-v/andelsboligforeningen-enghaven",
+    "affil": true,
+    "affil_rule": "A",
+    "affil_reason": "Gade og husnummer passer (nycarlsbergvej 36)",
+    "page_status": "open",
+    "page_vq": "Knap: “Tilmeld dig listen”",
+    "s": "open"
+   },
+   {
+    "url": "https://www.abenghaven.dk/",
+    "affil": true,
+    "affil_rule": "A",
+    "affil_reason": "Gade og husnummer passer (carlsbergvej 36)",
+    "page_status": "closed",
+    "page_vq": "Grundet mange tilmeldinger er den eksterne venteliste pr 01/06-2024 lukket i en begrænset periode.",
+    "s": "closed"
+   },
+   {
+    "url": "https://www.abenghaven.dk/ventelister/",
+    "affil": true,
+    "affil_rule": "C",
+    "affil_reason": "Foreningens eget domæne/administratorside (abenghaven.dk)",
+    "page_status": "closed",
+    "page_vq": "Ekstern – for nuværende lukket",
+    "s": "closed"
+   },
+   {
+    "url": "http://www.abenghaven.dk/ventelister/",
+    "affil": true,
+    "affil_rule": "C",
+    "affil_reason": "Foreningens eget domæne/administratorside (abenghaven.dk)",
+    "page_status": "closed",
+    "page_vq": "Ekstern – for nuværende lukket",
+    "s": "closed"
+   }
+  ]
+ },
+ {
+  "id": 133,
+  "n": "A/B Baghuset",
+  "ad": "Hedebygade 24",
+  "a": "Vesterbro",
+  "why": [
+   "afvist match med statustekst (open): https://www.ab-lykkesholm.dk/venteliste – Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)"
+  ],
+  "s": "open",
+  "url": "https://waitly.eu/da/foreninger/1754-koebenhavn-v/a-b-baghuset",
+  "vq": "Knap: “Tilmeld dig listen”",
+  "rule": "waitly-signup-knap",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://waitly.eu/da/foreninger/1754-koebenhavn-v/a-b-baghuset",
+    "affil": true,
+    "affil_rule": "B",
+    "affil_reason": "Waitly-navnet svarer præcist til foreningens navn",
+    "page_status": "open",
+    "page_vq": "Knap: “Tilmeld dig listen”",
+    "s": "open"
+   },
+   {
+    "url": "https://www.ab-lykkesholm.dk",
+    "affil": false,
+    "affil_rule": "ingen",
+    "affil_reason": "Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://www.ab-lykkesholm.dk/venteliste",
+    "affil": false,
+    "affil_rule": "ingen",
+    "affil_reason": "Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
+    "page_status": "open",
+    "page_vq": "Den eksterne venteliste er igen åben for optag.",
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 136,
+  "n": "A/B Halmtorvet 36-42",
+  "ad": "Halmtorvet 42",
+  "a": "Vesterbro",
+  "why": [
+   "afvist match med statustekst (open): https://homannlaw.dk/raadgivningsomraader/ejendomsadministration/a/b-halmtorvet-36-42 – Sidens postnummer [1160] passer ikke til bydelen Vesterbro",
+   "afvist match med statustekst (open): https://homannlaw.dk/index.php?id=206 – Sidens postnummer [1160] passer ikke til bydelen Vesterbro"
+  ],
+  "s": "open",
+  "url": "https://waitly.eu/da/foreninger/1700-koebenhavn-v/a-b-halmtorvet-36-42",
+  "vq": "Knap: “Tilmeld dig listen”",
+  "rule": "waitly-signup-knap",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://waitly.eu/da/foreninger/1700-koebenhavn-v/a-b-halmtorvet-36-42",
+    "affil": true,
+    "affil_rule": "A",
+    "affil_reason": "Gade og husnummer passer (halmtorvet 42)",
+    "page_status": "open",
+    "page_vq": "Knap: “Tilmeld dig listen”",
+    "s": "open"
+   },
+   {
+    "url": "https://homannlaw.dk/raadgivningsomraader/ejendomsadministration/a/b-halmtorvet-36-42",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [1160] passer ikke til bydelen Vesterbro",
+    "page_status": "open",
+    "page_vq": "Knap: “A/B Halmtorvet 36-42 Ekstern venteliste”",
+    "s": "nv"
+   },
+   {
+    "url": "https://homannlaw.dk/index.php?id=206",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [1160] passer ikke til bydelen Vesterbro",
+    "page_status": "open",
+    "page_vq": "Knap: “A/B Halmtorvet 36-42 Ekstern venteliste”",
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 171,
+  "n": "ABF Bentzonsvej 16",
+  "ad": "Bentzonsvej 16, 2000 Frederiksberg",
+  "a": "Frederiksberg",
+  "why": [
+   "afvist match med statustekst (open): https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-bentzonsvej – Siden viser samme gade med husnummer [19], foreningen har [16]",
+   "afvist match med statustekst (open): https://bentzonsvej17-19.dk/contact – Siden viser samme gade med husnummer [17, 19], foreningen har [16]"
+  ],
+  "s": "nv",
+  "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-bentzonsvej-16",
+  "vq": null,
+  "rule": "ingen statustekst",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-bentzonsvej",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [19], foreningen har [16]",
+    "page_status": "open",
+    "page_vq": "Knap: “Tilmeld dig listen”",
+    "s": "nv"
+   },
+   {
+    "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-bentzonsvej-16",
+    "affil": true,
+    "affil_rule": "A",
+    "affil_reason": "Gade og husnummer passer (bentzonsvej 16)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-bentzonsvej-38-til-44",
+    "affil": false,
+    "affil_rule": "ingen",
+    "affil_reason": "Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://bentzonsvej17-19.dk/",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [17, 19], foreningen har [16]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://bentzonsvej17-19.dk/contact",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [17, 19], foreningen har [16]",
+    "page_status": "open",
+    "page_vq": "Knap: “https://app.waitly.dk/signup/0735100e-6d73-487d-975c-5c079f3bb3c7”",
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 172,
+  "n": "ABF Bentzonsvej 38-44",
+  "ad": "Bentzonsvej 38, 2000 Frederiksberg",
+  "a": "Frederiksberg",
+  "why": [
+   "afvist match med statustekst (open): https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-bentzonsvej – Siden viser samme gade med husnummer [19], foreningen har [38, 40, 42, 44]",
+   "afvist match med statustekst (open): https://bentzonsvej17-19.dk/contact – Siden viser samme gade med husnummer [17, 19], foreningen har [38, 40, 42, 44]"
+  ],
+  "s": "nv",
+  "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-bentzonsvej-38-til-44",
+  "vq": null,
+  "rule": "ingen statustekst",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-bentzonsvej",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [19], foreningen har [38, 40, 42, 44]",
+    "page_status": "open",
+    "page_vq": "Knap: “Tilmeld dig listen”",
+    "s": "nv"
+   },
+   {
+    "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-bentzonsvej-16",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [16], foreningen har [38, 40, 42, 44]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-bentzonsvej-38-til-44",
+    "affil": true,
+    "affil_rule": "B",
+    "affil_reason": "Waitly-navnet svarer præcist til foreningens navn",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://bentzonsvej38-44.probo.dk",
+    "affil": true,
+    "affil_rule": "A",
+    "affil_reason": "Gade og husnummer passer (bentzonsvej 38)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://bentzonsvej17-19.dk/",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [17, 19], foreningen har [38, 40, 42, 44]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://bentzonsvej17-19.dk/contact",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [17, 19], foreningen har [38, 40, 42, 44]",
+    "page_status": "open",
+    "page_vq": "Knap: “https://app.waitly.dk/signup/0735100e-6d73-487d-975c-5c079f3bb3c7”",
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 178,
+  "n": "A/B Bentzonsvej 14",
+  "ad": "Bentzonsvej 14, 2000 Frederiksberg",
+  "a": "Frederiksberg",
+  "why": [
+   "afvist match med statustekst (open): https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-bentzonsvej – Siden viser samme gade med husnummer [19], foreningen har [14]",
+   "afvist match med statustekst (open): https://bentzonsvej17-19.dk/contact – Siden viser samme gade med husnummer [17, 19], foreningen har [14]"
+  ],
+  "s": "nv",
+  "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-bentzonsvej",
+  "vq": null,
+  "rule": "tilknytning afvist: Siden viser samme gade med husnummer [19], foreningen har [14]",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-bentzonsvej",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [19], foreningen har [14]",
+    "page_status": "open",
+    "page_vq": "Knap: “Tilmeld dig listen”",
+    "s": "nv"
+   },
+   {
+    "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-bentzonsvej-16",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [16], foreningen har [14]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-bentzonsvej-38-til-44",
+    "affil": false,
+    "affil_rule": "ingen",
+    "affil_reason": "Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://bentzonsvej17-19.dk",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [17, 19], foreningen har [14]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://bentzonsvej17-19.dk/contact",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [17, 19], foreningen har [14]",
+    "page_status": "open",
+    "page_vq": "Knap: “https://app.waitly.dk/signup/0735100e-6d73-487d-975c-5c079f3bb3c7”",
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 181,
+  "n": "A/B Den Kongelige Familie",
+  "ad": "Kronprinsesse Sofies Vej 19, 2000 Frederiksberg",
+  "a": "Frederiksberg",
+  "why": [
+   "afvist match med statustekst (open): https://waitly.eu/da/foreninger/2000-frederiksberg/2016-ab-den-kongelige-familie – Waitly-sluggen (2016-ab-den-kongelige-familie) har ikke de samme tal som foreningens navn"
+  ],
+  "s": "nv",
+  "url": "https://denkongeligefamilie.probo.dk",
+  "vq": null,
+  "rule": "ingen statustekst",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/2016-ab-den-kongelige-familie",
+    "affil": false,
+    "affil_rule": "navn",
+    "affil_reason": "Waitly-sluggen (2016-ab-den-kongelige-familie) har ikke de samme tal som foreningens navn",
+    "page_status": "open",
+    "page_vq": "Knap: “Tilmeld dig listen”",
+    "s": "nv"
+   },
+   {
+    "url": "https://denkongeligefamilie.probo.dk",
+    "affil": true,
+    "affil_rule": "A",
+    "affil_reason": "Gade og husnummer passer (sofiesvej 19)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 193,
+  "n": "A/B H.C.Ø.",
+  "ad": "H.C. Ørsteds Vej 53, 1879 Frederiksberg C",
+  "a": "Frederiksberg C",
+  "why": [
+   "afvist match med statustekst (closed): https://ab-jaeger.dk/salg-og-leje/ventelisten/ – Sidens postnummer [2500] passer ikke til bydelen Frederiksberg C"
+  ],
+  "s": "nv",
+  "url": "https://ab-jaeger.dk",
+  "vq": null,
+  "rule": "tilknytning afvist: Sidens postnummer [2500] passer ikke til bydelen Frederiksberg C",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://ab-jaeger.dk",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [2500] passer ikke til bydelen Frederiksberg C",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://ab-jaeger.dk/salg-og-leje/",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [2500] passer ikke til bydelen Frederiksberg C",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://ab-jaeger.dk/salg-og-leje/ventelisten/",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [2500] passer ikke til bydelen Frederiksberg C",
+    "page_status": "closed",
+    "page_vq": "EKSTERN VENTELISTE ER LUKKET !",
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 197,
+  "n": "A/B Holger Danskes Vej 21-23",
+  "ad": "Holger Danskes Vej 21, 2000 Frederiksberg",
+  "a": "Frederiksberg",
+  "why": [
+   "afvist match med statustekst (open): https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-holger-danskes-vej-86-88 – Siden viser samme gade med husnummer [88], foreningen har [21, 23]"
+  ],
+  "s": "nv",
+  "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-holger-danskes-vej-86-88",
+  "vq": null,
+  "rule": "tilknytning afvist: Siden viser samme gade med husnummer [88], foreningen har [21, 23]",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-holger-danskes-vej-86-88",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [88], foreningen har [21, 23]",
+    "page_status": "open",
+    "page_vq": "Knap: “Tilmeld dig listen”",
+    "s": "nv"
+   },
+   {
+    "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-holger-danskes-vej-4-til-10",
+    "affil": false,
+    "affil_rule": "ingen",
+    "affil_reason": "Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://www.sofieogholger.dk",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [82, 84], foreningen har [21, 23]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 199,
+  "n": "A/B Jyllandsvej 8",
+  "ad": "Jyllandsvej 8, 2000 Frederiksberg",
+  "a": "Frederiksberg",
+  "why": [
+   "afvist match med statustekst (closed): https://ab-jaeger.dk/salg-og-leje/ventelisten/ – Sidens postnummer [2500] passer ikke til bydelen Frederiksberg"
+  ],
+  "s": "nv",
+  "url": "https://ab-jaeger.dk",
+  "vq": null,
+  "rule": "tilknytning afvist: Sidens postnummer [2500] passer ikke til bydelen Frederiksberg",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://ab-jaeger.dk",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [2500] passer ikke til bydelen Frederiksberg",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://ab-jaeger.dk/salg-og-leje/",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [2500] passer ikke til bydelen Frederiksberg",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://ab-jaeger.dk/salg-og-leje/ventelisten/",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [2500] passer ikke til bydelen Frederiksberg",
+    "page_status": "closed",
+    "page_vq": "EKSTERN VENTELISTE ER LUKKET !",
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 200,
+  "n": "A/B Kayser",
+  "ad": "Bülowsvej 50A, 1870 Frederiksberg C",
+  "a": "Frederiksberg C",
+  "why": [
+   "afvist match med statustekst (closed): https://ab-jaeger.dk/salg-og-leje/ventelisten/ – Sidens postnummer [2500] passer ikke til bydelen Frederiksberg C"
+  ],
+  "s": "nv",
+  "url": "https://ab-jaeger.dk",
+  "vq": null,
+  "rule": "tilknytning afvist: Sidens postnummer [2500] passer ikke til bydelen Frederiksberg C",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://ab-jaeger.dk",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [2500] passer ikke til bydelen Frederiksberg C",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://ab-jaeger.dk/salg-og-leje/",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [2500] passer ikke til bydelen Frederiksberg C",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://ab-jaeger.dk/salg-og-leje/ventelisten/",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [2500] passer ikke til bydelen Frederiksberg C",
+    "page_status": "closed",
+    "page_vq": "EKSTERN VENTELISTE ER LUKKET !",
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 201,
+  "n": "A/B Kochsvej 23",
+  "ad": "Kochsvej 23, 1812 Frederiksberg C",
+  "a": "Frederiksberg C",
+  "why": [
+   "afvist match med statustekst (closed): https://ab-jaeger.dk/salg-og-leje/ventelisten/ – Sidens postnummer [2500] passer ikke til bydelen Frederiksberg C"
+  ],
+  "s": "nv",
+  "url": "https://ab-jaeger.dk",
+  "vq": null,
+  "rule": "tilknytning afvist: Sidens postnummer [2500] passer ikke til bydelen Frederiksberg C",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://ab-jaeger.dk",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [2500] passer ikke til bydelen Frederiksberg C",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://ab-jaeger.dk/salg-og-leje/",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [2500] passer ikke til bydelen Frederiksberg C",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://ab-jaeger.dk/salg-og-leje/ventelisten/",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [2500] passer ikke til bydelen Frederiksberg C",
+    "page_status": "closed",
+    "page_vq": "EKSTERN VENTELISTE ER LUKKET !",
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 202,
+  "n": "A/B Langelandsvej 15",
+  "ad": "Langelandsvej 15, 2000 Frederiksberg",
+  "a": "Frederiksberg",
+  "why": [
+   "afvist match med statustekst (open): https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-langelandsvej-28-til-44 – Siden viser samme gade med husnummer [32], foreningen har [15]"
+  ],
+  "s": "nv",
+  "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-langelandsvej-15",
+  "vq": null,
+  "rule": "ingen statustekst",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-langelandsvej-15",
+    "affil": true,
+    "affil_rule": "A",
+    "affil_reason": "Gade og husnummer passer (langelandsvej 15)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-langelandsvej-28-til-44",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [32], foreningen har [15]",
+    "page_status": "open",
+    "page_vq": "Knap: “Tilmeld dig listen”",
+    "s": "nv"
+   },
+   {
+    "url": "https://www.abf-langelandsvej28-44.dk/",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [28, 30, 32, 34, 36, 38, 40, 42, 44], foreningen har [15]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://www.abf-langelandsvej28-44.dk/venteliste",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [28, 30, 32, 34, 36, 38, 40, 42, 44], foreningen har [15]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://www.abf-langelandsvej28-44.dk/venteliste/børn-af-andelshavere",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [28, 30, 32, 34, 36, 38, 40, 42, 44], foreningen har [15]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://www.abf-langelandsvej28-44.dk/venteliste/ekstern-venteliste",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [28, 30, 32, 34, 36, 38, 40, 42, 44], foreningen har [15]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 203,
+  "n": "A/B Langelandsvej 37 og 39",
+  "ad": "Langelandsvej 37, 2000 Frederiksberg",
+  "a": "Frederiksberg",
+  "why": [
+   "afvist match med statustekst (open): https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-langelandsvej-28-til-44 – Siden viser samme gade med husnummer [32], foreningen har [37]"
+  ],
+  "s": "nv",
+  "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-langelandsvej-15",
+  "vq": null,
+  "rule": "tilknytning afvist: Siden viser samme gade med husnummer [15], foreningen har [37]",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-langelandsvej-15",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [15], foreningen har [37]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-langelandsvej-28-til-44",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [32], foreningen har [37]",
+    "page_status": "open",
+    "page_vq": "Knap: “Tilmeld dig listen”",
+    "s": "nv"
+   },
+   {
+    "url": "https://www.abf-langelandsvej28-44.dk",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [28, 30, 32, 34, 36, 38, 40, 42, 44], foreningen har [37]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://www.abf-langelandsvej28-44.dk/venteliste",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [28, 30, 32, 34, 36, 38, 40, 42, 44], foreningen har [37]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://www.abf-langelandsvej28-44.dk/venteliste/børn-af-andelshavere",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [28, 30, 32, 34, 36, 38, 40, 42, 44], foreningen har [37]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://www.abf-langelandsvej28-44.dk/venteliste/ekstern-venteliste",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [28, 30, 32, 34, 36, 38, 40, 42, 44], foreningen har [37]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://www.abf-langelandsvej28-44.dk/",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [28, 30, 32, 34, 36, 38, 40, 42, 44], foreningen har [37]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://www.abf-langelandsvej28-44.dk/venteliste",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [28, 30, 32, 34, 36, 38, 40, 42, 44], foreningen har [37]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://www.abf-langelandsvej28-44.dk/venteliste/børn-af-andelshavere",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [28, 30, 32, 34, 36, 38, 40, 42, 44], foreningen har [37]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://www.abf-langelandsvej28-44.dk/venteliste/ekstern-venteliste",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [28, 30, 32, 34, 36, 38, 40, 42, 44], foreningen har [37]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 204,
+  "n": "A/B Lykkesholm",
+  "ad": "Lyøvej 2, 2000 Frederiksberg",
+  "a": "Frederiksberg",
+  "why": [
+   "afvist match med statustekst (open): https://ab-lykkesholm.dk/venteliste – Domænet er opkaldt efter gaden på siden (lykkesholmsalle), ikke foreningens adresse"
+  ],
+  "s": "nv",
+  "url": "https://ab-lykkesholm.dk",
+  "vq": null,
+  "rule": "tilknytning afvist: Domænet er opkaldt efter gaden på siden (lykkesholmsalle), ikke foreningens adresse",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://ab-lykkesholm.dk",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Domænet er opkaldt efter gaden på siden (lykkesholmsalle), ikke foreningens adresse",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://ab-lykkesholm.dk/venteliste",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Domænet er opkaldt efter gaden på siden (lykkesholmsalle), ikke foreningens adresse",
+    "page_status": "open",
+    "page_vq": "Den eksterne venteliste er igen åben for optag.",
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 205,
+  "n": "A/B Lyøvej 1 m.fl.",
+  "ad": "Nordre Fasanvej 42, 2000 Frederiksberg",
+  "a": "Frederiksberg",
+  "why": [
+   "afvist match med statustekst (open): https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-lyoevej-sprogoevej – Siden viser samme gade med husnummer [23], foreningen har [1]",
+   "afvist match med statustekst (closed): https://ls.probo.dk – Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)"
+  ],
+  "s": "nv",
+  "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-lyoevej-sprogoevej",
+  "vq": null,
+  "rule": "tilknytning afvist: Siden viser samme gade med husnummer [23], foreningen har [1]",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-lyoevej-sprogoevej",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [23], foreningen har [1]",
+    "page_status": "open",
+    "page_vq": "Knap: “Tilmeld dig listen”",
+    "s": "nv"
+   },
+   {
+    "url": "https://ls.probo.dk",
+    "affil": false,
+    "affil_rule": "ingen",
+    "affil_reason": "Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
+    "page_status": "closed",
+    "page_vq": "Vores venteliste er i øjeblikket lukket, og der er derfor ikke mulighed for opskrivning.",
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 206,
+  "n": "A/B Lyøvej/Sprogøvej",
+  "ad": "Lyøvej 17, 2000 Frederiksberg",
+  "a": "Frederiksberg",
+  "why": [
+   "status closed",
+   "konflikt"
+  ],
+  "s": "closed",
+  "url": "https://ls.probo.dk/",
+  "vq": "Vores venteliste er i øjeblikket lukket, og der er derfor ikke mulighed for opskrivning.",
+  "rule": "manuel: Konflikt som Borups Plads/Jæger: aktiv Waitly-knap mod udtrykkelig og aktuel lukketekst på foreningens egen side, der selv henviser til Waitly. Den specifikke tekst vægtes (statusregel 1). Waitly beskriver listen som relationsventeliste → acc indstilling. Fundet af uafhængig reviewer i runde 1.",
+  "acc": "indstilling",
+  "pages": [
+   {
+    "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-lyoevej-sprogoevej",
+    "affil": true,
+    "affil_rule": "B",
+    "affil_reason": "Waitly-navnet svarer præcist til foreningens navn",
+    "page_status": "open",
+    "page_vq": "Knap: “Tilmeld dig listen”",
+    "s": "open"
+   },
+   {
+    "url": "https://ls.probo.dk",
+    "affil": true,
+    "affil_rule": "C",
+    "affil_reason": "Foreningens eget domæne/administratorside (ls.probo.dk)",
+    "page_status": "closed",
+    "page_vq": "Vores venteliste er i øjeblikket lukket, og der er derfor ikke mulighed for opskrivning.",
+    "s": "closed"
+   }
+  ]
+ },
+ {
+  "id": 212,
+  "n": "A/B Nifa",
+  "ad": "Nordre Fasanvej 142, 2000 Frederiksberg",
+  "a": "Frederiksberg",
+  "why": [
+   "afvist match med statustekst (closed): https://abdannevirke.dk – Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
+   "afvist match med statustekst (closed): https://abdannevirke.dk/venteliste/ – Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)"
+  ],
+  "s": "nv",
+  "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-nifa",
+  "vq": null,
+  "rule": "ingen statustekst",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-nifa",
+    "affil": true,
+    "affil_rule": "A",
+    "affil_reason": "Gade og husnummer passer (nordrefasanvej 142)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://waitly.eu/da",
+    "affil": false,
+    "affil_rule": "ingen",
+    "affil_reason": "Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://abdannevirke.dk",
+    "affil": false,
+    "affil_rule": "ingen",
+    "affil_reason": "Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
+    "page_status": "closed",
+    "page_vq": "Foreningens eksterne venteliste er lukket for nye opskrivninger.",
+    "s": "nv"
+   },
+   {
+    "url": "https://abdannevirke.dk/venteliste/",
+    "affil": false,
+    "affil_rule": "ingen",
+    "affil_reason": "Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
+    "page_status": "closed",
+    "page_vq": "Ekstern venteliste – LUKKET!",
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 213,
+  "n": "A/B Nikolaj",
+  "ad": "Sankt Nikolaj Vej 5A, 1953 Frederiksberg C",
+  "a": "Frederiksberg C",
+  "why": [
+   "afvist match med statustekst (closed): https://ab-jaeger.dk/salg-og-leje/ventelisten/ – Sidens postnummer [2500] passer ikke til bydelen Frederiksberg C"
+  ],
+  "s": "nv",
+  "url": "https://ab-jaeger.dk",
+  "vq": null,
+  "rule": "tilknytning afvist: Sidens postnummer [2500] passer ikke til bydelen Frederiksberg C",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://ab-jaeger.dk",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [2500] passer ikke til bydelen Frederiksberg C",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://ab-jaeger.dk/salg-og-leje/",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [2500] passer ikke til bydelen Frederiksberg C",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://ab-jaeger.dk/salg-og-leje/ventelisten/",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [2500] passer ikke til bydelen Frederiksberg C",
+    "page_status": "closed",
+    "page_vq": "EKSTERN VENTELISTE ER LUKKET !",
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 215,
+  "n": "A/B Ny Carlsbergvej 2C",
+  "ad": "Svanholmsvej 12, 1905 Frederiksberg C",
+  "a": "Frederiksberg C",
+  "why": [
+   "afvist match med statustekst (open): https://waitly.eu/da/foreninger/1500-koebenhavn-v/andelsboligforeningen-enghaven – Waitly-stiens postnummer 1500 passer ikke til bydelen Frederiksberg C",
+   "afvist match med statustekst (closed): https://www.abenghaven.dk – Siden viser samme gade med husnummer [36, 38], foreningen har [2]",
+   "afvist match med statustekst (closed): https://www.abenghaven.dk/ventelister/ – Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
+   "afvist match med statustekst (closed): http://www.abenghaven.dk/ventelister/ – Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)"
+  ],
+  "s": "nv",
+  "url": "https://waitly.eu/da/foreninger/1500-koebenhavn-v/andelsboligforeningen-enghaven",
+  "vq": null,
+  "rule": "tilknytning afvist: Waitly-stiens postnummer 1500 passer ikke til bydelen Frederiksberg C",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://waitly.eu/da/foreninger/1500-koebenhavn-v/andelsboligforeningen-enghaven",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Waitly-stiens postnummer 1500 passer ikke til bydelen Frederiksberg C",
+    "page_status": "open",
+    "page_vq": "Knap: “Tilmeld dig listen”",
+    "s": "nv"
+   },
+   {
+    "url": "https://www.abenghaven.dk",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [36, 38], foreningen har [2]",
+    "page_status": "closed",
+    "page_vq": "Grundet mange tilmeldinger er den eksterne venteliste pr 01/06-2024 lukket i en begrænset periode.",
+    "s": "nv"
+   },
+   {
+    "url": "https://www.abenghaven.dk/ventelister/",
+    "affil": false,
+    "affil_rule": "ingen",
+    "affil_reason": "Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
+    "page_status": "closed",
+    "page_vq": "Ekstern – for nuværende lukket",
+    "s": "nv"
+   },
+   {
+    "url": "http://www.abenghaven.dk/ventelister/",
+    "affil": false,
+    "affil_rule": "ingen",
+    "affil_reason": "Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
+    "page_status": "closed",
+    "page_vq": "Ekstern – for nuværende lukket",
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 225,
+  "n": "A/B Sporvognen",
+  "ad": "Nordre Fasanvej 109A, 2000 Frederiksberg",
+  "a": "Frederiksberg",
+  "why": [
+   "afvist match med statustekst (open): https://waitly.eu/da/foreninger/2450-koebenhavn-sv/andelsboligforeningen-stubmoellegaarden – Waitly-stiens postnummer 2450 passer ikke til bydelen Frederiksberg"
+  ],
+  "s": "nv",
+  "url": "https://waitly.eu/da/foreninger/2450-koebenhavn-sv/andelsboligforeningen-stubmoellegaarden",
+  "vq": null,
+  "rule": "tilknytning afvist: Waitly-stiens postnummer 2450 passer ikke til bydelen Frederiksberg",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://waitly.eu/da/foreninger/2450-koebenhavn-sv/andelsboligforeningen-stubmoellegaarden",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Waitly-stiens postnummer 2450 passer ikke til bydelen Frederiksberg",
+    "page_status": "open",
+    "page_vq": "Knap: “Tilmeld dig listen”",
+    "s": "nv"
+   },
+   {
+    "url": "https://stubnet.probo.dk",
+    "affil": false,
+    "affil_rule": "ingen",
+    "affil_reason": "Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 229,
+  "n": "A/B Terra Nova",
+  "ad": "Nyelandsvej 18, 2000 Frederiksberg",
+  "a": "Frederiksberg",
+  "why": [
+   "afvist match med statustekst (open): https://www.ab-thor.dk/koeb-og-salg/venteliste/ – Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)"
+  ],
+  "s": "nv",
+  "url": "https://waitly.eu/da",
+  "vq": null,
+  "rule": "tilknytning afvist: Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://waitly.eu/da",
+    "affil": false,
+    "affil_rule": "ingen",
+    "affil_reason": "Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://www.ab-thor.dk",
+    "affil": false,
+    "affil_rule": "ingen",
+    "affil_reason": "Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://www.ab-thor.dk/koeb-og-salg/venteliste/",
+    "affil": false,
+    "affil_rule": "ingen",
+    "affil_reason": "Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
+    "page_status": "open",
+    "page_vq": "Knap: “A/B Thors eksterne venteliste”",
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 234,
+  "n": "A/B Vodroffsvej 19 / Vodroffs Tværgade 2-4",
+  "ad": "Vodroffsvej 19, 1900 Frederiksberg C",
+  "a": "Frederiksberg C",
+  "why": [
+   "afvist match med statustekst (closed): https://vibo.dk/boligsoegende/venteliste/ – Sidens postnummer [1453, 1453] passer ikke til bydelen Frederiksberg C",
+   "afvist match med statustekst (closed): https://vibo.dk/boligsoegende/ofte-stillede-spoergsmaal-om-boligsoegning-og-venteliste/ – Sidens postnummer [1453, 1453] passer ikke til bydelen Frederiksberg C"
+  ],
+  "s": "nv",
+  "url": "https://vibo.dk",
+  "vq": null,
+  "rule": "tilknytning afvist: Sidens postnummer [1453, 1453] passer ikke til bydelen Frederiksberg C",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://vibo.dk",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [1453, 1453] passer ikke til bydelen Frederiksberg C",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://vibo.dk/boligsoegende/venteliste/",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [1453, 1453] passer ikke til bydelen Frederiksberg C",
+    "page_status": "closed",
+    "page_vq": "Ældreboliger anvises af kommunen, og det er derfor ikke muligt at skrive sig på venteliste til disse boliger.",
+    "s": "nv"
+   },
+   {
+    "url": "https://vibo.dk/boligsoegende/ofte-stillede-spoergsmaal-om-boligsoegning-og-venteliste/",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [1453, 1453] passer ikke til bydelen Frederiksberg C",
+    "page_status": "closed",
+    "page_vq": "Ældreboliger anvises af kommunen, og det er derfor ikke muligt at skrive sig på venteliste til disse boliger.",
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 251,
+  "n": "ABF Langelandsvej 2/Nyelandsv 40",
+  "ad": "Nyelandsvej 40, 2000 Frederiksberg",
+  "a": "Frederiksberg",
+  "why": [
+   "afvist match med statustekst (open): https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-langelandsvej-28-til-44 – Siden viser samme gade med husnummer [32], foreningen har [2]"
+  ],
+  "s": "nv",
+  "url": "https://lany.probo.dk",
+  "vq": null,
+  "rule": "ingen statustekst",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-langelandsvej-24-26-bjarkesvej-8",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [24], foreningen har [2]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-langelandsvej-15",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [15], foreningen har [2]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-langelandsvej-28-til-44",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [32], foreningen har [2]",
+    "page_status": "open",
+    "page_vq": "Knap: “Tilmeld dig listen”",
+    "s": "nv"
+   },
+   {
+    "url": "https://lany.probo.dk",
+    "affil": true,
+    "affil_rule": "A",
+    "affil_reason": "Gade og husnummer passer (nyelandsvej 40)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://www.abf-langelandsvej28-44.dk/",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [28, 30, 32, 34, 36, 38, 40, 42, 44], foreningen har [2]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://www.abf-langelandsvej28-44.dk/venteliste",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [28, 30, 32, 34, 36, 38, 40, 42, 44], foreningen har [2]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://www.abf-langelandsvej28-44.dk/venteliste/børn-af-andelshavere",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [28, 30, 32, 34, 36, 38, 40, 42, 44], foreningen har [2]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://www.abf-langelandsvej28-44.dk/venteliste/ekstern-venteliste",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [28, 30, 32, 34, 36, 38, 40, 42, 44], foreningen har [2]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 259,
+  "n": "ABF Sprogøgården",
+  "ad": "Nyelandsvej 41, 2000 Frederiksberg",
+  "a": "Frederiksberg",
+  "why": [
+   "afvist match med statustekst (open): https://www.andelsnoglen.dk/venteliste – Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)"
+  ],
+  "s": "nv",
+  "url": "https://www.andelsnoglen.dk/andelsboliger/W4031",
+  "vq": null,
+  "rule": "ingen statustekst",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://www.andelsnoglen.dk/andelsboliger/W4031",
+    "affil": true,
+    "affil_rule": "A",
+    "affil_reason": "Gade og husnummer passer (nyelandsvej 41)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://www.andelsnoglen.dk/venteliste",
+    "affil": false,
+    "affil_rule": "ingen",
+    "affil_reason": "Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
+    "page_status": "open",
+    "page_vq": "Knap: “Skriv dig op”",
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 292,
+  "n": "A/B Bakkegårds Alle 1-3/ Vesterbrogade 183",
+  "ad": "Bakkegårds Alle 1, 1804 Frederiksberg C",
+  "a": "Frederiksberg C",
+  "why": [
+   "afvist match med statustekst (closed): https://ingolf.dk – Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)"
+  ],
+  "s": "nv",
+  "url": "https://ingolf.dk",
+  "vq": null,
+  "rule": "tilknytning afvist: Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://ingolf.dk",
+    "affil": false,
+    "affil_rule": "ingen",
+    "affil_reason": "Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
+    "page_status": "closed",
+    "page_vq": "Foreningen har ingen venteliste.",
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 303,
+  "n": "A/B Bentzonsvej 11",
+  "ad": "Bentzonsvej 11, 2000 Frederiksberg",
+  "a": "Frederiksberg",
+  "why": [
+   "afvist match med statustekst (open): https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-bentzonsvej – Siden viser samme gade med husnummer [19], foreningen har [11]",
+   "afvist match med statustekst (open): https://bentzonsvej17-19.dk/contact – Siden viser samme gade med husnummer [17, 19], foreningen har [11]"
+  ],
+  "s": "nv",
+  "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-bentzonsvej",
+  "vq": null,
+  "rule": "tilknytning afvist: Siden viser samme gade med husnummer [19], foreningen har [11]",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-bentzonsvej",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [19], foreningen har [11]",
+    "page_status": "open",
+    "page_vq": "Knap: “Tilmeld dig listen”",
+    "s": "nv"
+   },
+   {
+    "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-bentzonsvej-16",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [16], foreningen har [11]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-bentzonsvej-38-til-44",
+    "affil": false,
+    "affil_rule": "ingen",
+    "affil_reason": "Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://bentzonsvej17-19.dk/",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [17, 19], foreningen har [11]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://bentzonsvej17-19.dk/contact",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [17, 19], foreningen har [11]",
+    "page_status": "open",
+    "page_vq": "Knap: “https://app.waitly.dk/signup/0735100e-6d73-487d-975c-5c079f3bb3c7”",
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 304,
+  "n": "A/B Bentzonsvej 3-9",
+  "ad": "Bentzonsvej 3, 2000 Frederiksberg",
+  "a": "Frederiksberg",
+  "why": [
+   "afvist match med statustekst (open): https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-bentzonsvej – Siden viser samme gade med husnummer [19], foreningen har [3, 5, 7, 9]",
+   "afvist match med statustekst (open): https://bentzonsvej17-19.dk/contact – Siden viser samme gade med husnummer [17, 19], foreningen har [3, 5, 7, 9]"
+  ],
+  "s": "nv",
+  "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-bentzonsvej",
+  "vq": null,
+  "rule": "tilknytning afvist: Siden viser samme gade med husnummer [19], foreningen har [3, 5, 7, 9]",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-bentzonsvej",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [19], foreningen har [3, 5, 7, 9]",
+    "page_status": "open",
+    "page_vq": "Knap: “Tilmeld dig listen”",
+    "s": "nv"
+   },
+   {
+    "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-bentzonsvej-16",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [16], foreningen har [3, 5, 7, 9]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-bentzonsvej-38-til-44",
+    "affil": false,
+    "affil_rule": "ingen",
+    "affil_reason": "Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://bentzonsvej38-44.probo.dk",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [38, 40, 42, 44], foreningen har [3, 5, 7, 9]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://bentzonsvej17-19.dk/",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [17, 19], foreningen har [3, 5, 7, 9]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://bentzonsvej17-19.dk/contact",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [17, 19], foreningen har [3, 5, 7, 9]",
+    "page_status": "open",
+    "page_vq": "Knap: “https://app.waitly.dk/signup/0735100e-6d73-487d-975c-5c079f3bb3c7”",
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 305,
+  "n": "A/B Bentzonsvej 35",
+  "ad": "Bentzonsvej 35, 2000 Frederiksberg",
+  "a": "Frederiksberg",
+  "why": [
+   "afvist match med statustekst (open): https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-bentzonsvej – Siden viser samme gade med husnummer [19], foreningen har [35]",
+   "afvist match med statustekst (open): https://bentzonsvej17-19.dk/contact – Siden viser samme gade med husnummer [17, 19], foreningen har [35]"
+  ],
+  "s": "nv",
+  "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-bentzonsvej",
+  "vq": null,
+  "rule": "tilknytning afvist: Siden viser samme gade med husnummer [19], foreningen har [35]",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-bentzonsvej",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [19], foreningen har [35]",
+    "page_status": "open",
+    "page_vq": "Knap: “Tilmeld dig listen”",
+    "s": "nv"
+   },
+   {
+    "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-bentzonsvej-16",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [16], foreningen har [35]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-bentzonsvej-38-til-44",
+    "affil": false,
+    "affil_rule": "ingen",
+    "affil_reason": "Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://bentzonsvej38-44.probo.dk",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [38, 40, 42, 44], foreningen har [35]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://bentzonsvej17-19.dk/",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [17, 19], foreningen har [35]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://bentzonsvej17-19.dk/contact",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [17, 19], foreningen har [35]",
+    "page_status": "open",
+    "page_vq": "Knap: “https://app.waitly.dk/signup/0735100e-6d73-487d-975c-5c079f3bb3c7”",
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 306,
+  "n": "A/B Bentzonsvej 45",
+  "ad": "Bentzonsvej 45, 2000 Frederiksberg",
+  "a": "Frederiksberg",
+  "why": [
+   "afvist match med statustekst (open): https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-bentzonsvej – Siden viser samme gade med husnummer [19], foreningen har [45]",
+   "afvist match med statustekst (open): https://bentzonsvej17-19.dk/contact – Siden viser samme gade med husnummer [17, 19], foreningen har [45]"
+  ],
+  "s": "nv",
+  "url": "https://abbentzonsvej45.probo.dk",
+  "vq": null,
+  "rule": "ingen statustekst",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-bentzonsvej",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [19], foreningen har [45]",
+    "page_status": "open",
+    "page_vq": "Knap: “Tilmeld dig listen”",
+    "s": "nv"
+   },
+   {
+    "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-bentzonsvej-16",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [16], foreningen har [45]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-bentzonsvej-38-til-44",
+    "affil": false,
+    "affil_rule": "ingen",
+    "affil_reason": "Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://abbentzonsvej45.probo.dk",
+    "affil": true,
+    "affil_rule": "A",
+    "affil_reason": "Gade og husnummer passer (bentzonsvej 45)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://bentzonsvej17-19.dk/",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [17, 19], foreningen har [45]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://bentzonsvej17-19.dk/contact",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [17, 19], foreningen har [45]",
+    "page_status": "open",
+    "page_vq": "Knap: “https://app.waitly.dk/signup/0735100e-6d73-487d-975c-5c079f3bb3c7”",
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 417,
+  "n": "A/B Gl. Kongevej 94 m.fl.",
+  "ad": "Gammel Kongevej 94, 1850 Frederiksberg C",
+  "a": "Frederiksberg C",
+  "why": [
+   "afvist match med statustekst (open): https://www.andelsnoglen.dk/venteliste – Sidens postnummer [2720, 2770, 2770, 2300, 2650, 1754, 2700, 2100, 2000, 2300, 2650, 2200] passer ikke til bydelen Frederiksberg C"
+  ],
+  "s": "nv",
+  "url": "https://www.andelsnoglen.dk/andelsboliger/Q4LLK1",
+  "vq": null,
+  "rule": "ingen statustekst",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://www.andelsnoglen.dk/andelsboliger/Q4LLK1",
+    "affil": true,
+    "affil_rule": "A",
+    "affil_reason": "Gade og husnummer passer (gammelkongevej 94)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://www.andelsnoglen.dk/venteliste",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [2720, 2770, 2770, 2300, 2650, 1754, 2700, 2100, 2000, 2300, 2650, 2200] passer ikke til bydelen Frederiksberg C",
+    "page_status": "open",
+    "page_vq": "Knap: “Skriv dig op”",
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 472,
+  "n": "A/B Holger Danskes Vej 29-37",
+  "ad": "Holger Danskes Vej 29, 2000 Frederiksberg",
+  "a": "Frederiksberg",
+  "why": [
+   "afvist match med statustekst (open): https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-holger-danskes-vej-86-88 – Siden viser samme gade med husnummer [88], foreningen har [29, 31, 33, 35, 37]"
+  ],
+  "s": "nv",
+  "url": "https://holgerdanskesvej29-37.probo.dk",
+  "vq": null,
+  "rule": "ingen statustekst",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-holger-danskes-vej-86-88",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [88], foreningen har [29, 31, 33, 35, 37]",
+    "page_status": "open",
+    "page_vq": "Knap: “Tilmeld dig listen”",
+    "s": "nv"
+   },
+   {
+    "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-holger-danskes-vej-4-til-10",
+    "affil": false,
+    "affil_rule": "ingen",
+    "affil_reason": "Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://holgerdanskesvej29-37.probo.dk",
+    "affil": true,
+    "affil_rule": "A",
+    "affil_reason": "Gade og husnummer passer (holgerdanskesvej 29)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 474,
+  "n": "A/B Holger Danskes Vej 4-10",
+  "ad": "Holger Danskes Vej 4, 2000 Frederiksberg",
+  "a": "Frederiksberg",
+  "why": [
+   "afvist match med statustekst (open): https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-holger-danskes-vej-86-88 – Siden viser samme gade med husnummer [88], foreningen har [4, 6, 8, 10]",
+   "afvist match med statustekst (open): https://waitly.eu/da/foreninger/2000-frederiksberg/holger-danskes-vej-77-79-bogoevej-7 – Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)"
+  ],
+  "s": "nv",
+  "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-holger-danskes-vej-4-til-10",
+  "vq": null,
+  "rule": "ingen statustekst",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-holger-danskes-vej-86-88",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [88], foreningen har [4, 6, 8, 10]",
+    "page_status": "open",
+    "page_vq": "Knap: “Tilmeld dig listen”",
+    "s": "nv"
+   },
+   {
+    "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-holger-danskes-vej-4-til-10",
+    "affil": true,
+    "affil_rule": "B",
+    "affil_reason": "Waitly-navnet svarer præcist til foreningens navn",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/holger-danskes-vej-77-79-bogoevej-7",
+    "affil": false,
+    "affil_rule": "ingen",
+    "affil_reason": "Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
+    "page_status": "open",
+    "page_vq": "Knap: “Tilmeld dig listen”",
+    "s": "nv"
+   },
+   {
+    "url": "https://holgerbogoe.probo.dk/",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [77, 79], foreningen har [4, 6, 8, 10]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 527,
+  "n": "A/B Langelandsvej 19",
+  "ad": "Langelandsvej 19, 2000 Frederiksberg",
+  "a": "Frederiksberg",
+  "why": [
+   "afvist match med statustekst (open): https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-langelandsvej-28-til-44 – Siden viser samme gade med husnummer [32], foreningen har [19]"
+  ],
+  "s": "nv",
+  "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-langelandsvej-15",
+  "vq": null,
+  "rule": "tilknytning afvist: Siden viser samme gade med husnummer [15], foreningen har [19]",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-langelandsvej-15",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [15], foreningen har [19]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-langelandsvej-28-til-44",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [32], foreningen har [19]",
+    "page_status": "open",
+    "page_vq": "Knap: “Tilmeld dig listen”",
+    "s": "nv"
+   },
+   {
+    "url": "https://langelandsvej19langelandsplads1.probo.dk",
+    "affil": false,
+    "affil_rule": "ingen",
+    "affil_reason": "Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://www.abf-langelandsvej28-44.dk/",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [28, 30, 32, 34, 36, 38, 40, 42, 44], foreningen har [19]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://www.abf-langelandsvej28-44.dk/venteliste",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [28, 30, 32, 34, 36, 38, 40, 42, 44], foreningen har [19]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://www.abf-langelandsvej28-44.dk/venteliste/børn-af-andelshavere",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [28, 30, 32, 34, 36, 38, 40, 42, 44], foreningen har [19]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://www.abf-langelandsvej28-44.dk/venteliste/ekstern-venteliste",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [28, 30, 32, 34, 36, 38, 40, 42, 44], foreningen har [19]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 528,
+  "n": "A/B Langelandsvej 35 / Langelands Plads 2",
+  "ad": "Langelands Plads 2, 2000 Frederiksberg",
+  "a": "Frederiksberg",
+  "why": [
+   "afvist match med statustekst (open): https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-langelandsvej-28-til-44 – Siden viser samme gade med husnummer [32], foreningen har [35]"
+  ],
+  "s": "nv",
+  "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-langelandsvej-28-til-44",
+  "vq": null,
+  "rule": "tilknytning afvist: Siden viser samme gade med husnummer [32], foreningen har [35]",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-langelandsvej-28-til-44",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [32], foreningen har [35]",
+    "page_status": "open",
+    "page_vq": "Knap: “Tilmeld dig listen”",
+    "s": "nv"
+   },
+   {
+    "url": "https://www.abf-langelandsvej28-44.dk/",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [28, 30, 32, 34, 36, 38, 40, 42, 44], foreningen har [35]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://www.abf-langelandsvej28-44.dk/venteliste",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [28, 30, 32, 34, 36, 38, 40, 42, 44], foreningen har [35]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://www.abf-langelandsvej28-44.dk/venteliste/børn-af-andelshavere",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [28, 30, 32, 34, 36, 38, 40, 42, 44], foreningen har [35]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://www.abf-langelandsvej28-44.dk/venteliste/ekstern-venteliste",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [28, 30, 32, 34, 36, 38, 40, 42, 44], foreningen har [35]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 693,
+  "n": "A/B Sine",
+  "ad": "Frederiksvej 27, 2000 Frederiksberg",
+  "a": "Frederiksberg",
+  "why": [
+   "afvist match med statustekst (open): https://www.andelsnoglen.dk/venteliste – Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)"
+  ],
+  "s": "nv",
+  "url": "https://www.andelsnoglen.dk/andelsboliger/8YSCY0",
+  "vq": null,
+  "rule": "ingen statustekst",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://www.andelsnoglen.dk/andelsboliger/8YSCY0",
+    "affil": true,
+    "affil_rule": "A",
+    "affil_reason": "Gade og husnummer passer (frederiksvej 27)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://www.andelsnoglen.dk/venteliste",
+    "affil": false,
+    "affil_rule": "ingen",
+    "affil_reason": "Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
+    "page_status": "open",
+    "page_vq": "Knap: “Skriv dig op”",
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 715,
+  "n": "A/B Steenwinkelsvej 17",
+  "ad": "Steenwinkelsvej 17, 1966 Frederiksberg C",
+  "a": "Frederiksberg C",
+  "why": [
+   "afvist match med statustekst (open): https://www.andelsnoglen.dk/venteliste – Sidens postnummer [2720, 2770, 2770, 2300, 2650, 1754, 2700, 2100, 2000, 2300, 2650, 2200] passer ikke til bydelen Frederiksberg C"
+  ],
+  "s": "nv",
+  "url": "https://www.andelsnoglen.dk/andelsboliger/EQ8WDR",
+  "vq": null,
+  "rule": "ingen statustekst",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://www.andelsnoglen.dk/andelsboliger/EQ8WDR",
+    "affil": true,
+    "affil_rule": "A",
+    "affil_reason": "Gade og husnummer passer (steenwinkelsvej 13)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://www.andelsnoglen.dk/venteliste",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [2720, 2770, 2770, 2300, 2650, 1754, 2700, 2100, 2000, 2300, 2650, 2200] passer ikke til bydelen Frederiksberg C",
+    "page_status": "open",
+    "page_vq": "Knap: “Skriv dig op”",
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 733,
+  "n": "A/B TH",
+  "ad": "J.M. Thieles Vej 1A, 1961 Frederiksberg C",
+  "a": "Frederiksberg C",
+  "why": [
+   "afvist match med statustekst (open): https://www.andelsnoglen.dk/venteliste – Sidens postnummer [2720, 2770, 2770, 2300, 2650, 1754, 2700, 2100, 2000, 2300, 2650, 2200] passer ikke til bydelen Frederiksberg C"
+  ],
+  "s": "nv",
+  "url": "https://www.andelsnoglen.dk/andelsboliger/BQKM0",
+  "vq": null,
+  "rule": "ingen statustekst",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://www.andelsnoglen.dk/andelsboliger/BQKM0",
+    "affil": true,
+    "affil_rule": "A",
+    "affil_reason": "Gade og husnummer passer (jmthielesvej 1)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://www.andelsnoglen.dk/venteliste",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [2720, 2770, 2770, 2300, 2650, 1754, 2700, 2100, 2000, 2300, 2650, 2200] passer ikke til bydelen Frederiksberg C",
+    "page_status": "open",
+    "page_vq": "Knap: “Skriv dig op”",
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 775,
+  "n": "A/B Ahornsgade 12-14",
+  "ad": "Ahornsgade 12, 2200 København N",
+  "a": "Nørrebro",
+  "why": [
+   "afvist match med statustekst (open): https://waitly.eu/da/foreninger/2450-koebenhavn-sv/andelsboligforeningen-stubmoellegaarden – Waitly-stiens postnummer 2450 passer ikke til bydelen Nørrebro"
+  ],
+  "s": "nv",
+  "url": "https://waitly.eu/da/foreninger/2450-koebenhavn-sv/andelsboligforeningen-stubmoellegaarden",
+  "vq": null,
+  "rule": "tilknytning afvist: Waitly-stiens postnummer 2450 passer ikke til bydelen Nørrebro",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://waitly.eu/da/foreninger/2450-koebenhavn-sv/andelsboligforeningen-stubmoellegaarden",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Waitly-stiens postnummer 2450 passer ikke til bydelen Nørrebro",
+    "page_status": "open",
+    "page_vq": "Knap: “Tilmeld dig listen”",
+    "s": "nv"
+   },
+   {
+    "url": "https://stubnet.probo.dk",
+    "affil": false,
+    "affil_rule": "ingen",
+    "affil_reason": "Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 780,
+  "n": "A/B Assensgade 10-12",
+  "ad": "Assensgade 10, 2100 København Ø",
+  "a": "Østerbro",
+  "why": [
+   "afvist match med statustekst (open): https://waitly.eu/da/foreninger/2450-koebenhavn-sv/andelsboligforeningen-stubmoellegaarden – Waitly-stiens postnummer 2450 passer ikke til bydelen Østerbro"
+  ],
+  "s": "nv",
+  "url": "https://waitly.eu/da/foreninger/2450-koebenhavn-sv/andelsboligforeningen-stubmoellegaarden",
+  "vq": null,
+  "rule": "tilknytning afvist: Waitly-stiens postnummer 2450 passer ikke til bydelen Østerbro",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://waitly.eu/da/foreninger/2450-koebenhavn-sv/andelsboligforeningen-stubmoellegaarden",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Waitly-stiens postnummer 2450 passer ikke til bydelen Østerbro",
+    "page_status": "open",
+    "page_vq": "Knap: “Tilmeld dig listen”",
+    "s": "nv"
+   },
+   {
+    "url": "https://stubnet.probo.dk",
+    "affil": false,
+    "affil_rule": "ingen",
+    "affil_reason": "Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 786,
+  "n": "A/B Blågårds Plads 8-10",
+  "ad": "Blågårds Plads 8, 2200 København N",
+  "a": "Nørrebro",
+  "why": [
+   "afvist match med statustekst (open): https://www.andelsnoglen.dk/venteliste – Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)"
+  ],
+  "s": "nv",
+  "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/andelsboligforeningen-blaagaards-plads-8-10",
+  "vq": null,
+  "rule": "ingen statustekst",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/andelsboligforeningen-blaagaards-plads-8-10",
+    "affil": true,
+    "affil_rule": "A",
+    "affil_reason": "Gade og husnummer passer (blaagaardsplads 8)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://www.andelsnoglen.dk/andelsboliger/YB9663",
+    "affil": true,
+    "affil_rule": "A",
+    "affil_reason": "Gade og husnummer passer (blaagaardsplads 8)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://www.andelsnoglen.dk/venteliste",
+    "affil": false,
+    "affil_rule": "ingen",
+    "affil_reason": "Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
+    "page_status": "open",
+    "page_vq": "Knap: “Skriv dig op”",
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 789,
+  "n": "A/B Esro",
+  "ad": "Esromgade 6, 2200 København N",
+  "a": "Nørrebro",
+  "why": [
+   "afvist match med statustekst (closed): https://ab-jaeger.dk/salg-og-leje/ventelisten/ – Sidens postnummer [2500] passer ikke til bydelen Nørrebro"
+  ],
+  "s": "nv",
+  "url": "https://ab-jaeger.dk",
+  "vq": null,
+  "rule": "tilknytning afvist: Sidens postnummer [2500] passer ikke til bydelen Nørrebro",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://ab-jaeger.dk",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [2500] passer ikke til bydelen Nørrebro",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://ab-jaeger.dk/salg-og-leje/",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [2500] passer ikke til bydelen Nørrebro",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://ab-jaeger.dk/salg-og-leje/ventelisten/",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [2500] passer ikke til bydelen Nørrebro",
+    "page_status": "closed",
+    "page_vq": "EKSTERN VENTELISTE ER LUKKET !",
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 791,
+  "n": "A/B Ewaldsgade 12",
+  "ad": "Ewaldsgade 12, 2200 København N",
+  "a": "Nørrebro",
+  "why": [
+   "afvist match med statustekst (closed): https://ab-jaeger.dk/salg-og-leje/ventelisten/ – Sidens postnummer [2500] passer ikke til bydelen Nørrebro"
+  ],
+  "s": "nv",
+  "url": "https://ab-jaeger.dk",
+  "vq": null,
+  "rule": "tilknytning afvist: Sidens postnummer [2500] passer ikke til bydelen Nørrebro",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://ab-jaeger.dk",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [2500] passer ikke til bydelen Nørrebro",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://ab-jaeger.dk/salg-og-leje/",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [2500] passer ikke til bydelen Nørrebro",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://ab-jaeger.dk/salg-og-leje/ventelisten/",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [2500] passer ikke til bydelen Nørrebro",
+    "page_status": "closed",
+    "page_vq": "EKSTERN VENTELISTE ER LUKKET !",
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 800,
+  "n": "A/B Hørsholmsgade 14-16",
+  "ad": "Hørsholmsgade 14, 2200 København N",
+  "a": "Nørrebro",
+  "why": [
+   "afvist match med statustekst (closed): https://ab-jaeger.dk/salg-og-leje/ventelisten/ – Sidens postnummer [2500] passer ikke til bydelen Nørrebro"
+  ],
+  "s": "nv",
+  "url": "https://ab-jaeger.dk/%C2%A7%C2%A7-og-dokumenter/matrikelnumre/",
+  "vq": null,
+  "rule": "tilknytning afvist: Sidens postnummer [2500] passer ikke til bydelen Nørrebro",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://ab-jaeger.dk/%C2%A7%C2%A7-og-dokumenter/matrikelnumre/",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [2500] passer ikke til bydelen Nørrebro",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://ab-jaeger.dk/salg-og-leje/",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [2500] passer ikke til bydelen Nørrebro",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://ab-jaeger.dk/salg-og-leje/ventelisten/",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [2500] passer ikke til bydelen Nørrebro",
+    "page_status": "closed",
+    "page_vq": "EKSTERN VENTELISTE ER LUKKET !",
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 803,
+  "n": "A/B Jæger",
+  "ad": "Jægersborggade 2, 2200 København N",
+  "a": "Nørrebro",
+  "why": [
+   "status closed",
+   "konflikt"
+  ],
+  "s": "closed",
+  "url": "https://ab-jaeger.dk/salg-og-leje/ventelisten/",
+  "vq": "EKSTERN VENTELISTE ER LUKKET !",
+  "rule": "manuel: Konflikt: Waitly-knap mod udtrykkelig lukketekst for den eksterne liste på foreningens eget domæne (ab-jaeger.dk, oplyst som hjemmeside på Waitly-siden). Den specifikke tekst vægtes (statusregel 1).",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/andelsboligforeningen-jaeger",
+    "affil": true,
+    "affil_rule": "B",
+    "affil_reason": "Waitly-navnet svarer præcist til foreningens navn",
+    "page_status": "open",
+    "page_vq": "Knap: “Tilmeld dig listen”",
+    "s": "open"
+   },
+   {
+    "url": "https://ab-jaeger.dk/salg-og-leje/ventelisten/",
+    "affil": true,
+    "affil_rule": "C",
+    "affil_reason": "Foreningens eget domæne/administratorside (ab-jaeger.dk)",
+    "page_status": "closed",
+    "page_vq": "EKSTERN VENTELISTE ER LUKKET !",
+    "s": "closed"
+   },
+   {
+    "url": "https://ab-jaeger.dk/salg-og-leje/",
+    "affil": true,
+    "affil_rule": "C",
+    "affil_reason": "Foreningens eget domæne/administratorside (ab-jaeger.dk)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://ab-jaeger.dk",
+    "affil": true,
+    "affil_rule": "C",
+    "affil_reason": "Foreningens eget domæne/administratorside (ab-jaeger.dk)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://ab-jaeger.dk/salg-og-leje/",
+    "affil": true,
+    "affil_rule": "C",
+    "affil_reason": "Foreningens eget domæne/administratorside (ab-jaeger.dk)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://ab-jaeger.dk/salg-og-leje/ventelisten/",
+    "affil": true,
+    "affil_rule": "C",
+    "affil_reason": "Foreningens eget domæne/administratorside (ab-jaeger.dk)",
+    "page_status": "closed",
+    "page_vq": "EKSTERN VENTELISTE ER LUKKET !",
+    "s": "closed"
+   }
+  ]
+ },
+ {
+  "id": 809,
+  "n": "A/B Nørreblå",
+  "ad": "Jægersborggade 1, 2200 København N",
+  "a": "Nørrebro",
+  "why": [
+   "afvist match med statustekst (closed): https://ab-jaeger.dk/salg-og-leje/ventelisten/ – Sidens postnummer [2500] passer ikke til bydelen Nørrebro"
+  ],
+  "s": "nv",
+  "url": "https://ab-jaeger.dk",
+  "vq": null,
+  "rule": "tilknytning afvist: Sidens postnummer [2500] passer ikke til bydelen Nørrebro",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://ab-jaeger.dk",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [2500] passer ikke til bydelen Nørrebro",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://ab-jaeger.dk/salg-og-leje/",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [2500] passer ikke til bydelen Nørrebro",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://ab-jaeger.dk/salg-og-leje/ventelisten/",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [2500] passer ikke til bydelen Nørrebro",
+    "page_status": "closed",
+    "page_vq": "EKSTERN VENTELISTE ER LUKKET !",
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 819,
+  "n": "A/B Thor & Mimer",
+  "ad": "Thorsgade 67, 2200 København N",
+  "a": "Nørrebro",
+  "why": [
+   "afvist match med statustekst (open): https://www.ab-thor.dk/koeb-og-salg/venteliste/ – Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)"
+  ],
+  "s": "open",
+  "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/a-b-thor-mimer",
+  "vq": "Knap: “Tilmeld dig listen”",
+  "rule": "waitly-signup-knap",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/a-b-thor-mimer",
+    "affil": true,
+    "affil_rule": "B",
+    "affil_reason": "Waitly-navnet svarer præcist til foreningens navn",
+    "page_status": "open",
+    "page_vq": "Knap: “Tilmeld dig listen”",
+    "s": "open"
+   },
+   {
+    "url": "https://www.ab-thor.dk",
+    "affil": false,
+    "affil_rule": "ingen",
+    "affil_reason": "Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://www.ab-thor.dk/koeb-og-salg/venteliste/",
+    "affil": false,
+    "affil_rule": "ingen",
+    "affil_reason": "Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
+    "page_status": "open",
+    "page_vq": "Knap: “A/B Thors eksterne venteliste”",
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 822,
+  "n": "A/B Thorsgade 87 m.fl.",
+  "ad": "Thorsgade 87, 2200 København N",
+  "a": "Nørrebro",
+  "why": [
+   "afvist match med statustekst (open): https://www.ab-thor.dk/koeb-og-salg/venteliste/ – Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)"
+  ],
+  "s": "nv",
+  "url": "https://www.ab-thor.dk",
+  "vq": null,
+  "rule": "tilknytning afvist: Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://www.ab-thor.dk",
+    "affil": false,
+    "affil_rule": "ingen",
+    "affil_reason": "Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://www.ab-thor.dk/koeb-og-salg/venteliste/",
+    "affil": false,
+    "affil_rule": "ingen",
+    "affil_reason": "Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
+    "page_status": "open",
+    "page_vq": "Knap: “A/B Thors eksterne venteliste”",
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 831,
+  "n": "A/B Aabo",
+  "ad": "Hillerødgade 25A, 2200 København N",
+  "a": "Nørrebro",
+  "why": [
+   "afvist match med statustekst (closed): https://aabonet.probo.dk/ – Sidens postnummer [1300] passer ikke til bydelen Nørrebro"
+  ],
+  "s": "nv",
+  "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/a-b-aabo",
+  "vq": null,
+  "rule": "ingen statustekst",
+  "acc": "indstilling",
+  "pages": [
+   {
+    "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/a-b-aabo",
+    "affil": true,
+    "affil_rule": "B",
+    "affil_reason": "Waitly-navnet svarer præcist til foreningens navn",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://aabonet.probo.dk/",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [1300] passer ikke til bydelen Nørrebro",
+    "page_status": "closed",
+    "page_vq": "OBS! - FORENINGENS VENTELISTER ER LUKKEDE OG DET ER IKKE MULIGT AT BLIVE SKREVET OP.",
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 833,
+  "n": "A/B Classensgade 13",
+  "ad": "Classensgade 13, 2100 København Ø",
+  "a": "Østerbro",
+  "why": [
+   "afvist match med statustekst (open): https://waitly.eu/da/foreninger/2100-koebenhavn-oe/a-b-classensgade-43-45 – Siden viser samme gade med husnummer [43], foreningen har [13]"
+  ],
+  "s": "nv",
+  "url": "https://waitly.eu/da/foreninger/2100-koebenhavn-oe/a-b-classensgade-43-45",
+  "vq": null,
+  "rule": "tilknytning afvist: Siden viser samme gade med husnummer [43], foreningen har [13]",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://waitly.eu/da/foreninger/2100-koebenhavn-oe/a-b-classensgade-43-45",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [43], foreningen har [13]",
+    "page_status": "open",
+    "page_vq": "Knap: “Tilmeld dig listen”",
+    "s": "nv"
+   },
+   {
+    "url": "https://abclassensgade.probo.dk",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [10, 12, 14, 16, 18, 20], foreningen har [13]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 854,
+  "n": "A/B Ryparken",
+  "ad": "Lyngbyvej 132, 2100 København Ø",
+  "a": "Østerbro",
+  "why": [
+   "afvist match med statustekst (open): https://waitly.eu/da/foreninger/2100-kobenhavn/2040-ab-ryparken – Siden viser samme gade med husnummer [126], foreningen har [132]"
+  ],
+  "s": "nv",
+  "url": "https://waitly.eu/da/foreninger/2100-kobenhavn/2040-ab-ryparken",
+  "vq": null,
+  "rule": "tilknytning afvist: Siden viser samme gade med husnummer [126], foreningen har [132]",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://waitly.eu/da/foreninger/2100-kobenhavn/2040-ab-ryparken",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [126], foreningen har [132]",
+    "page_status": "open",
+    "page_vq": "Knap: “Tilmeld dig listen”",
+    "s": "nv"
+   },
+   {
+    "url": "https://www.ryparken.dk",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [128], foreningen har [132]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 861,
+  "n": "A/B Svanemøllebo",
+  "ad": "Østerbrogade 226, 2100 København Ø",
+  "a": "Østerbro",
+  "why": [
+   "afvist match med statustekst (closed): http://svanemoellebo.dk/DK/Venteliste.aspx – Siden viser samme gade med husnummer [234], foreningen har [226]"
+  ],
+  "s": "nv",
+  "url": "http://svanemoellebo.dk/DK.aspx",
+  "vq": null,
+  "rule": "tilknytning afvist: Siden viser samme gade med husnummer [234], foreningen har [226]",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "http://svanemoellebo.dk/DK.aspx",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [234], foreningen har [226]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "http://svanemoellebo.dk/DK/Venteliste.aspx",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [234], foreningen har [226]",
+    "page_status": "closed",
+    "page_vq": "Ekstern venteliste ( LUKKET FOR OPSKRIVNING)",
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 870,
+  "n": "A/B Bådsmandsstræde 10 A-B",
+  "ad": "Bådsmandsstræde 10A, 1407 København K",
+  "a": "Indre By",
+  "why": [
+   "afvist match med statustekst (closed): https://ab-jaeger.dk/salg-og-leje/ventelisten/ – Sidens postnummer [2500] passer ikke til bydelen Indre By"
+  ],
+  "s": "nv",
+  "url": "https://ab-jaeger.dk",
+  "vq": null,
+  "rule": "tilknytning afvist: Sidens postnummer [2500] passer ikke til bydelen Indre By",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://ab-jaeger.dk",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [2500] passer ikke til bydelen Indre By",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://ab-jaeger.dk/salg-og-leje/",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [2500] passer ikke til bydelen Indre By",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://ab-jaeger.dk/salg-og-leje/ventelisten/",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [2500] passer ikke til bydelen Indre By",
+    "page_status": "closed",
+    "page_vq": "EKSTERN VENTELISTE ER LUKKET !",
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 885,
+  "n": "A/B Prinsesse Sofie",
+  "ad": "Prinsessegade 7A, 1422 København K",
+  "a": "Indre By",
+  "why": [
+   "afvist match med statustekst (open): https://flatr.dk/ventelister/ab-carla – Sidens postnummer [2100] passer ikke til bydelen Indre By"
+  ],
+  "s": "nv",
+  "url": "https://flatr.dk/ventelister/ab-carla",
+  "vq": null,
+  "rule": "tilknytning afvist: Sidens postnummer [2100] passer ikke til bydelen Indre By",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://flatr.dk/ventelister/ab-carla",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [2100] passer ikke til bydelen Indre By",
+    "page_status": "open",
+    "page_vq": "Knap: “Start opskrivning”",
+    "s": "nv"
+   },
+   {
+    "url": "https://www.abcarla.dk",
+    "affil": false,
+    "affil_rule": "ingen",
+    "affil_reason": "Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://www.abcarla.dk/venteliste/",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [2200] passer ikke til bydelen Indre By",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   }
+  ]
+ }
+]
