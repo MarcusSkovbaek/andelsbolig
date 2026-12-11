@@ -57,6 +57,13 @@ def save_json(path: str, obj, indent: int | None = 1) -> None:
     os.replace(tmp, path)
 
 
+def load_records() -> list[dict]:
+    """Foreningerne: Andelsbasen/prototype (foreninger.json) + nye fundet på Waitly (foreninger_waitly.json)."""
+    base = load_json("foreninger.json") or load_json("recs_seed.json") or []
+    ids = {r["id"] for r in base}
+    return base + [r for r in (load_json("foreninger_waitly.json", []) or []) if r["id"] not in ids]
+
+
 # ---------------------------------------------------------------- normalisering
 _PREFIX = re.compile(
     r"^(andelsboligforeningen|andelsboligforening|andelsforeningen|a\s*/\s*b|a\.b\.|a\s+b|abf|ab|a-b|e/f|i/s)\b[\s\-.:,]*",

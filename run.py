@@ -2,13 +2,13 @@
 """Andelsbolig-ventelister – kør pipelinen.
 
     python run.py --all                 # hele pipelinen
-    python run.py --step read           # ét trin: collect | match | read | validate | build
+    python run.py --step waitly         # ét trin: collect | match | read | waitly | validate | build
     python run.py --step read --limit 20
     python run.py --from validate       # fra et trin og frem
     python run.py --test                # unit-tests
-    python run.py --update              # planlagt opdatering (2× dagligt): read → validate → build,
-                                        # venteliste-sider hentes igen, hvis den gemte kopi er > 10 t gammel;
-                                        # collect + match køres med, når de er > 7 dage gamle (eller med --full)
+    python run.py --update              # planlagt opdatering (2× dagligt): waitly → validate → build;
+                                        # Waitly-siderne hentes igen, hvis den gemte kopi er > 10 t gammel;
+                                        # collect + match + read køres med, når de er > 7 dage gamle (eller med --full)
 """
 import datetime
 import json
@@ -20,7 +20,7 @@ import unittest
 ROOT = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(ROOT, "pipeline"))
 
-STEPS = ["collect", "match", "read", "validate", "build"]
+STEPS = ["collect", "match", "read", "waitly", "validate", "build"]
 
 
 def run_step(name, args):
@@ -68,13 +68,13 @@ def update(args) -> int:
     full = args.full or not last_full or (now - datetime.datetime.fromisoformat(last_full)).days >= 7
     before = _counts()
     if full:
-        # Andelsbasen hentes højst ugentligt (2,5 s mellem kald); gemte kopier op til 7 dage genbruges.
+        # Andelsbasen og foreningernes egne sider (kun til links/beskrivelser) hentes højst ugentligt.
         os.environ["ANDEL_MAX_AGE_HOURS"] = str(7 * 24)
-        for s in ("collect", "match"):
+        for s in ("collect", "match", "read"):
             run_step(s, args)
         state["last_full"] = now.isoformat(timespec="seconds")
     os.environ["ANDEL_MAX_AGE_HOURS"] = str(args.max_age_hours)
-    for s in ("read", "validate", "build"):
+    for s in ("waitly", "validate", "build"):
         run_step(s, args)
     after = _counts()
     state.update(last_update=now.isoformat(timespec="seconds"), counts=after, counts_before=before, full=full)

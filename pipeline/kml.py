@@ -13,7 +13,7 @@ from build_web import load_recs, make_meta  # noqa: E402
 
 STATUS = [("open", "Åben for tilmelding", "#2e7d4f"),
           ("closed", "Lukket for tilmelding", "#b3392f"),
-          ("nv", "Ikke verificeret", "#8a8a8a")]
+          ("nv", "Ikke oplyst", "#8a8a8a")]
 ACC = {"alle": "Alle kan skrive sig op", "indstilling": "Kræver indstilling fra andelshaver",
        "beboere": "Kun for beboere"}
 ST = {"Vanløse": (55.6873, 12.4914), "Flintholm": (55.6858, 12.4995), "Lindevang": (55.6836, 12.5131), "Fasanvej": (55.6815, 12.5229), "Frederiksberg": (55.6812, 12.5317), "Forum": (55.6818, 12.5524), "Nørreport": (55.6835, 12.5713), "Kongens Nytorv": (55.6797, 12.5857), "Christianshavn": (55.6722, 12.5916), "Amagerbro": (55.6633, 12.6025), "Lergravsparken": (55.6621, 12.6165), "Øresund": (55.6612, 12.629), "Amager Strand": (55.6564, 12.6326), "Femøren": (55.6449, 12.6383), "Kastrup": (55.6356, 12.6469), "Lufthavnen": (55.6303, 12.6493), "Islands Brygge": (55.6633, 12.5852), "DR Byen": (55.656, 12.589), "Sundby": (55.6452, 12.5858), "Bella Center": (55.638, 12.583), "Ørestad": (55.629, 12.5794), "Vestamager": (55.6191, 12.5757), "Rådhuspladsen": (55.676, 12.569), "København H": (55.6726, 12.5642), "Frederiksberg Allé": (55.674, 12.547), "Aksel Møllers Have": (55.6862, 12.534), "Nuuks Plads": (55.689, 12.543), "Nørrebros Runddel": (55.6945, 12.539), "Nørrebro": (55.7005, 12.5375), "Skjolds Plads": (55.703, 12.549), "Vibenshus Runddel": (55.7065, 12.564), "Poul Henningsens Plads": (55.709, 12.577), "Trianglen": (55.699, 12.577), "Østerport": (55.693, 12.586), "Marmorkirken": (55.6855, 12.5895), "Gammel Strand": (55.678, 12.579), "Nordhavn": (55.7055, 12.59), "Orientkaj": (55.712, 12.596), "Enghave Plads": (55.668, 12.545), "Havneholmen": (55.662, 12.559), "Enghave Brygge": (55.656, 12.555), "Sluseholmen": (55.646, 12.545), "Mozarts Plads": (55.648, 12.533), "København Syd": (55.655, 12.515)}
@@ -42,7 +42,7 @@ def cdata(s):
 
 def desc_html(r):
     e = escape
-    st = dict((k, n) for k, n, _ in STATUS).get(r.get("s"), "Ikke verificeret")
+    st = dict((k, n) for k, n, _ in STATUS).get(r.get("s"), "Ikke oplyst")
     parts = ["<b>Status:</b> " + e(st),
              "<b>Adgang:</b> " + e(ACC.get(r.get("acc"), ACC["alle"])),
              "<b>Adresse:</b> %s (%s)" % (e(r.get("ad") or ""), e(r.get("a") or ""))]

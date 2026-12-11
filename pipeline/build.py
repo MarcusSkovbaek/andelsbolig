@@ -21,7 +21,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from classify import NEVER_SOURCE, host_of, street_numbers  # noqa: E402
-from common import TODAY, WEB, area_for_zip, dpath, fold, load_json, save_json  # noqa: E402
+from common import load_records, TODAY, WEB, area_for_zip, dpath, fold, load_json, save_json  # noqa: E402
 
 OLD_STATUS_NOTES = re.compile(
     r"(Andelsbasen[^.]*\.?|Status ukendt\.?|Ingen venteliste-oplysninger fundet online[^.]*\.?|Intet fundet\.?|"
@@ -167,29 +167,48 @@ def wait_years(w: str | None):
     return [round(lo, 2), round(hi, 2)]
 
 
+def waitly_coord(r: dict, v: dict, wpages: dict):
+    """Koordinat fra den tilknyttede Waitly-side, men kun når Waitly-adressen har
+    samme gade og husnummer som foreningens adresse (ellers beholdes den gamle)."""
+    urls = v.get("waitly") or []
+    urls = [urls] if isinstance(urls, str) else list(urls)
+    mine = street_numbers(r.get("ad") or "")
+    for a in (a for u in urls for a in (wpages.get(u) or {}).get("addresses") or []):
+        if a.get("lat") is None or a.get("lng") is None:
+            continue
+        for k, nums in street_numbers(a.get("text") or "").items():
+            if set(nums) & set(mine.get(k, ())):
+                return [round(float(a["lat"]), 6), round(float(a["lng"]), 6)]
+    return None
+
+
 def run(args=None) -> list[dict]:
-    base = load_json("foreninger.json") or load_json("recs_seed.json")
+    base = load_records()
     val = load_json("validated.json", {}) or {}
+    wpages = {e["url"]: e for e in (load_json("waitly.json", []) or []) if e.get("url")}
     st = stations()
     out = []
     for r0 in base:
         r = {k: v for k, v in r0.items() if not k.startswith("ab_") and k not in ("candidates",)}
         v = val.get(str(r["id"])) or {}
-        # ---- status: KUN fra validering
+        # ---- status: KUN fra Waitly (via validering)
         s = v.get("s") or "nv"
         r["s"] = s
         r["acc"] = v.get("acc") or "alle"
+        r["home"] = v.get("home") or None  # foreningens egen hjemmeside (kun som link, aldrig statuskilde)
+        r["lists"] = v.get("lists") or []
+        r["vurl"], r["vq"], r["vdate"] = None, None, None
         if s in ("open", "closed"):
             r["vurl"], r["vq"], r["vdate"] = v.get("url"), v.get("vq"), v.get("vdate")
-            src = "Waitly" if "waitly.eu" in (r["vurl"] or "") else "foreningens/administrators side"
-            r["src"] = f"{src} · aflæst {dk(r['vdate'])}"
+            r["src"] = f"Waitly · aflæst {dk(r['vdate'])}"
+        elif v.get("url"):
+            r["vurl"], r["vdate"] = v["url"], v.get("vdate")
+            r["src"] = (f"Waitly er uklar om tilmelding · aflæst {dk(r['vdate'])}" if (v.get("rule") or "").startswith("Waitly er uklar")
+                        else f"Foreningen har ingen ventelister på Waitly · aflæst {dk(r['vdate'])}")
+        elif v.get("conflict"):
+            r["src"] = "Flere Waitly-sider for foreningen viser forskellig status"
         else:
-            r["vurl"], r["vq"], r["vdate"] = None, None, None
-            r["src"] = "Ingen status kunne aflæses på en venteliste-side"
-            if v.get("url") and any(p.get("affil") for p in v.get("pages", [])):
-                r["vurl"] = v["url"]  # tilknyttet side uden statustekst: vis som kilde, men uden status
-                r["vdate"] = v.get("vdate")
-                r["src"] = f"Ingen status på foreningens side · aflæst {dk(v.get('vdate'))}"
+            r["src"] = "Ikke fundet på Waitly"
         # ---- noter: fjern gamle statusnoter, tilføj nye
         # hele sætninger med gamle statusudsagn fjernes (ikke kun et udsnit af dem)
         sents = re.split(r"(?<=[.!?;])\s+(?=[A-ZÆØÅ0-9])", r.get("note") or "")
@@ -200,29 +219,14 @@ def run(args=None) -> list[dict]:
         if re.fullmatch(r"[\d.\s]*", note or ""):
             note = ""
         notes = [note + "." if note else ""]
-        if v.get("note"):
-            notes.append(v["note"])
-        if v.get("conflict") and not v.get("manual"):
-            notes.append("Siderne er uenige om status – derfor Ikke verificeret.")
-        if s == "nv":
-            rej = [p for p in v.get("pages", []) if not p.get("affil")]
-            if rej and not any(p.get("affil") for p in v.get("pages", [])):
-                notes.append("Fundne sider kunne ikke knyttes sikkert til foreningen.")
+        if s == "nv" and not r["vurl"]:
+            notes.append("Status er ikke oplyst, fordi foreningen ikke er fundet på Waitly" + (" – se foreningens egen hjemmeside." if r["home"] else "."))
         r["note"] = " ".join(x for x in notes if x).strip()
-        # ---- link u: aldrig Andelsbasen/Ventelistevalg, aldrig en afvist side
-        rejected = {(p["url"] or "").rstrip("/") for p in v.get("pages", []) if not p.get("affil")}
-        u = v.get("signup") if s == "open" else None
-        if not u and r.get("vurl"):
-            u = r["vurl"]
-        if not u:
-            cu = r0.get("u") or ""
-            hu = host_of(cu)
-            if cu and not any(hu == x or hu.endswith("." + x) for x in NEVER_SOURCE) and cu.rstrip("/") not in rejected:
-                if "app.waitly.dk/signup" in cu:
-                    cu = ""  # signup-link fra prototypen uden aktuel bekræftelse
-                u = cu or None
-        if not u and (v.get("facts") or {}).get("website"):
-            u = v["facts"]["website"]
+        # ---- link u: tilmelding (åben) eller Waitly-siden; ellers foreningens egen hjemmeside
+        u = (v.get("signup") if s == "open" else None) or r["vurl"] or r["home"]
+        hu = host_of(u or "")
+        if u and any(hu == x or hu.endswith("." + x) for x in NEVER_SOURCE):
+            u = None
         r["u"] = u or None
         # ---- fakta fra tilknyttede sider
         f = v.get("facts") or {}
@@ -244,6 +248,9 @@ def run(args=None) -> list[dict]:
         r["zip"] = r.get("zip") or zip_of(r.get("ad"))
         if r.get("c"):
             r.setdefault("geo", "seed")
+        wc = waitly_coord(r, v, wpages)
+        if wc and r.get("geo") != "dawa":
+            r["c"], r["geo"] = wc, "waitly"
         for k in ("h", "L", "sold", "wait", "price", "yr", "m2", "pets", "sun", "desc", "wy"):
             r.setdefault(k, None)
         for k in ("alt", "el", "gard"):

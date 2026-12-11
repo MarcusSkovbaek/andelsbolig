@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Andelsbolig-ventelister – København og Frederiksberg</title>
-<meta name="claude:search" content="Interaktivt kort over andelsboligforeninger i København og på Frederiksberg med ventelistestatus: åben, lukket eller ikke verificeret, aflæst på foreningernes egne ventelistesider med kilde, citat og dato. Man filtrerer på bydel, afstand til metro, ventetid, altan og pris og ser foreningerne som prikker på kortet og som kort i en liste. Ligner et boligkort eller en venteliste-oversigt.">
+<meta name="claude:search" content="Interaktivt kort over andelsboligforeninger i København og på Frederiksberg med ventelistestatus fra Waitly: åben, lukket eller ikke oplyst, med kilde og dato. Man filtrerer på bydel, afstand til metro, ventetid, altan og pris og ser foreningerne som prikker på kortet og som kort i en liste. Ligner et boligkort eller en venteliste-oversigt.">
 <!-- Leaflet 1.9.4 og markercluster 1.5.3 stammer fra cdnjs:
      https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css (.js)
      https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/MarkerCluster.css, MarkerCluster.Default.css, leaflet.markercluster.js
@@ -106,7 +106,7 @@ body.nofl{overflow:hidden}
 <body>
 <header>
 <h1>Andelsbolig-ventelister i København og på Frederiksberg</h1>
-<p class="lead">Status er aflæst <span id="vdate"></span> direkte på foreningernes egne venteliste-sider. Klik på en prik på kortet eller brug filtrene. <b>Kontrollér altid status og gebyr hos foreningen, før du betaler.</b></p>
+<p class="lead">Status er aflæst <span id="vdate"></span> på foreningernes Waitly-sider. Er en forening ikke på Waitly, står den som “Ikke oplyst” med link til dens egen hjemmeside. Klik på en prik på kortet eller brug filtrene. <b>Kontrollér altid status og gebyr hos foreningen, før du betaler.</b></p>
 <div class="stats" id="stats"></div>
 </header>
 <div class="mapwrap"><div id="map"></div><div id="prog"></div>
@@ -144,14 +144,14 @@ body.nofl{overflow:hidden}
 <main id="list"></main>
 
 <footer>
-<p><b>Status</b> bygger kun på det, der står på foreningens egen venteliste-side, dvs. Waitly-siden eller foreningens eller administratorens hjemmeside. Siden er linket under “Kilde” på hvert kort sammen med et citat. <b>Åben for tilmelding</b>: siden har en aktiv tilmeldingsknap eller skriver, at listen er åben. Det gælder også lister kun for beboere eller indstillede, og “Hvem kan skrive sig op” viser begrænsningen. <b>Lukket for tilmelding</b>: siden skriver udtrykkeligt, at listen er lukket, fyldt eller ikke mulig at skrive sig op på. <b>Ikke verificeret</b>: ingen venteliste-side er fundet, siden siger intet om status, eller den kunne ikke knyttes sikkert til foreningen. Ventelistevalg og Andelsbasen bruges aldrig som kilde til status.</p>
+<p><b>Status kommer kun fra Waitly.</b> Alle Waitly-sider for andelsboligforeninger i København og på Frederiksberg aflæses, og hver side knyttes til foreningen efter navn og adresse (husnummeret skal passe). Waitly-siden er linket under “Kilde” på hvert kort. <b>Åben for tilmelding</b>: Waitly viser knappen “Tilmeld dig listen”, og mindst én venteliste er åben for tilmelding. “Hvem kan skrive sig op” viser, hvem den åbne liste er for (fx kun familie/relation til en andelshaver). <b>Lukket for tilmelding</b>: Waitly viser foreningens ventelister, men ingen af dem er åben for tilmelding. <b>Ikke oplyst</b>: foreningen er ikke på Waitly, har ingen ventelister dér, eller Waitly er uklar. Se da foreningens egen hjemmeside, som er linket på kortet, hvis den kendes. Foreningernes egne sider, Ventelistevalg og Andelsbasen bruges aldrig som kilde til status.</p>
 <p><b>Aflæsningsdato:</b> <span id="vdate2"></span>.</p>
 <p><b>Sidst opdateret:</b> <span id="updated">ikke oplyst</span>. Data opdateres automatisk to gange dagligt.</p>
 <p><b>Beregnet:</b> Metroafstand er fugleflugt fra stationens koordinater til foreningens placering og er markeret “beregnet”. Placeringen er omtrentlig, hvis koordinaterne ikke stammer fra DAWA (adresseopslag); browseren forsøger at forfine dem, når der er netforbindelse. Pris er bydelens median for udbudte andelsboliger (findandel.dk) ganget med boligstørrelsen, medmindre foreningen eller Waitly selv oplyser en pris, og er kun en pejling på bydelsniveau.</p>
-<p><b>Hvem kan skrive sig op</b> er en særskilt oplysning: alle, kun med indstilling fra en nuværende andelshaver, eller kun nuværende beboere.</p>
+<p><b>Hvem kan skrive sig op</b> læses ud fra navnet på den åbne venteliste på Waitly: ekstern liste = alle; relations-, familie- og børnelister = kun familie/relation til en andelshaver; indstillings- og anbefalingslister = kræver indstilling; interne lister = kun beboere. Alle foreningens lister vises på kortet med “åben” eller “lukket” og antal opskrevne.</p>
 <p><b>Filtre:</b> Valg inden for samme gruppe kombineres med ELLER (fx Elevator <i>eller</i> Gård). Valg på tværs af grupper kombineres med OG: alle grupper skal være opfyldt.</p>
-<p><b>Venteliste og faciliteter:</b> “På listen” er antal opskrevne på den eksterne liste ifølge Waitly; interne lister og familielister går som regel forud. Altan, elevator, gård og husdyr er kun markeret, hvor det står i foreningens beskrivelse, så et filter viser kun foreninger, hvor det er oplyst. Solforholdsknappen åbner SunCalc med solens bane 21. juni kl. 17.</p>
-<p>Kilder: foreningernes egne hjemmesider og Waitly-sider · kort: Leaflet fra cdnjs, Esri, OpenStreetMap, CARTO, CyclOSM · adresseopslag: DAWA</p>
+<p><b>Venteliste og faciliteter:</b> “På listen” er antal opskrevne på den åbne liste ifølge Waitly (ellers den eksterne); interne lister og familielister går som regel forud. Altan, elevator, gård og husdyr er kun markeret, hvor det står i foreningens beskrivelse, så et filter viser kun foreninger, hvor det er oplyst. Solforholdsknappen åbner SunCalc med solens bane 21. juni kl. 17.</p>
+<p>Kilder: status fra Waitly-sider; beskrivelser og faciliteter også fra foreningernes egne hjemmesider · kort: Leaflet fra cdnjs, Esri, OpenStreetMap, CARTO, CyclOSM · adresseopslag: DAWA</p>
 </footer>
 
 <script>/*__VENDOR_JS__*/</script>
@@ -162,8 +162,8 @@ body.nofl{overflow:hidden}
 /*__DATA__*/
 const CITY={"Frederiksberg":"2000 Frederiksberg","Frederiksberg C":"Frederiksberg C","Indre By":"København K","Nørrebro":"2200 København N","Nordvest":"2400 København NV","Amager":"2300 København S","Sydvest":"2450 København SV","Vesterbro":"København V","Østerbro":"2100 København Ø","Valby":"2500 Valby","Vanløse":"2720 Vanløse","Brønshøj":"2700 Brønshøj"};
 const PRICE={"Frederiksberg":36000,"Frederiksberg C":36000,"Vesterbro":36000,"Indre By":29200,"Nørrebro":29200,"Østerbro":29200,"Amager":23000,"Nordvest":23000,"Sydvest":23000,"Valby":23000,"Vanløse":23000,"Brønshøj":23000};
-const SL={open:["Åben for tilmelding","var(--open)","#2e7d4f"],closed:["Lukket for tilmelding","var(--closed)","#b3392f"],nv:["Ikke verificeret","var(--none)","#8a8a8a"]};
-const ACC={alle:"Alle kan skrive sig op",indstilling:"Kræver indstilling fra andelshaver",beboere:"Kun for beboere"};
+const SL={open:["Åben for tilmelding","var(--open)","#2e7d4f"],closed:["Lukket for tilmelding","var(--closed)","#b3392f"],nv:["Ikke oplyst","var(--none)","#8a8a8a"]};
+const ACC={alle:"Alle kan skrive sig op",relation:"Kun familie/relation til en andelshaver",indstilling:"Kræver indstilling fra andelshaver",beboere:"Kun for beboere"};
 const ST=[["Vanløse",55.6873,12.4914],["Flintholm",55.6858,12.4995],["Lindevang",55.6836,12.5131],["Fasanvej",55.6815,12.5229],["Frederiksberg",55.6812,12.5317],["Forum",55.6818,12.5524],["Nørreport",55.6835,12.5713],["Kongens Nytorv",55.6797,12.5857],["Christianshavn",55.6722,12.5916],["Amagerbro",55.6633,12.6025],["Lergravsparken",55.6621,12.6165],["Øresund",55.6612,12.629],["Amager Strand",55.6564,12.6326],["Femøren",55.6449,12.6383],["Kastrup",55.6356,12.6469],["Lufthavnen",55.6303,12.6493],["Islands Brygge",55.6633,12.5852],["DR Byen",55.656,12.589],["Sundby",55.6452,12.5858],["Bella Center",55.638,12.583],["Ørestad",55.629,12.5794],["Vestamager",55.6191,12.5757],["Rådhuspladsen",55.676,12.569],["København H",55.6726,12.5642],["Frederiksberg Allé",55.674,12.547],["Aksel Møllers Have",55.6862,12.534],["Nuuks Plads",55.689,12.543],["Nørrebros Runddel",55.6945,12.539],["Nørrebro",55.7005,12.5375],["Skjolds Plads",55.703,12.549],["Vibenshus Runddel",55.7065,12.564],["Poul Henningsens Plads",55.709,12.577],["Trianglen",55.699,12.577],["Østerport",55.693,12.586],["Marmorkirken",55.6855,12.5895],["Gammel Strand",55.678,12.579],["Nordhavn",55.7055,12.59],["Orientkaj",55.712,12.596],["Enghave Plads",55.668,12.545],["Havneholmen",55.662,12.559],["Enghave Brygge",55.656,12.555],["Sluseholmen",55.646,12.545],["Mozarts Plads",55.648,12.533],["København Syd",55.655,12.515]];
 const STX=Object.fromEntries(ST.map(s=>[s[0],[s[1],s[2]]]));
 const LINES={M1:["#00825A",["Vanløse","Flintholm","Lindevang","Fasanvej","Frederiksberg","Forum","Nørreport","Kongens Nytorv","Christianshavn","Islands Brygge","DR Byen","Sundby","Bella Center","Ørestad","Vestamager"]],
@@ -242,10 +242,13 @@ function pass(x,q){
 // ---------- kort ----------
 function signup(x){
   if(!x.u)return null;
-  if(x.s==="closed")return {url:x.u,txt:"Se foreningens side"};
-  if(x.u.includes("waitly.dk/signup"))return {url:x.u,txt:"Skriv dig op (Waitly)"};
-  if(x.u.includes("flatr.dk"))return {url:x.u,txt:"Skriv dig op (Flatr)"};
-  return {url:x.u,txt:x.acc==="indstilling"?"Se regler for indstilling":"Til foreningens venteliste"};
+  if(x.u.includes("waitly.dk/signup"))return {url:x.u,txt:x.acc==="alle"?"Skriv dig op (Waitly)":"Skriv dig op (Waitly) – se hvem der kan"};
+  if(x.u.includes("waitly.eu"))return {url:x.u,txt:"Se foreningen på Waitly"};
+  return {url:x.u,txt:"Foreningens egen hjemmeside"};
+}
+function listsHtml(x){
+  if(!x.lists||!x.lists.length)return "";
+  return x.lists.map(l=>`<span style="white-space:nowrap">${l.public?'<b style="color:var(--open)">åben</b>':'<span style="color:var(--mute)">lukket</span>'} · ${esc(l.name)}${l.total!=null?` (${fmt(l.total)})`:""}</span>`).join("<br>");
 }
 function short(u){const t=u.replace(/^https?:\/\/(www\.)?/,"");return t.length>48?t.slice(0,47)+"…":t;}
 function metroHtml(x){return x.ms?`<b style="color:var(--open)">${esc(x.ms)}</b> · ${dist(x.md)}`:x.calc?`<b style="color:var(--unk)">${esc(x.calc)}</b> · ca. ${dist(x.dm)} <span class="calc">(beregnet)</span>`:"ikke oplyst";}
@@ -267,11 +270,13 @@ function sunUrl(x){return `https://www.suncalc.org/#/${x.g.lat.toFixed(5)},${x.g
 function card(x){
   const s=signup(x),q=encodeURIComponent(x.full),st=SL[x.s];
   const rows=[["Metro",metroHtml2(x)],["Boliger",x.h??"ikke oplyst"],["Gns. størrelse",x.m2?x.m2+" m²":"ikke oplyst"],
-   ["På listen",x.L!=null?fmt(x.L)+" eksternt":"ikke oplyst"]];
+   ["På listen",x.L!=null?fmt(x.L)+" opskrevne":"ikke oplyst"]];
+  if(x.lists&&x.lists.length)rows.push(["Ventelister på Waitly",listsHtml(x)]);
   if(x.sun)rows.push(["Altan og sol",esc(x.sun[1])]);
   if(x.sold)rows.push(["Salg pr. år","ca. "+x.sold+(x.L?` · ca. ${fmt(Math.round(x.L/x.sold))} pr. salg`:"")]);
   if(x.wait)rows.push(["Ventetid",esc(x.wait)]);
   rows.push(["Gebyr",esc(x.fee||"ikke oplyst")],["Pris",priceHtml(x)],["Status tjekket",esc(x.src||(x.vdate?"aflæst "+dkDate(x.vdate):"ikke oplyst"))]);
+  if(x.home)rows.push(["Foreningens hjemmeside",`<a href="${esc(x.home)}" target="_blank" rel="noopener">${esc(short(x.home))}</a>`]);
   if(x.vurl)rows.push(["Kilde",`<a href="${esc(x.vurl)}" target="_blank" rel="noopener">${esc(short(x.vurl))}</a>${x.vq?`<br><i style="color:var(--mute)">“${esc(x.vq)}”</i>`:""}${x.vdate?`<br><span class="calc" style="color:var(--mute)">aflæst ${dkDate(x.vdate)}</span>`:""}`]);
   return `<article class="card" data-i="${x.i}">
   <div class="imgs"><div class="frame"><span class="lbl">Satellit</span><div class="ph sat">Satellitbillede indlæses …</div></div>
@@ -298,7 +303,7 @@ const AREAS=[...new Set(items.map(x=>x.a))];
 const APAL=["#e6194b","#3cb44b","#4363d8","#f58231","#911eb4","#42d4f4","#f032e6","#9a6324","#469990","#800000","#808000","#000075"];
 const SCALES={
  status:{t:"Åben for tilmelding?",f:x=>SL[x.s][2],leg:()=>["open","closed","nv"].map(k=>[SL[k][2],SL[k][0]])},
- adgang:{t:"Hvem kan skrive sig op",f:x=>({alle:"#2e7d4f",indstilling:"#7b4fa8",beboere:"#b3392f"})[x.acc],leg:()=>[["#2e7d4f",ACC.alle],["#7b4fa8",ACC.indstilling],["#b3392f",ACC.beboere]]},
+ adgang:{t:"Hvem kan skrive sig op",f:x=>({alle:"#2e7d4f",relation:"#d18a00",indstilling:"#7b4fa8",beboere:"#b3392f"})[x.acc],leg:()=>[["#2e7d4f",ACC.alle],["#d18a00",ACC.relation],["#7b4fa8",ACC.indstilling],["#b3392f",ACC.beboere]]},
  metro:{t:"Afstand til metro",f:x=>x.dm==null?"#888":x.dm<=400?"#1b7a3d":x.dm<=600?"#5cb85c":x.dm<=1000?"#f0a020":"#c0392b",leg:()=>[["#1b7a3d","≤ 400 m"],["#5cb85c","400–600 m"],["#f0a020","600 m–1 km"],["#c0392b","over 1 km"],["#888","ukendt"]]},
  liste:{t:"Antal på ventelisten",f:x=>x.L==null?"#888":x.L<100?"#1b7a3d":x.L<250?"#5cb85c":x.L<500?"#f0a020":x.L<1000?"#e8590c":"#b3392f",leg:()=>[["#1b7a3d","under 100"],["#5cb85c","100–249"],["#f0a020","250–499"],["#e8590c","500–999"],["#b3392f","1.000+"],["#888","ukendt"]]},
  bydel:{t:"Bydel",f:x=>APAL[AREAS.indexOf(x.a)%APAL.length],leg:()=>AREAS.map((a,i)=>[APAL[i%APAL.length],a])},

@@ -80,7 +80,7 @@ jobs:
       - name: Unit-tests (statusregler)
         run: python run.py --test
 
-      - name: Opdatér data (read → validate → build; collect + match ugentligt)
+      - name: Opdatér data (waitly → validate → build; collect + match + read ugentligt)
         run: python run.py --update ${{ inputs.full && '--full' || '' }}
 
       - name: Browsertest af siden
@@ -94,6 +94,7 @@ jobs:
           git config user.name "andelsbolig-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/recs.json data/validated.json data/foreninger.json data/candidates.json \
+                  data/waitly.json data/waitly_match.json data/foreninger_waitly.json \
                   data/read/reads.json data/review_queue.json data/update_state.json web/index.html web/andelsforeninger.kml
           git diff --cached --quiet || git commit -m "Automatisk opdatering $(TZ=Europe/Copenhagen date '+%Y-%m-%d %H:%M')"
           git push

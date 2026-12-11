@@ -24,13 +24,14 @@ Siden er én statisk HTML-fil og kan derfor ligge på enhver webserver uden back
 
 `python run.py --update` er den planlagte opdatering:
 
-- `read → validate → build`. Venteliste-sider hentes igen, når den gemte kopi er over 10 timer gammel
-  (`--max-age-hours`). Domænerne læses parallelt (12 tråde), men stadig højst 1 kald/s pr. domæne.
-- `collect + match` (Andelsbasen og Waitly-sitemap) køres med, når de er over 7 dage gamle, eller med `--full`.
+- `waitly → validate → build`. Alle foreningssider på Waitly i København og Frederiksberg (sitemap,
+  postnr. 1000–2720) hentes igen, når den gemte kopi er over 10 timer gammel (`--max-age-hours`), højst 1 kald/s.
+- `collect + match + read` (Andelsbasen, kandidatsider og foreningernes egne sider – kun til at finde foreninger
+  og hjemmesider, aldrig status) køres med, når de er over 7 dage gamle, eller med `--full`.
 - En **midlertidig fejl** (netværk/proxy, HTTP 429 eller 5xx, robots.txt midlertidigt utilgængelig) ændrer aldrig en
   status: findes en tidligere vellykket aflæsning, bruges den med sin egen hentedato, så citat og dato passer sammen.
-- Statusreglerne er deterministiske, så der kræves ingen sprogmodel. Manuelle afgørelser i `data/overrides.json`
-  bevares. Ændrer en bekræftet status sig, kommer foreningen i `data/review_queue.json` ("ændret siden manuel bekræftelse").
+- Statusreglen er deterministisk, så der kræves ingen sprogmodel. Manuelle afgørelser om tilknytning i
+  `data/overrides.json` bevares.
 - `data/update_state.json` gemmer tidspunkt og optælling før/efter. Siden viser "Sidst opdateret".
 
 **Indlejret grundkort:** `web/vendor/basemap.json` (hav, søer, parker, veje og jernbaner fra OpenStreetMap,
@@ -63,8 +64,9 @@ python3 run.py --step collect
 | --- | --- | --- |
 | `collect` | Andelsbasen-lister og -detaljesider (kun til at finde foreninger og links) + Waitly-sitemap (postnr. 1000–2720) | `data/foreninger_raw.json`, `data/waitly_paths.txt` |
 | `match` | Deterministisk navne-/adresse-matching og kandidat-URL'er | `data/foreninger.json`, `data/candidates.json` |
-| `read` | Henter hver kandidatside og afskriver knapper, adresser, listetyper og sætninger. Afskriften indeholder ingen vurdering | `data/read/reads.json` |
-| `validate` | Statusregel + tilknytningsregel (`pipeline/classify.py`) + manuelle afgørelser (`data/overrides.json`) | `data/validated.json`, `data/review_queue.json` |
+| `read` | Henter foreningernes egne sider (bruges kun til link til egen hjemmeside) | `data/read/reads.json` |
+| `waitly` | Læser ALLE Waitly-foreningssider i Kbh./Frb. (indlejrede data: navn, adresser, enheder, ventelister med åben/lukket for tilmelding, knappen »Tilmeld dig listen«), knytter dem til foreningerne og tilføjer foreninger, der kun findes på Waitly | `data/waitly.json`, `data/waitly_match.json`, `data/foreninger_waitly.json` |
+| `validate` | Status KUN fra Waitly (`pipeline/waitly.py: waitly_status`) + manuelle tilknytningsafgørelser (`data/overrides.json`) | `data/validated.json`, `data/review_queue.json` |
 | `build` | Fletter, beregner metroafstand og genererer HTML og KML | `data/recs.json`, `web/index.html`, `web/andelsforeninger.kml` |
 
 Andre muligheder:
@@ -80,38 +82,34 @@ Hentede sider caches i `data/cache/` med hentedato. De genbruges i 30 dage.
 **Webetik:** robots.txt respekteres, og der sendes højst 1 forespørgsel pr. sekund pr. domæne. `app.waitly.dk` hentes aldrig, da den kun har signup-links. Der bruges ingen API-nøgler.
 
 **Netværk:** Pipelinen skal kunne nå waitly.eu, andelsbasen.dk og foreningernes egne domæner.
-Hvis et domæne er blokeret, bliver foreningen *Ikke verificeret*. Siden registreres som "kunne ikke hentes", og der gættes aldrig.
+Kan en Waitly-side ikke hentes, bruges den seneste vellykkede aflæsning med sin egen dato; findes ingen, bliver foreningen *Ikke oplyst*. Der gættes aldrig.
 
-## Statusreglen
+## Statusreglen (kun Waitly)
 
-Status må **kun** komme fra teksten på den ventelisteside, appen linker til: Waitly eller foreningens eller administratorens side.
-Ventelistevalg og Andelsbasen bruges aldrig som kilde.
+Status må **kun** komme fra foreningens side på Waitly (`waitly.eu/da/foreninger/…`). Foreningernes egne sider,
+administratorer, Ventelistevalg og Andelsbasen bruges aldrig som kilde. Waitly-siden indeholder strukturerede data
+med hver venteliste og om den er åben for offentlig tilmelding; de aflæses direkte.
 
-1. **Lukket for tilmelding** (`closed`): siden skriver udtrykkeligt, at listen er lukket, fyldt eller ikke mulig at skrive sig op på.
-2. **Åben for tilmelding** (`open`): siden skriver, at listen er åben, eller har en aktiv tilmeldingsknap.
-   Det kan være Waitlys "Tilmeld dig listen" med et `app.waitly.dk/signup`-link, "Start opskrivning" eller "Tilmeld dig nu".
-   Det gælder også lister kun for beboere eller indstillede. Det vises i feltet *Hvem kan skrive sig op* (`acc`).
-3. **Ikke verificeret** (`nv`): alt andet. Det dækker "opskrivning sker ikke via Waitly", sider der ikke kan hentes, sider uden statustekst og sider, der ikke sikkert hører til foreningen.
+1. **Åben for tilmelding** (`open`): siden viser knappen »Tilmeld dig listen«, OG mindst én venteliste er åben for tilmelding.
+2. **Lukket for tilmelding** (`closed`): foreningen har ventelister på Waitly, men ingen er åben, og knappen vises ikke.
+3. **Ikke oplyst** (`nv`): foreningen findes ikke på Waitly, har ingen ventelister dér, eller siden er selvmodsigende
+   (knap uden åben liste eller omvendt). Kortet linker da til foreningens egen hjemmeside, hvis den kendes.
 
-Disse vendinger tæller ikke som status:
+**Hvem kan skrive sig op** (`acc`) læses af navnet på den åbne liste: *alle* (ekstern/offentlig venteliste),
+*kun familie/relation* (relations-, børne-, familieliste), *kræver indstilling* eller *kun beboere* (intern liste).
+Kortet viser alle foreningens Waitly-lister med åben/lukket og antal opskrevne.
 
-- Generelle vendinger ("spørg, om listen er åben", "nogle foreninger har lukket", "åben hus", "gården er åben ud til …").
-- Knapper til nyhedsbrev, vejledning og login.
+**Tilknytning** (Waitly-side ↔ forening, `pipeline/waitly.py: score`): navnet skal passe (stavevarianter som aa/å og
+A/B/Andelsboligforeningen udlignes), og intet må modsige det. Samme gade+husnummer eller samme navn i samme bydel giver
+en sikker kobling. Tal i foreningens navn, der ikke passer til Waitly-adressen, eller en gade i parentes, der ikke står
+på Waitly-siden, afviser koblingen. Waitly viser ofte kun én opgang eller bestyrelsens adresse – det er ikke en modsigelse.
+Usikre koblinger (fx kun gade+nr. med forskelligt navn) bruges ikke, men kommer i `data/review_queue.json`.
 
-En tidsbegrænset opskrivning ("kun i december") er kun åben i perioden. Den tjekkes mod aflæsningsdatoen.
+**Sporbarhed:** hver `open`/`closed` har `vurl` (Waitly-siden), `vq` (listenavn, antal opskrivninger og knaptekst)
+og `vdate` (aflæsningsdato). Manuelle afgørelser står med begrundelse i `data/overrides.json`
+(`reject_url`/`accept_url` om tilknytning). Afgørelser fra før Waitly-reglen ligger i `data/review/overrides_foer_waitly_only.json`.
 
-**Tilknytning:** siden skal høre til foreningen. Mindst én af disse skal være opfyldt:
-
-- (A) Gadenavnet findes i foreningens navn eller adresse, og husnummeret ligger inden for foreningens interval.
-- (B) Waitly-navnet svarer præcist til foreningens navn inkl. tal. Waitly viser ofte bestyrelsens kontaktadresse, og det noteres.
-- (C) Det er foreningens eget domæne, eller en administratorside, hvor et led i værtsnavnet eller stien svarer *præcist* til navnet (uden A/B-præfiks). En delstreng tæller ikke: "A/B Strand" knyttes ikke til abstrandbo.dk. Tal i domænet skal passe til foreningens husnumre.
-
-Siden afvises, hvis postnummeret ikke passer til bydelen, eller hvis den viser samme gade med et andet husnummer.
-
-**Sporbarhed:** hver `open`/`closed` har `vurl` (kilde-URL), `vq` (citat ≤ 110 tegn) og `vdate` (aflæsningsdato).
-Manuelle afgørelser står med begrundelse i `data/overrides.json`: `set` (status sat manuelt ud fra kildesiden, fx når Waitly-knappen og foreningens egen side er uenige), `reject_url`/`accept_url` (tilknytning), `acc` (adgang) og `confirm` (status gennemgået og bekræftet; ændrer den sig ved en senere kørsel, kommer foreningen i `data/review_queue.json` igen).
-
-**Uenige kilder:** Er Waitly-knappen aktiv, mens foreningens egen side udtrykkeligt skriver, at listen er lukket, bliver status *Ikke verificeret* (konflikt), indtil validatoren har afgjort sagen i `overrides.json`.
+**Foreninger, der kun findes på Waitly,** tilføjes (id = 5000 + Waitlys id) med Waitlys adresse og koordinater.
 
 **Nye foreninger fra Andelsbasen** tilføjes kun, hvis de ikke er dubletter (samme navn, samme gade+nr. eller næsten samme navn på samme gade), og kun hvis de er andelsboligforeninger (ikke E/F, gårdlaug, garageudlejning). Er Andelsbasens adresse en administrators kontor, bruges gaden i navnet, og det noteres.
 
@@ -119,7 +117,7 @@ Manuelle afgørelser står med begrundelse i `data/overrides.json`: `set` (statu
 
 ```
 run.py, Makefile        kør pipelinen
-pipeline/               common (hentning/cache), collect, match, read, classify, validate, build, build_web, kml
+pipeline/               common (hentning/cache), collect, match, read, waitly, classify, validate, build, build_web, kml
 agents/                 instruksfiler og skemaer til underagenter (kontrakter)
 data/                   JSON pr. trin, cache, overrides.json
 web/                    template.html, vendor/ (Leaflet), index.html, andelsforeninger.kml
@@ -129,9 +127,10 @@ reference/              prototypen
 
 ## Kendte begrænsninger
 
-- **Koordinater:** DAWA kræver nu en nøgle (svarer 401), så pipelinen bruger prototypens koordinater og interpolation pr. gade for nye foreninger. Browseren forsøger at forfine placeringer ved åbning (DAWA, ellers Photon) og gemmer resultatet lokalt. Nogle nye foreninger har kun administratorens adresse i Andelsbasen; det står i noten, og placeringen er usikker.
+- **Koordinater:** DAWA kræver nu en nøgle (svarer 401), så pipelinen bruger Waitlys koordinater, når Waitly-adressen har samme gade og husnummer, ellers prototypens koordinater eller interpolation pr. gade. Browseren forsøger at forfine placeringer ved åbning (DAWA, ellers Photon) og gemmer resultatet lokalt. Nogle nye foreninger har kun administratorens adresse i Andelsbasen; det står i noten, og placeringen er usikker.
 - **Kortfliser, satellit og Street View** kræver net. Liste, filtre, prikker, metrolinjer og det indlejrede grundkort virker offline. Som claude.ai-artefakt vises hverken satellit eller Street View (eksterne billeder er blokeret).
 - **Første automatiske kørsel på GitHub** har ingen gemte sider. En midlertidig fejl på en side kan da give `nv` for den forening én gang. Fra anden kørsel genbruges den seneste vellykkede aflæsning.
-- **Status `nv`** er det forsigtige udfald: siden findes ikke, kan ikke hentes (robots.txt), siger intet om status, kan ikke knyttes sikkert til foreningen, eller kilderne er uenige.
-- **Waitly-knap mod foreningens egen side:** når de er uenige, afgør validatoren sagen manuelt i `data/overrides.json` (fx Borups Plads, Jæger, Lyøvej/Sprogøvej).
+- **Status *Ikke oplyst*** betyder ikke, at listen er lukket – kun at Waitly ikke oplyser det. Mange foreninger har ventelisten på egen hjemmeside eller hos administratoren; kortet linker dertil.
+- **Waitly er selvmodsigende** for enkelte sider (knap uden åben liste eller omvendt); de vises som *Ikke oplyst*.
+- **Waitly-sider uden adresse** eller med administratorens adresse kan ikke altid knyttes; de tilføjes som egne foreninger, hvis de har ventelister.
 - **Nye foreninger** fra Andelsbasen får id ≥ 1000 i alfabetisk rækkefølge; tilføjes der senere en ny forening, kan disse id'er rykke.

@@ -1,0 +1,2465 @@
+[
+ {
+  "id": 6148,
+  "n": "Peblingegaarden",
+  "ad": "Nørre Søgade 37C, 1370 København K",
+  "a": "Indre By",
+  "zip": 1370,
+  "c": [
+   55.682346,
+   12.561963
+  ],
+  "geo": "waitly",
+  "h": 100,
+  "yr": null,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6152,
+  "n": "A/B af 1. april 1986",
+  "ad": "Valdemarsgade 11, 1665 København V",
+  "a": "Vesterbro",
+  "zip": 1665,
+  "c": [
+   55.671201,
+   12.548763
+  ],
+  "geo": "waitly",
+  "h": 10,
+  "yr": null,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6150,
+  "n": "A/B Reverdilsgade 6-8",
+  "ad": "Reverdilsgade 3, 1701 København V",
+  "a": "Vesterbro",
+  "zip": 1701,
+  "c": [
+   55.671773,
+   12.563651
+  ],
+  "geo": "waitly",
+  "h": 21,
+  "yr": null,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6151,
+  "n": "A/B Stenohus",
+  "ad": "Carstensgade 9, 1770 København V",
+  "a": "Vesterbro",
+  "zip": 1770,
+  "c": [
+   55.668797,
+   12.539168
+  ],
+  "geo": "waitly",
+  "h": 19,
+  "yr": null,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6153,
+  "n": "AB Kongshøj",
+  "ad": "Haderslevgade 27, 1671 København V",
+  "a": "Vesterbro",
+  "zip": 1671,
+  "c": [
+   55.666588,
+   12.546358
+  ],
+  "geo": "waitly",
+  "h": 19,
+  "yr": 1903,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6155,
+  "n": "Andelsboligforeningen Carls Gave",
+  "ad": "Vesterbrogade 127, 1620 København V",
+  "a": "Vesterbro",
+  "zip": 1620,
+  "c": [
+   55.670516,
+   12.541931
+  ],
+  "geo": "waitly",
+  "h": 31,
+  "yr": 1961,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6156,
+  "n": "Andelsboligforeningen Carlsborg",
+  "ad": "Haderslevgade 3, 1671 København V",
+  "a": "Vesterbro",
+  "zip": 1671,
+  "c": [
+   55.668892,
+   12.545868
+  ],
+  "geo": "waitly",
+  "h": 28,
+  "yr": null,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6157,
+  "n": "Andelsboligforeningen Dannebrogsgade 18-24",
+  "ad": "Dannebrogsgade 12, 1660 København V",
+  "a": "Vesterbro",
+  "zip": 1660,
+  "c": [
+   55.671485,
+   12.55244
+  ],
+  "geo": "waitly",
+  "h": 35,
+  "yr": 2003,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6158,
+  "n": "Andelsboligforeningen Det Gule Hjørne",
+  "ad": "Dybbølsgade 9, 1721 København V",
+  "a": "Vesterbro",
+  "zip": 1721,
+  "c": [
+   55.665312,
+   12.557596
+  ],
+  "geo": "waitly",
+  "h": 27,
+  "yr": 1980,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6160,
+  "n": "Andelsboligforeningen Enghave park, Vesterbro",
+  "ad": "Enghavevej 56, 1674 København V",
+  "a": "Vesterbro",
+  "zip": 1674,
+  "c": [
+   55.665821,
+   12.543042
+  ],
+  "geo": "waitly",
+  "h": 156,
+  "yr": null,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6159,
+  "n": "Andelsboligforeningen Enghave Plads 1/Dybbølsgade 70",
+  "ad": "Enghave Plads 1, 1670 København V",
+  "a": "Vesterbro",
+  "zip": 1670,
+  "c": [
+   55.667226,
+   12.547791
+  ],
+  "geo": "waitly",
+  "h": 14,
+  "yr": 1996,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6162,
+  "n": "Andelsboligforeningen Eskildsgade 60",
+  "ad": "Eskildsgade 62, 1657 København V",
+  "a": "Vesterbro",
+  "zip": 1657,
+  "c": [
+   55.669186,
+   12.556922
+  ],
+  "geo": "waitly",
+  "h": 10,
+  "yr": null,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6164,
+  "n": "Andelsboligforeningen Krusågade 13 til 27",
+  "ad": "Krusågade 13, 1719 København V",
+  "a": "Vesterbro",
+  "zip": 1719,
+  "c": [
+   55.666701,
+   12.55524
+  ],
+  "geo": "waitly",
+  "h": 72,
+  "yr": null,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6167,
+  "n": "Andelsboligforeningen Sankt Jørgens Gård",
+  "ad": "Sankt Jørgens Allé 3, 1615 København V",
+  "a": "Vesterbro",
+  "zip": 1615,
+  "c": [
+   55.673453,
+   12.559221
+  ],
+  "geo": "waitly",
+  "h": 62,
+  "yr": 2000,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6169,
+  "n": "Andelsboligforeningen Viktoria",
+  "ad": "Gasværksvej 23, 1656 København V",
+  "a": "Vesterbro",
+  "zip": 1656,
+  "c": [
+   55.670637,
+   12.557606
+  ],
+  "geo": "waitly",
+  "h": 40,
+  "yr": 2005,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6170,
+  "n": "Andelsboligforeningen Yrsa- Ro",
+  "ad": "Dybbølsgade 12, 1721 København V",
+  "a": "Vesterbro",
+  "zip": 1721,
+  "c": [
+   55.665534,
+   12.557677
+  ],
+  "geo": "waitly",
+  "h": 42,
+  "yr": null,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6171,
+  "n": "Gladsaxe Almennyttige Andelsboligforening",
+  "ad": "Vester Voldgade 17, 1552 København V",
+  "a": "Vesterbro",
+  "zip": 1552,
+  "c": [
+   55.677962,
+   12.567107
+  ],
+  "geo": "waitly",
+  "h": null,
+  "yr": 1920,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6172,
+  "n": "Ingerslev II andelsboligforening",
+  "ad": "Palnatokesgade 3, 1733 København V",
+  "a": "Vesterbro",
+  "zip": 1733,
+  "c": [
+   55.663702,
+   12.544439
+  ],
+  "geo": "waitly",
+  "h": 70,
+  "yr": 1927,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5949,
+  "n": "A/B Værnedamsvej/Tullinsgade",
+  "ad": "Værnedamsvej 6, 1619 København V",
+  "a": "Vesterbro",
+  "zip": 1619,
+  "c": [
+   55.67332,
+   12.550075
+  ],
+  "geo": "waitly",
+  "h": 53,
+  "yr": null,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5092,
+  "n": "A/B Vesterbrogade 141/Vesterfælledvej 1A-C",
+  "ad": "Vesterbrogade 141, 1620 København V",
+  "a": "Vesterbro",
+  "zip": 1620,
+  "c": [
+   55.670081,
+   12.539855
+  ],
+  "geo": "waitly",
+  "h": 24,
+  "yr": null,
+  "u": "https://vesterbrogade141.probo.dk/",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 7123,
+  "n": "A/B Brorson",
+  "ad": "Brorsonsgade 5, 1624 København V",
+  "a": "Vesterbro",
+  "zip": 1624,
+  "c": [
+   55.672117,
+   12.54582
+  ],
+  "geo": "waitly",
+  "h": 5,
+  "yr": null,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6909,
+  "n": "A/B Rosenåen",
+  "ad": "Istedgade 17, 1650 København V",
+  "a": "Vesterbro",
+  "zip": 1650,
+  "c": [
+   55.671258,
+   12.560445
+  ],
+  "geo": "waitly",
+  "h": 37,
+  "yr": null,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5819,
+  "n": "A/B Reventlowsgade 12 A-B",
+  "ad": "Reventlowsgade 12, 1651 København V",
+  "a": "Vesterbro",
+  "zip": 1651,
+  "c": [
+   55.672721,
+   12.563121
+  ],
+  "geo": "waitly",
+  "h": null,
+  "yr": 2000,
+  "u": "https://abrev12.probo.dk/",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5141,
+  "n": "A/B Lille Colbjørnsensgade 6-10",
+  "ad": "Lille Colbjørnsensgade 6, 1703 København V",
+  "a": "Vesterbro",
+  "zip": 1703,
+  "c": [
+   55.670584,
+   12.562717
+  ],
+  "geo": "waitly",
+  "h": 30,
+  "yr": null,
+  "u": "https://ablillecolbjoernsensgade6-10.probo.dk/",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5137,
+  "n": "A/B Lützhøfts Minde",
+  "ad": "Gasværksvej 10A, 1656 København V",
+  "a": "Vesterbro",
+  "zip": 1656,
+  "c": [
+   55.671294,
+   12.556502
+  ],
+  "geo": "waitly",
+  "h": 24,
+  "yr": null,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5049,
+  "n": "A/B Westend 24-26",
+  "ad": "Westend 24, 1661 København V",
+  "a": "Vesterbro",
+  "zip": 1661,
+  "c": [
+   55.670653,
+   12.551778
+  ],
+  "geo": "waitly",
+  "h": 19,
+  "yr": null,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 7138,
+  "n": "A/B Frederiksstadsgade 3 / Mysundegade 1-3",
+  "ad": "Mysundegade 1, 1668 København V",
+  "a": "Vesterbro",
+  "zip": 1668,
+  "c": [
+   55.669036,
+   12.548086
+  ],
+  "geo": "waitly",
+  "h": null,
+  "yr": null,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5131,
+  "n": "A/B Mysundegade 15-17",
+  "ad": "Mysundegade 15, 1668 København V",
+  "a": "Vesterbro",
+  "zip": 1668,
+  "c": [
+   55.668393,
+   12.548222
+  ],
+  "geo": "waitly",
+  "h": null,
+  "yr": null,
+  "u": "https://mysundegade15-17.probo.dk/",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 7023,
+  "n": "A/B Broager",
+  "ad": "Broagergade 3, Vesterbro, 1672 København",
+  "a": "Vesterbro",
+  "zip": 1672,
+  "c": [
+   55.66846,
+   12.546614
+  ],
+  "geo": "waitly",
+  "h": 29,
+  "yr": null,
+  "u": "https://broager.probo.dk/",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5786,
+  "n": "A/B Lille Colbjørnsensgade 1-3",
+  "ad": "Lille Colbjørnsensgade 3, 1703 København V",
+  "a": "Vesterbro",
+  "zip": 1703,
+  "c": [
+   55.670524,
+   12.563014
+  ],
+  "geo": "waitly",
+  "h": 29,
+  "yr": null,
+  "u": "https://ablillecolbjoern.probo.dk/",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6008,
+  "n": "A/B Lille Colbjørnsens 5-9",
+  "ad": "Lille Colbjørnsensgade, København V, København",
+  "a": "Vesterbro",
+  "zip": 1703,
+  "c": [
+   55.670776,
+   12.563544
+  ],
+  "geo": "waitly",
+  "h": null,
+  "yr": null,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 7154,
+  "n": "A/B Ingerslev II",
+  "ad": "Ingerslevsgade 186, 1705 København V",
+  "a": "Vesterbro",
+  "zip": 1705,
+  "c": [
+   55.663423,
+   12.543732
+  ],
+  "geo": "waitly",
+  "h": null,
+  "yr": null,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6966,
+  "n": "A/B Refleks",
+  "ad": "Sønder Boulevard 84, 1720 København V",
+  "a": "Vesterbro",
+  "zip": 1720,
+  "c": [
+   55.665016,
+   12.547534
+  ],
+  "geo": "waitly",
+  "h": null,
+  "yr": null,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5193,
+  "n": "A/B Bisp",
+  "ad": "Sønder Boulevard 105, 1720 København V",
+  "a": "Vesterbro",
+  "zip": 1720,
+  "c": [
+   55.664071,
+   12.545383
+  ],
+  "geo": "waitly",
+  "h": null,
+  "yr": 1920,
+  "u": "https://bisp.probo.dk/",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5222,
+  "n": "A/B Carlsborg",
+  "ad": "Dybbølsgade 12, 1721 København V",
+  "a": "Vesterbro",
+  "zip": 1721,
+  "c": [
+   55.665534,
+   12.557677
+  ],
+  "geo": "waitly",
+  "h": 98,
+  "yr": 1977,
+  "u": "https://carlsborg.probo.dk/",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5036,
+  "n": "A/B Kongens Bryghus",
+  "ad": "Rahbeks Allé 11, 1749 København V",
+  "a": "Vesterbro",
+  "zip": 1749,
+  "c": [
+   55.669451,
+   12.536893
+  ],
+  "geo": "waitly",
+  "h": 120,
+  "yr": 2003,
+  "u": "http://abkb.dk/DK.aspx",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5927,
+  "n": "A/B Carlsborg",
+  "ad": "Ny Carlsberg Vej 9, 1760 København V",
+  "a": "Vesterbro",
+  "zip": 1760,
+  "c": [
+   55.665341,
+   12.546885
+  ],
+  "geo": "waitly",
+  "h": null,
+  "yr": 1978,
+  "u": "https://abcarlsborg.probo.dk/",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5221,
+  "n": "A/B Ny Carlsberg",
+  "ad": "Slesvigsgade 3, 1762 København V",
+  "a": "Vesterbro",
+  "zip": 1762,
+  "c": [
+   55.66593,
+   12.541322
+  ],
+  "geo": "waitly",
+  "h": 248,
+  "yr": 1996,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5057,
+  "n": "A/B Dannevirke",
+  "ad": "Alsgade 7, 1764 København V",
+  "a": "Vesterbro",
+  "zip": 1764,
+  "c": [
+   55.664816,
+   12.541218
+  ],
+  "geo": "waitly",
+  "h": 151,
+  "yr": null,
+  "u": "https://abdannevirke.dk/",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 7051,
+  "n": "E/F Østerpark",
+  "ad": "Jagtvej 213, 2100 København Ø",
+  "a": "Østerbro",
+  "zip": 2100,
+  "c": [
+   55.708956,
+   12.574424
+  ],
+  "geo": "waitly",
+  "h": null,
+  "yr": null,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5424,
+  "n": "A/B Østerbrogade 137 /Nygårdsvej 1",
+  "ad": "Østerbrogade 137, 2100 København Ø",
+  "a": "Østerbro",
+  "zip": 2100,
+  "c": [
+   55.712706,
+   12.57724
+  ],
+  "geo": "waitly",
+  "h": null,
+  "yr": null,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5122,
+  "n": "A/B Trepkasgade 4-6",
+  "ad": "Trepkasgade 4, 2100 København Ø",
+  "a": "Østerbro",
+  "zip": 2100,
+  "c": [
+   55.694654,
+   12.569941
+  ],
+  "geo": "waitly",
+  "h": 28,
+  "yr": 1986,
+  "u": "https://ab-trepka.probo.dk/",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5226,
+  "n": "A/B Vennebo",
+  "ad": "Kildevældsgade 87, 2100 København Ø",
+  "a": "Østerbro",
+  "zip": 2100,
+  "c": [
+   55.713844,
+   12.568334
+  ],
+  "geo": "waitly",
+  "h": 104,
+  "yr": null,
+  "u": "https://vennebo.probo.dk/",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6175,
+  "n": "Andelsboligforeningen Ahorn",
+  "ad": "Øster Allé 33, 2100 København Ø",
+  "a": "Østerbro",
+  "zip": 2100,
+  "c": [
+   55.70178,
+   12.570761
+  ],
+  "geo": "waitly",
+  "h": null,
+  "yr": null,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6178,
+  "n": "Andelsboligforeningen Gammel Silkeborg",
+  "ad": "Gammel Kalkbrænderi Vej 16, 2100 København Ø",
+  "a": "Østerbro",
+  "zip": 2100,
+  "c": [
+   55.7039,
+   12.584521
+  ],
+  "geo": "waitly",
+  "h": 30,
+  "yr": 1908,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6179,
+  "n": "Andelsboligforeningen Hammerhus",
+  "ad": "Vennemindevej 45, 2100 København Ø",
+  "a": "Østerbro",
+  "zip": 2100,
+  "c": [
+   55.711965,
+   12.569009
+  ],
+  "geo": "waitly",
+  "h": 55,
+  "yr": 1924,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6188,
+  "n": "Andelsboligforeningen Strandboulevarden 69 og Horsensgade 18",
+  "ad": "Strandboulevarden 69, 2100 København Ø",
+  "a": "Østerbro",
+  "zip": 2100,
+  "c": [
+   55.704594,
+   12.586838
+  ],
+  "geo": "waitly",
+  "h": 20,
+  "yr": null,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5218,
+  "n": "Vibenshus Boligforening",
+  "ad": "Kertemindegade 3, 2100 København Ø",
+  "a": "Østerbro",
+  "zip": 2100,
+  "c": [
+   55.708362,
+   12.578413
+  ],
+  "geo": "waitly",
+  "h": 50,
+  "yr": -1917,
+  "u": "https://vibenshus-boligforening.dk/",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 7151,
+  "n": "A/B Asminderødgade 5-13",
+  "ad": "Asminderødgade 5, 2200 København N",
+  "a": "Nørrebro",
+  "zip": 2200,
+  "c": [
+   55.697567,
+   12.539199
+  ],
+  "geo": "waitly",
+  "h": 38,
+  "yr": null,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6201,
+  "n": "Andelsboligforeningen Langøgård",
+  "ad": "Nordre Fasanvej 218, 2200 København N",
+  "a": "Nørrebro",
+  "zip": 2200,
+  "c": [
+   55.698503,
+   12.536556
+  ],
+  "geo": "waitly",
+  "h": 14,
+  "yr": null,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 7099,
+  "n": "A/B Telemarken",
+  "ad": "Telemarksgade 2, 2300 København S",
+  "a": "Amager",
+  "zip": 2300,
+  "c": [
+   55.659447,
+   12.600747
+  ],
+  "geo": "waitly",
+  "h": 101,
+  "yr": null,
+  "u": "https://www.ab-telemarken.dk/",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 7116,
+  "n": "A/B SOFIENHØJVEJ 5A-E OG 7",
+  "ad": "Sofienhøjvej 5A, 2300 København S",
+  "a": "Amager",
+  "zip": 2300,
+  "c": [
+   55.645275,
+   12.613335
+  ],
+  "geo": "waitly",
+  "h": 56,
+  "yr": null,
+  "u": "https://ab-sofienhoj.dk/",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 7150,
+  "n": "A/B Tingvej 10 u.s.",
+  "ad": "Tingvej 10, 2300 København S",
+  "a": "Amager",
+  "zip": 2300,
+  "c": [
+   55.659695,
+   12.604202
+  ],
+  "geo": "waitly",
+  "h": 4,
+  "yr": null,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5919,
+  "n": "A/B Ungarnsgade 21-25 / Bulgariensgade 1",
+  "ad": "Ungarnsgade 25, 2300 København S",
+  "a": "Amager",
+  "zip": 2300,
+  "c": [
+   55.663859,
+   12.613924
+  ],
+  "geo": "waitly",
+  "h": null,
+  "yr": 1989,
+  "u": "https://abungarnsgade.probo.dk",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5946,
+  "n": "A/B Wolterhus",
+  "ad": "Woltersgade 1, 2300 København S",
+  "a": "Amager",
+  "zip": 2300,
+  "c": [
+   55.66516,
+   12.607671
+  ],
+  "geo": "waitly",
+  "h": null,
+  "yr": 2004,
+  "u": "https://woltershus.mono.net/",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6936,
+  "n": "A/B Søren & Sigbrit",
+  "ad": "Sigbrits Allé 7, Amager Vest, 2300 København",
+  "a": "Amager",
+  "zip": 2300,
+  "c": [
+   55.6573,
+   12.607821
+  ],
+  "geo": "waitly",
+  "h": 22,
+  "yr": null,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5190,
+  "n": "A/B Bergthora",
+  "ad": "Bergthorasgade 37, 2300 København S",
+  "a": "Amager",
+  "zip": 2300,
+  "c": [
+   55.664073,
+   12.580545
+  ],
+  "geo": "waitly",
+  "h": 232,
+  "yr": null,
+  "u": "https://bergthora.dk/",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6217,
+  "n": "A/B Finlandshus",
+  "ad": "Amagerfælledvej 47, 2300 København S",
+  "a": "Amager",
+  "zip": 2300,
+  "c": [
+   55.663289,
+   12.594314
+  ],
+  "geo": "waitly",
+  "h": 72,
+  "yr": null,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5883,
+  "n": "A/B Holmbladsgade 23 m.fl.",
+  "ad": "Holmbladsgade 23, 2300 København S",
+  "a": "Amager",
+  "zip": 2300,
+  "c": [
+   55.664959,
+   12.605212
+  ],
+  "geo": "waitly",
+  "h": 49,
+  "yr": 1973,
+  "u": "https://abholmbladsgade.probo.dk/",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5284,
+  "n": "A/B Keplersgade 4-6",
+  "ad": "Keplersgade 4, 2300 København S",
+  "a": "Amager",
+  "zip": 2300,
+  "c": [
+   55.655054,
+   12.611644
+  ],
+  "geo": "waitly",
+  "h": 22,
+  "yr": null,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5790,
+  "n": "A/B Kongohaven",
+  "ad": "Kongovej 23, 2300 København S",
+  "a": "Amager",
+  "zip": 2300,
+  "c": [
+   55.648243,
+   12.625297
+  ],
+  "geo": "waitly",
+  "h": 33,
+  "yr": null,
+  "u": "https://kongohaven.probo.dk/",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5333,
+  "n": "A/B Kurland",
+  "ad": "Kurlandsgade 19, 2300 København S",
+  "a": "Amager",
+  "zip": 2300,
+  "c": [
+   55.659499,
+   12.603078
+  ],
+  "geo": "waitly",
+  "h": 156,
+  "yr": 1936,
+  "u": "https://ab-kurland.dk/",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5499,
+  "n": "A/B Lybækhus",
+  "ad": "Bøhmensgade 11, 2300 København S",
+  "a": "Amager",
+  "zip": 2300,
+  "c": [
+   55.664523,
+   12.60853
+  ],
+  "geo": "waitly",
+  "h": 39,
+  "yr": 1935,
+  "u": "https://lybaekhus.dk/",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5846,
+  "n": "A/B Lyon ll",
+  "ad": "Lyongade 1, 2300 København S",
+  "a": "Amager",
+  "zip": 2300,
+  "c": [
+   55.659477,
+   12.60658
+  ],
+  "geo": "waitly",
+  "h": null,
+  "yr": null,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5276,
+  "n": "A/B Pederlykkesgaard",
+  "ad": "Peder Lykkes Vej 53, 2300 København S",
+  "a": "Amager",
+  "zip": 2300,
+  "c": [
+   55.653788,
+   12.602188
+  ],
+  "geo": "waitly",
+  "h": 100,
+  "yr": 2016,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5623,
+  "n": "A/B Sønderport",
+  "ad": "Svinget 3, 2300 København S",
+  "a": "Amager",
+  "zip": 2300,
+  "c": [
+   55.66629,
+   12.597399
+  ],
+  "geo": "waitly",
+  "h": 111,
+  "yr": 1997,
+  "u": "https://sonderport.dk/index.php/",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5172,
+  "n": "A/B Søndre Strandborg",
+  "ad": "Hessensgade 49, 2300 København S",
+  "a": "Amager",
+  "zip": 2300,
+  "c": [
+   55.663563,
+   12.617079
+  ],
+  "geo": "waitly",
+  "h": 232,
+  "yr": null,
+  "u": "https://soendrestrandborg.dk",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5216,
+  "n": "A/B Sognefjorden",
+  "ad": "Sognefjordsgade 10, 2300 København S",
+  "a": "Amager",
+  "zip": 2300,
+  "c": [
+   55.658537,
+   12.600335
+  ],
+  "geo": "waitly",
+  "h": 69,
+  "yr": null,
+  "u": "https://sognefjorden.probo.dk/",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5165,
+  "n": "A/B Sundbyøster",
+  "ad": "Engvej 164, 2300 København S",
+  "a": "Amager",
+  "zip": 2300,
+  "c": [
+   55.64644,
+   12.634865
+  ],
+  "geo": "waitly",
+  "h": 54,
+  "yr": null,
+  "u": "https://absundbyoester.probo.dk/",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5864,
+  "n": "A/B Syven",
+  "ad": "Kongedybet 15, 2300 København S",
+  "a": "Amager",
+  "zip": 2300,
+  "c": [
+   55.664219,
+   12.597249
+  ],
+  "geo": "waitly",
+  "h": 141,
+  "yr": 1970,
+  "u": "https://absyven.dk/",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5140,
+  "n": "A/B Ved Amagerport",
+  "ad": "Ved Amagerport 14, 2300 København S",
+  "a": "Amager",
+  "zip": 2300,
+  "c": [
+   55.667103,
+   12.595988
+  ],
+  "geo": "waitly",
+  "h": 42,
+  "yr": 1964,
+  "u": "https://vap14-20.probo.dk/",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6219,
+  "n": "Andelsboliforeningen Lysefjordsgade 8-10",
+  "ad": "Lysefjordsgade 11, 2300 København S",
+  "a": "Amager",
+  "zip": 2300,
+  "c": [
+   55.65846,
+   12.598953
+  ],
+  "geo": "waitly",
+  "h": 25,
+  "yr": null,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6220,
+  "n": "Andelsboligforeningen 11702",
+  "ad": "Amagerbrogade 117, 2300 København S",
+  "a": "Amager",
+  "zip": 2300,
+  "c": [
+   55.657984,
+   12.608239
+  ],
+  "geo": "waitly",
+  "h": 40,
+  "yr": null,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6222,
+  "n": "Andelsboligforeningen Augustagade 9 - 13",
+  "ad": "Augustagade 11, 2300 København S",
+  "a": "Amager",
+  "zip": 2300,
+  "c": [
+   55.65601,
+   12.61109
+  ],
+  "geo": "waitly",
+  "h": 29,
+  "yr": 1994,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6223,
+  "n": "Andelsboligforeningen Avetho, Amager",
+  "ad": "Thorshavnsgade 14, 2300 København S",
+  "a": "Amager",
+  "zip": 2300,
+  "c": [
+   55.668128,
+   12.579648
+  ],
+  "geo": "waitly",
+  "h": 18,
+  "yr": 1983,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6225,
+  "n": "Andelsboligforeningen Biensbo",
+  "ad": "Biens Allé 2, 2300 København S",
+  "a": "Amager",
+  "zip": 2300,
+  "c": [
+   55.650478,
+   12.617424
+  ],
+  "geo": "waitly",
+  "h": 53,
+  "yr": 1938,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6226,
+  "n": "Andelsboligforeningen Egilshus",
+  "ad": "Islands Brygge 23, 2300 København S",
+  "a": "Amager",
+  "zip": 2300,
+  "c": [
+   55.666822,
+   12.577045
+  ],
+  "geo": "waitly",
+  "h": 300,
+  "yr": 2001,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6227,
+  "n": "Andelsboligforeningen Englandshus, Amager",
+  "ad": "Englandsvej 6, 2300 København S",
+  "a": "Amager",
+  "zip": 2300,
+  "c": [
+   55.657901,
+   12.606673
+  ],
+  "geo": "waitly",
+  "h": 63,
+  "yr": null,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6229,
+  "n": "Andelsboligforeningen Gunløg",
+  "ad": "Gunløgsgade 2, 2300 København S",
+  "a": "Amager",
+  "zip": 2300,
+  "c": [
+   55.666032,
+   12.576708
+  ],
+  "geo": "waitly",
+  "h": 197,
+  "yr": null,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6233,
+  "n": "Andelsboligforeningen Kongohus",
+  "ad": "Kastrupvej 149, 2300 København S",
+  "a": "Amager",
+  "zip": 2300,
+  "c": [
+   55.647422,
+   12.623265
+  ],
+  "geo": "waitly",
+  "h": 33,
+  "yr": 1983,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6235,
+  "n": "Andelsboligforeningen Korsika og Milanogården",
+  "ad": "Milanovej 3, 2300 København S",
+  "a": "Amager",
+  "zip": 2300,
+  "c": [
+   55.661074,
+   12.623709
+  ],
+  "geo": "waitly",
+  "h": 287,
+  "yr": 1937,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5347,
+  "n": "A/B Leif",
+  "ad": "Leifsgade 13, 2300 København S",
+  "a": "Amager",
+  "zip": 2300,
+  "c": [
+   55.663931,
+   12.580056
+  ],
+  "geo": "waitly",
+  "h": 76,
+  "yr": null,
+  "u": "https://ableif.probo.dk/",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6218,
+  "n": "AndelsBoligForeningen PolensGade 8",
+  "ad": "Polensgade 8, 2300 København S",
+  "a": "Amager",
+  "zip": 2300,
+  "c": [
+   55.665902,
+   12.613847
+  ],
+  "geo": "waitly",
+  "h": 10,
+  "yr": 2003,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6239,
+  "n": "Andelsboligforeningen Prag Nord",
+  "ad": "Prags Boulevard 8, 2300 København S",
+  "a": "Amager",
+  "zip": 2300,
+  "c": [
+   55.664856,
+   12.601886
+  ],
+  "geo": "waitly",
+  "h": 30,
+  "yr": 2005,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6243,
+  "n": "Andelsboligforeningen Ulriksborg",
+  "ad": "Ulrik Birchs Allé 14, 2300 København S",
+  "a": "Amager",
+  "zip": 2300,
+  "c": [
+   55.652895,
+   12.60959
+  ],
+  "geo": "waitly",
+  "h": 100,
+  "yr": null,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6216,
+  "n": "Andelsforeningen Tingvej 14 A og B",
+  "ad": "Tingvej 14, 2300 København S",
+  "a": "Amager",
+  "zip": 2300,
+  "c": [
+   55.659355,
+   12.60386
+  ],
+  "geo": "waitly",
+  "h": 9,
+  "yr": null,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 7011,
+  "n": "A/B Oldermandsgården af 1996",
+  "ad": "Bogtrykkervej 1, 2400 København NV",
+  "a": "Nordvest",
+  "zip": 2400,
+  "c": [
+   55.707558,
+   12.535202
+  ],
+  "geo": "waitly",
+  "h": 114,
+  "yr": null,
+  "u": "https://aboldermandsgaarden.probo.dk/",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 7063,
+  "n": "A/B Lærkevej 4-6",
+  "ad": "Lærkevej 4, 2400 København NV",
+  "a": "Nordvest",
+  "zip": 2400,
+  "c": [
+   55.702417,
+   12.530768
+  ],
+  "geo": "waitly",
+  "h": 16,
+  "yr": null,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5945,
+  "n": "A/B RØDKÆLKEBO",
+  "ad": "Mågevej 27, 2400 København NV",
+  "a": "Nordvest",
+  "zip": 2400,
+  "c": [
+   55.699637,
+   12.52463
+  ],
+  "geo": "waitly",
+  "h": null,
+  "yr": 1929,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6934,
+  "n": "A/B Skoleholdergården af 1997",
+  "ad": "Skoleholdervej, Bispebjerg, København",
+  "a": "Nordvest",
+  "zip": 2400,
+  "c": [
+   55.711669,
+   12.525974
+  ],
+  "geo": "waitly",
+  "h": 357,
+  "yr": null,
+  "u": "https://skoleholdergaarden.dk/",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5495,
+  "n": "A/B Bispehusene",
+  "ad": "Frederiksborgvej 54, 2400 København NV",
+  "a": "Nordvest",
+  "zip": 2400,
+  "c": [
+   55.706559,
+   12.532334
+  ],
+  "geo": "waitly",
+  "h": null,
+  "yr": null,
+  "u": "https://bispehusene.probo.dk",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5754,
+  "n": "A/B Emaljehaven II",
+  "ad": "Rentemestervej 11A, 2400 København NV",
+  "a": "Nordvest",
+  "zip": 2400,
+  "c": [
+   55.704872,
+   12.534217
+  ],
+  "geo": "waitly",
+  "h": 20,
+  "yr": null,
+  "u": "https://emaljehavenii.probo.dk/",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5689,
+  "n": "Andelsboligforeningen Emdrup Søpark",
+  "ad": "Emdrupvej 56, 2400 København NV",
+  "a": "Nordvest",
+  "zip": 2400,
+  "c": [
+   55.722498,
+   12.54417
+  ],
+  "geo": "waitly",
+  "h": 44,
+  "yr": null,
+  "u": "https://emdrupsoepark.andelsboligweb.dk/",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5791,
+  "n": "A/B Enighedens Park 5",
+  "ad": "Bygmestervej 23, 2400 København NV",
+  "a": "Nordvest",
+  "zip": 2400,
+  "c": [
+   55.706237,
+   12.53574
+  ],
+  "geo": "waitly",
+  "h": 50,
+  "yr": null,
+  "u": "https://abenighedenenspark5.probo.dk/",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5356,
+  "n": "A/B Frederikssundsvej 14A,B og 16",
+  "ad": "Frederikssundsvej 14A, 2400 København NV",
+  "a": "Nordvest",
+  "zip": 2400,
+  "c": [
+   55.701517,
+   12.535915
+  ],
+  "geo": "waitly",
+  "h": 24,
+  "yr": 1979,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5404,
+  "n": "A/B Frimestergården",
+  "ad": "Frimestervej 20, 2400 København NV",
+  "a": "Nordvest",
+  "zip": 2400,
+  "c": [
+   55.707534,
+   12.537078
+  ],
+  "geo": "waitly",
+  "h": 78,
+  "yr": null,
+  "u": "https://frimestergaarden.probo.dk/",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5015,
+  "n": "A/B Grøndalsvænge",
+  "ad": "Vindruevej 2A, 2400 København NV",
+  "a": "Nordvest",
+  "zip": 2400,
+  "c": [
+   55.695006,
+   12.516729
+  ],
+  "geo": "waitly",
+  "h": 389,
+  "yr": 1911,
+  "u": "http://groendalsvaenge.dk/",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5013,
+  "n": "A/B Kolibrien",
+  "ad": "Rentemestervej 31, 2400 København NV",
+  "a": "Nordvest",
+  "zip": 2400,
+  "c": [
+   55.706482,
+   12.528525
+  ],
+  "geo": "waitly",
+  "h": 43,
+  "yr": 1996,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5127,
+  "n": "A/B Tagensbo I og II",
+  "ad": "Tagensvej 171, 2400 København NV",
+  "a": "Nordvest",
+  "zip": 2400,
+  "c": [
+   55.709286,
+   12.53852
+  ],
+  "geo": "waitly",
+  "h": 109,
+  "yr": 1986,
+  "u": "https://tagensbo.probo.dk",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5874,
+  "n": "A/B Theklahus",
+  "ad": "Provstevej 3A, 2400 København NV",
+  "a": "Nordvest",
+  "zip": 2400,
+  "c": [
+   55.705104,
+   12.526925
+  ],
+  "geo": "waitly",
+  "h": null,
+  "yr": null,
+  "u": "https://theklahus.dk/",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5843,
+  "n": "A/B Theklahus ll",
+  "ad": "Theklavej 23, 2400 København NV",
+  "a": "Nordvest",
+  "zip": 2400,
+  "c": [
+   55.704984,
+   12.527745
+  ],
+  "geo": "waitly",
+  "h": 47,
+  "yr": 1997,
+  "u": "https://theklahusii.probo.dk/",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5338,
+  "n": "A/B Uglegården",
+  "ad": "Uglevej 1, 2400 København NV",
+  "a": "Nordvest",
+  "zip": 2400,
+  "c": [
+   55.704342,
+   12.526449
+  ],
+  "geo": "waitly",
+  "h": 68,
+  "yr": null,
+  "u": "http://uglegaarden.go2net.dk/DK/Foreningen.aspx",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6247,
+  "n": "Andelsboligforeningen Frederikssundsvej 82 til 82A",
+  "ad": "Frederikssundsvej 82, 2400 København NV",
+  "a": "Nordvest",
+  "zip": 2400,
+  "c": [
+   55.705893,
+   12.523656
+  ],
+  "geo": "waitly",
+  "h": 17,
+  "yr": 1899,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5438,
+  "n": "A/B Mønten",
+  "ad": "Smedetoften 1, 2400 København NV",
+  "a": "Nordvest",
+  "zip": 2400,
+  "c": [
+   55.707624,
+   12.521004
+  ],
+  "geo": "waitly",
+  "h": 477,
+  "yr": 1998,
+  "u": "https://abmoenten.probo.dk/",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6250,
+  "n": "Andelsboligforeningen Wilians Huse Stiftelsen",
+  "ad": "Skovstjernevej 17, 2400 København NV",
+  "a": "Nordvest",
+  "zip": 2400,
+  "c": [
+   55.722755,
+   12.533903
+  ],
+  "geo": "waitly",
+  "h": 24,
+  "yr": 1936,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5138,
+  "n": "Boligselskabet Vibevænget",
+  "ad": "",
+  "a": "Nordvest",
+  "zip": 2400,
+  "c": null,
+  "geo": null,
+  "h": 175,
+  "yr": 1928,
+  "u": "http://vibevaenget.dk/",
+  "note": "Waitly oplyser ingen adresse; placeringen på kortet er omtrentlig.",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 7115,
+  "n": "A/B Sønderstrandhus",
+  "ad": "Mozarts Plads 3, 2450 København SV",
+  "a": "Sydvest",
+  "zip": 2450,
+  "c": [
+   55.6485,
+   12.533758
+  ],
+  "geo": "waitly",
+  "h": 116,
+  "yr": null,
+  "u": "http://soenderstrandhus.probo.dk",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5618,
+  "n": "A/B Bavnehøj",
+  "ad": "Bavnehøj Allé 15, 2450 København SV",
+  "a": "Sydvest",
+  "zip": 2450,
+  "c": [
+   55.658407,
+   12.536448
+  ],
+  "geo": "waitly",
+  "h": null,
+  "yr": 1997,
+  "u": "https://abbavnehoj.probo.dk/",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6251,
+  "n": "Andelsboligforeningen Elleparken",
+  "ad": "Sjælør Boulevard 29, 2450 København SV",
+  "a": "Sydvest",
+  "zip": 2450,
+  "c": [
+   55.648758,
+   12.527916
+  ],
+  "geo": "waitly",
+  "h": 121,
+  "yr": null,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5620,
+  "n": "A/B Stubmøllegården",
+  "ad": "Sjælør Boulevard 1, 2450 København SV",
+  "a": "Sydvest",
+  "zip": 2450,
+  "c": [
+   55.647088,
+   12.528414
+  ],
+  "geo": "waitly",
+  "h": 170,
+  "yr": 1986,
+  "u": "https://stubnet.probo.dk/",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5959,
+  "n": "A/B Sylviavej 9-13",
+  "ad": "Sylviavej, Valby, København",
+  "a": "Valby",
+  "zip": 2500,
+  "c": [
+   55.666619,
+   12.510495
+  ],
+  "geo": "waitly",
+  "h": null,
+  "yr": 2006,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6946,
+  "n": "A/B Vingården",
+  "ad": "Lyshøjgårdsvej 27, 2500 Valby",
+  "a": "Valby",
+  "zip": 2500,
+  "c": [
+   55.66334,
+   12.519791
+  ],
+  "geo": "waitly",
+  "h": 41,
+  "yr": null,
+  "u": "https://homannlaw.dk/raadgivningsomraader/ejendomsadministration/a/b-vingaarden-molbechsvej-1-mfl",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 7120,
+  "n": "A/B Tvejegården",
+  "ad": "Vigerslevvej 9, 2500 Valby",
+  "a": "Valby",
+  "zip": 2500,
+  "c": [
+   55.671392,
+   12.492011
+  ],
+  "geo": "waitly",
+  "h": 131,
+  "yr": null,
+  "u": "https://www.abtvejegaarden.dk/",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5483,
+  "n": "A/B Lange Carl",
+  "ad": "Carl Langes Vej 39, 2500 Valby",
+  "a": "Valby",
+  "zip": 2500,
+  "c": [
+   55.663434,
+   12.502016
+  ],
+  "geo": "waitly",
+  "h": 82,
+  "yr": 1997,
+  "u": "https://langecarl.dk/",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5362,
+  "n": "A/B Lyshøj",
+  "ad": "Aarestrupsvej 9, 2500 Valby",
+  "a": "Valby",
+  "zip": 2500,
+  "c": [
+   55.662759,
+   12.515176
+  ],
+  "geo": "waitly",
+  "h": 63,
+  "yr": 1970,
+  "u": "http://www.ab-lyshoej.dk/",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5207,
+  "n": "A/B Niels Helgeshøj",
+  "ad": "Scharlingsvej 17, 2500 Valby",
+  "a": "Valby",
+  "zip": 2500,
+  "c": [
+   55.662926,
+   12.510316
+  ],
+  "geo": "waitly",
+  "h": 90,
+  "yr": 1974,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5359,
+  "n": "A/B Vestahus",
+  "ad": "Kirstinedalsvej 2A, 2500 Valby",
+  "a": "Valby",
+  "zip": 2500,
+  "c": [
+   55.666805,
+   12.520375
+  ],
+  "geo": "waitly",
+  "h": 30,
+  "yr": 2004,
+  "u": "https://abvestahus.probo.dk",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6839,
+  "n": "A/B Vigerslev Alle 116-120",
+  "ad": "Vigerslev Allé 1, 2450 København SV",
+  "a": "Sydvest",
+  "zip": 2450,
+  "c": [
+   55.66255,
+   12.540319
+  ],
+  "geo": "waitly",
+  "h": 21,
+  "yr": null,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5792,
+  "n": "A/B Vigerslev Have",
+  "ad": "Damsbo Vænge 2, 2500 Valby",
+  "a": "Valby",
+  "zip": 2500,
+  "c": [
+   55.662119,
+   12.481834
+  ],
+  "geo": "waitly",
+  "h": 69,
+  "yr": null,
+  "u": "https://vigerslevhave.probo.dk/",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5128,
+  "n": "A/B Vilhelm",
+  "ad": "Vilhelm Thomsens Allé 5, 2500 Valby",
+  "a": "Valby",
+  "zip": 2500,
+  "c": [
+   55.660454,
+   12.504837
+  ],
+  "geo": "waitly",
+  "h": 126,
+  "yr": null,
+  "u": "https://vilhelm.probo.dk",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5171,
+  "n": "A/B Kjeldsgården",
+  "ad": "Kjeldsgårdsvej 25A, 2500 Valby",
+  "a": "Valby",
+  "zip": 2500,
+  "c": [
+   55.661561,
+   12.521449
+  ],
+  "geo": "waitly",
+  "h": null,
+  "yr": null,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6258,
+  "n": "Andelsboligforeningen Trekroner",
+  "ad": "Trekronergade 5A, 2500 Valby",
+  "a": "Valby",
+  "zip": 2500,
+  "c": [
+   55.661076,
+   12.519756
+  ],
+  "geo": "waitly",
+  "h": 88,
+  "yr": 1931,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6260,
+  "n": "Andelsboligforeningen Valbyparken, Valby",
+  "ad": "Valbygårdsvej 89, 2500 Valby",
+  "a": "Valby",
+  "zip": 2500,
+  "c": [
+   55.657646,
+   12.524119
+  ],
+  "geo": "waitly",
+  "h": 252,
+  "yr": 1995,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5859,
+  "n": "A/B A.S.T.",
+  "ad": "Sandbygårdvej 2, 2700 Brønshøj",
+  "a": "Brønshøj",
+  "zip": 2700,
+  "c": [
+   55.697241,
+   12.503854
+  ],
+  "geo": "waitly",
+  "h": null,
+  "yr": 1967,
+  "u": "https://www.abast.dk/",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5766,
+  "n": "A/B Havdrupvej 19-21/ Fjenneslevvej 15",
+  "ad": "Havdrupvej 19, 2700 Brønshøj",
+  "a": "Brønshøj",
+  "zip": 2700,
+  "c": [
+   55.703617,
+   12.490837
+  ],
+  "geo": "waitly",
+  "h": 30,
+  "yr": null,
+  "u": "https://ab-hf.probo.dk",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5737,
+  "n": "A/B Kabbelejevej 24-28",
+  "ad": "Kabbelejevej 24, 2700 Brønshøj",
+  "a": "Brønshøj",
+  "zip": 2700,
+  "c": [
+   55.707458,
+   12.49199
+  ],
+  "geo": "waitly",
+  "h": 39,
+  "yr": 2005,
+  "u": "https://kabbelejevej24-28.probo.dk/",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5088,
+  "n": "A/B Nordfeldvej 13-21",
+  "ad": "Nordfeldvej 13, 2700 Brønshøj",
+  "a": "Brønshøj",
+  "zip": 2700,
+  "c": [
+   55.704449,
+   12.493407
+  ],
+  "geo": "waitly",
+  "h": 34,
+  "yr": 1982,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6262,
+  "n": "Andelsboligforeningen Parkhøj",
+  "ad": "Næsbyholmvej 14B, 2700 Brønshøj",
+  "a": "Brønshøj",
+  "zip": 2700,
+  "c": [
+   55.697789,
+   12.50391
+  ],
+  "geo": "waitly",
+  "h": 79,
+  "yr": 1965,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5950,
+  "n": "A/B Brønshøjvænge",
+  "ad": "Frederikssundsvej 259, 2700 Brønshøj",
+  "a": "Brønshøj",
+  "zip": 2700,
+  "c": [
+   55.707714,
+   12.484005
+  ],
+  "geo": "waitly",
+  "h": null,
+  "yr": null,
+  "u": "https://bv.probo.dk/",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5102,
+  "n": "A/B Damsøhusene",
+  "ad": "Vinkelager 16, 2720 Vanløse",
+  "a": "Vanløse",
+  "zip": 2720,
+  "c": [
+   55.680171,
+   12.486037
+  ],
+  "geo": "waitly",
+  "h": 84,
+  "yr": 1986,
+  "u": "https://www.damsohusene.dk/",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 5777,
+  "n": "A/B Skibelund",
+  "ad": "Skibelundvej 7, 2720 Vanløse",
+  "a": "Vanløse",
+  "zip": 2720,
+  "c": [
+   55.692172,
+   12.495316
+  ],
+  "geo": "waitly",
+  "h": 38,
+  "yr": null,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6264,
+  "n": "Andelsboligforeningen Frydendal, Vanløse",
+  "ad": "Ålekistevej 18, 2720 Vanløse",
+  "a": "Vanløse",
+  "zip": 2720,
+  "c": [
+   55.678493,
+   12.485929
+  ],
+  "geo": "waitly",
+  "h": 23,
+  "yr": null,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6265,
+  "n": "Andelsboligforeningen Hyltebjerg Allé 17-37",
+  "ad": "Hyltebjerg Allé 27, 2720 Vanløse",
+  "a": "Vanløse",
+  "zip": 2720,
+  "c": [
+   55.68257,
+   12.487124
+  ],
+  "geo": "waitly",
+  "h": 88,
+  "yr": 2006,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6266,
+  "n": "Andelsboligforeningen Hyltevang",
+  "ad": "Bobakken 1, 2720 Vanløse",
+  "a": "Vanløse",
+  "zip": 2720,
+  "c": [
+   55.682829,
+   12.486232
+  ],
+  "geo": "waitly",
+  "h": 108,
+  "yr": 1981,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 6269,
+  "n": "Andelsboligforeningen Slettegården",
+  "ad": "Dybendalsvej 42, 2720 Vanløse",
+  "a": "Vanløse",
+  "zip": 2720,
+  "c": [
+   55.692936,
+   12.502039
+  ],
+  "geo": "waitly",
+  "h": 84,
+  "yr": 1997,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 7073,
+  "n": "A/B Ålekistevej 42-56",
+  "ad": "Ålekistevej 48, 2720 Vanløse",
+  "a": "Vanløse",
+  "zip": 2720,
+  "c": [
+   55.681614,
+   12.484485
+  ],
+  "geo": "waitly",
+  "h": 61,
+  "yr": null,
+  "u": null,
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ },
+ {
+  "id": 7102,
+  "n": "A/B Hyltevang",
+  "ad": "Bobakken 1, 2720 Vanløse",
+  "a": "Vanløse",
+  "zip": 2720,
+  "c": [
+   55.682829,
+   12.486232
+  ],
+  "geo": "waitly",
+  "h": 97,
+  "yr": null,
+  "u": "https://www.ab-hyltevang.dk/",
+  "note": "",
+  "ny": true,
+  "ny_kilde": "waitly"
+ }
+]

@@ -18,7 +18,8 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from classify import NEVER_SOURCE, affiliation, classify, combine, host_of, street_numbers  # noqa: E402
-from common import TODAY, dpath, load_json, save_json  # noqa: E402
+from common import TODAY, dpath, load_json, load_records, save_json  # noqa: E402
+from waitly import best_entry, waitly_status  # noqa: E402
 
 
 def load_reads() -> dict[int, list[dict]]:
@@ -70,8 +71,15 @@ def facts_from(rd: dict) -> dict:
 
 
 def run(args=None) -> dict:
-    recs = load_json("foreninger.json") or load_json("recs_seed.json")
+    recs = load_records()
     reads = load_reads()
+    W = {e["url"]: e for e in load_json("waitly.json", []) or []}
+    WM = load_json("waitly_match.json", {}) or {}
+    WL = WM.get("links", {})
+    wreview: dict[int, list[str]] = {}
+    for x in WM.get("review", []):
+        for c in x.get("cands", []):
+            wreview.setdefault(int(c["id"]), []).append(f"Waitly-tilknytning: {x['why']} ({x['name']}, {x['url']})")
     ovr = load_overrides()
     out: dict[str, dict] = {}
     queue: list[dict] = []
@@ -136,6 +144,31 @@ def run(args=None) -> dict:
         best["pages"] = [{"url": d["url"], "affil": d["affil"]["ok"], "affil_rule": d["affil"]["rule"], "affil_reason": d["affil"]["reason"],
                           "page_status": d["page_status"], "page_vq": d["page_vq"], "s": d["s"]} for d in decs]
         best.pop("affil", None)
+        # ---- STATUS: KUN fra Waitly (egne sider og administratorsider bruges kun som link til hjemmesiden)
+        own_home = next((d["url"] for d in decs if d["affil"]["ok"] and d.get("kind") in ("own", "admin")
+                         and "waitly" not in (d["url"] or "")), None)
+        ents = [W[l["url"]] for l in WL.get(str(rid), []) if l["url"] in W]
+        be = best_entry(ents)
+        best.update(conflict=False, note="", waitly=[e["url"] for e in ents], lists=[], signup=None, home=None)
+        if be and be.get("conflict"):
+            best.update(s="nv", vq=None, url=None, vdate=None, acc="alle", conflict=True,
+                        rule="flere Waitly-sider for foreningen viser forskellig status")
+        elif be:
+            st = waitly_status(be)
+            best.update(s=st["s"], vq=st["vq"], url=be["url"], vdate=st["vdate"], rule=st["rule"], acc=st["acc"],
+                        signup=st["signup"], lists=st["lists"], on_waitly=True)
+            pubs = [li for li in st["lists"] if li["public"]] or [li for li in st["lists"] if li["kind"] == "alle"]
+            facts["L"] = pubs[0]["total"] if pubs else None
+            if be.get("units"):
+                facts["h"] = be["units"]
+            if be.get("desc") and not facts.get("desc"):
+                facts["desc"] = be["desc"]
+            best["home"] = be.get("website")
+        else:
+            best.update(s="nv", vq=None, url=None, vdate=None, acc="alle", rule="ikke fundet på Waitly")
+            facts.pop("L", None)
+        best["home"] = best.get("home") or own_home
+        best["facts"] = facts
         # manuelle statusafgørelser
         for o in o_list:
             if o.get("action") != "set":
@@ -144,8 +177,8 @@ def run(args=None) -> dict:
             if s in ("open", "closed"):
                 if not (o.get("vurl") and o.get("vq") and o.get("vdate")):
                     raise SystemExit(f"overrides.json id {rid}: open/closed kræver vurl, vq og vdate")
-                if any(host_of(o["vurl"]) == x or host_of(o["vurl"]).endswith("." + x) for x in NEVER_SOURCE):
-                    raise SystemExit(f"overrides.json id {rid}: {o['vurl']} må ikke være kilde")
+                if host_of(o["vurl"]) != "waitly.eu":
+                    raise SystemExit(f"overrides.json id {rid}: status må kun komme fra Waitly (waitly.eu), ikke {o['vurl']}")
                 if len(o["vq"]) > 110:
                     raise SystemExit(f"overrides.json id {rid}: citat over 110 tegn")
             best.update(s=s, vq=o.get("vq"), url=o.get("vurl"), vdate=o.get("vdate"), rule="manuel: " + o["reason"], manual=True)
@@ -172,9 +205,9 @@ def run(args=None) -> dict:
                 why = [w for w in why if not w.startswith("status ")]
             else:
                 why.append(f"ændret siden manuel bekræftelse {c0.get('reviewed')}: {c0.get('s')} → {best['s']}")
-        for p in best["pages"]:
-            if not p["affil"] and p["page_status"] in ("open", "closed"):
-                why.append(f"afvist match med statustekst ({p['page_status']}): {p['url']} – {p['affil_reason']}")
+        if best.get("rule", "").startswith("Waitly er uklar"):
+            why.append(best["rule"])
+        why += wreview.get(rid, [])
         if why:
             queue.append({"id": rid, "n": rec["n"], "ad": rec.get("ad"), "a": rec.get("a"), "why": why,
                           "s": best["s"], "url": best.get("url"), "vq": best.get("vq"), "rule": best.get("rule"),
