@@ -2651,6 +2651,49 @@
   ]
  },
  {
+  "id": 814,
+  "n": "A/B Peter Fabers Gade 5-19",
+  "ad": "Peter Fabers Gade 5, 2200 København N",
+  "a": "Nørrebro",
+  "why": [
+   "ændret siden manuel bekræftelse 2026-12-10: closed → nv"
+  ],
+  "s": "nv",
+  "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/andelsboligforeningen-peter-fabers-gade-5-19",
+  "vq": null,
+  "rule": "ingen statustekst",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/andelsboligforeningen-peter-fabers-gade-5-19",
+    "affil": true,
+    "affil_rule": "B",
+    "affil_reason": "Waitly-navnet svarer præcist til foreningens navn",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://www.peterfabersgade.dk/kontakt",
+    "affil": true,
+    "affil_rule": "C",
+    "affil_reason": "Foreningens eget domæne/administratorside (peterfabersgade.dk)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://www.peterfabersgade.dk/foreningens-handvaerkere",
+    "affil": true,
+    "affil_rule": "C",
+    "affil_reason": "Foreningens eget domæne/administratorside (peterfabersgade.dk)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   }
+  ]
+ },
+ {
   "id": 819,
   "n": "A/B Thor & Mimer",
   "ad": "Thorsgade 67, 2200 København N",
@@ -2723,6 +2766,67 @@
     "affil_reason": "Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
     "page_status": "open",
     "page_vq": "Knap: “A/B Thors eksterne venteliste”",
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 830,
+  "n": "A/B Ægirsgade 50-52 / Nannasgade 16",
+  "ad": "Ægirsgade 50, 2200 København N",
+  "a": "Nørrebro",
+  "why": [
+   "afvist match med statustekst (open): https://andelslisterne.dk/vare/a-b-aegirsgade-50-52-og-nannasgade-16/ – Sidens postnummer [2100] passer ikke til bydelen Nørrebro"
+  ],
+  "s": "nv",
+  "url": "https://andelslisterne.dk/vare/a-b-aegirsgade-50-52-og-nannasgade-16/",
+  "vq": null,
+  "rule": "tilknytning afvist: Sidens postnummer [2100] passer ikke til bydelen Nørrebro",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://andelslisterne.dk/vare/a-b-aegirsgade-50-52-og-nannasgade-16/",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [2100] passer ikke til bydelen Nørrebro",
+    "page_status": "open",
+    "page_vq": "Knap: “Skriv dig op”",
+    "s": "nv"
+   },
+   {
+    "url": "https://andelslisterne.dk/ventelister-til-andelsboliger/",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [2100] passer ikke til bydelen Nørrebro",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://andelslisterne.dk/vare-kategori/ventelister-andelsboliger-kobenhavn/",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [2100] passer ikke til bydelen Nørrebro",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://andelslisterne.dk/vare-kategori/ventelister-andelsboliger-kobenhavn/amager/",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [2100] passer ikke til bydelen Nørrebro",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://bbr.dk/se-bbr-oplysninger/0/1/0/bfe:6019805",
+    "affil": false,
+    "affil_rule": "ingen",
+    "affil_reason": "Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
+    "page_status": "nv",
+    "page_vq": null,
     "s": "nv"
    }
   ]

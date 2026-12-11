@@ -603,13 +603,13 @@
  "12": {
   "id": 12,
   "url": "https://abnyelandsvej22-24.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
-  "page_rule": "kunne ikke hentes: robots.txt tillader ikke hentning",
+  "page_rule": "kunne ikke hentes: robots.txt kunne ikke hentes (midlertidigt) – ikke hentet",
   "page_vq": null,
   "s": "nv",
   "vq": null,
-  "rule": "kunne ikke hentes: robots.txt tillader ikke hentning",
+  "rule": "kunne ikke hentes: robots.txt kunne ikke hentes (midlertidigt) – ikke hentet",
   "acc": "alle",
   "acc_why": null,
   "note": "",
@@ -887,9 +887,9 @@
  "19": {
   "id": 19,
   "url": "https://bulowsvej32.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
-  "page_rule": "kunne ikke hentes: robots.txt tillader ikke hentning",
+  "page_rule": "kunne ikke hentes: robots.txt kunne ikke hentes (midlertidigt) – ikke hentet",
   "page_vq": null,
   "s": "nv",
   "vq": null,
@@ -923,7 +923,7 @@
  "20": {
   "id": 20,
   "url": "https://waitly.eu/da",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -1169,7 +1169,7 @@
  "27": {
   "id": 27,
   "url": "https://ab-nyvej.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -1205,7 +1205,7 @@
  "28": {
   "id": 28,
   "url": "https://bryggergaarden.andelsboligweb.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -1270,7 +1270,7 @@
  "30": {
   "id": 30,
   "url": "https://svanholm.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -1297,7 +1297,7 @@
  "31": {
   "id": 31,
   "url": "https://abildgaarden-kk.aula.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -1335,7 +1335,7 @@
  "33": {
   "id": 33,
   "url": "https://abnatur.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -1646,7 +1646,7 @@
   "kind": "waitly",
   "facts": {
    "h": 64,
-   "L": 814,
+   "L": 813,
    "desc": "A/B Positiv blev dannet i 1984, og i de efterfølgende år blev foreningens ejendom byfornyet. Foreningen består af 64 andele og flere fælles faciliteter, som fx et vaskeri, et hobbyrum og en stor grøn gård, som vi deler med naboejendommene gennem et gårdlaug. En gang om året mødes andelshaverne til en arbejdsdag, hvor ejendommen og omgivelserne får en større overhaling. Det er tilladt at holde husdyr.",
    "website": "https://positiv.probo.dk"
   },
@@ -1950,7 +1950,7 @@
  "47": {
   "id": 47,
   "url": "https://www.abl1926.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -2029,7 +2029,7 @@
  "49": {
   "id": 49,
   "url": "https://www.parkalleen.dk/venteliste/",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -2210,13 +2210,13 @@
  "53": {
   "id": 53,
   "url": "https://abthyrasminde.aeaforeninger.dk/Information/Venteliste",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
-  "page_rule": "kunne ikke hentes: robots.txt tillader ikke hentning",
+  "page_rule": "kunne ikke hentes: robots.txt kunne ikke hentes (midlertidigt) – ikke hentet",
   "page_vq": null,
   "s": "nv",
   "vq": null,
-  "rule": "kunne ikke hentes: robots.txt tillader ikke hentning",
+  "rule": "kunne ikke hentes: robots.txt kunne ikke hentes (midlertidigt) – ikke hentet",
   "acc": "alle",
   "acc_why": null,
   "note": "",
@@ -2714,7 +2714,7 @@
  "65": {
   "id": 65,
   "url": "https://blaesenborg.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -2777,7 +2777,7 @@
  "67": {
   "id": 67,
   "url": "https://frederiksbo.net",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -3135,7 +3135,7 @@
  "77": {
   "id": 77,
   "url": "https://www.moentmestergaarden.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -3162,7 +3162,7 @@
  "78": {
   "id": 78,
   "url": "https://nattergalevej.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -3189,7 +3189,7 @@
  "79": {
   "id": 79,
   "url": "https://abstenhuggergaarden.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -3478,7 +3478,7 @@
  "86": {
   "id": 86,
   "url": "https://helgolandstrandpark1.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -3549,7 +3549,7 @@
  "88": {
   "id": 88,
   "url": "https://messinagaarden.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “https://app.waitly.dk/signup/a032daac-3b88-454f-9d48-70cd35e957aa”",
@@ -3646,7 +3646,7 @@
   "note": "Waitly viser kontaktadressen Artillerivej 52.",
   "kind": "waitly",
   "facts": {
-   "L": 274,
+   "L": 273,
    "h": 264,
    "desc": "A/B Njal L/Saga A er en stor andelsboligforening med 264 beboelseslejligheder. Andelshaverne må selv sælge deres andele, så den eksterne venteliste er hovedsageligt til salg af tilbageværende udlejede boliger i foreningen. Vores ejendom ligger i hjertet af Islands Brygge i København, hvor du inden for kort afstand har både det lækre havnebassin, maser af hyggelige caféer, indkøb, den lokale Metro station og Københavns Universitet Amager. Ejendommen består af to ejendomme fra henholdsvis 1907 og 1911, og de er løbende renoveret og vedligeholdt. Andelsboligforeningen blev stiftet i 2001, og der er 220 andelshavere og 264 lejligheder til rådighed. Ejendommen byder på vaskekælder, cykelkælder samt en hyggelig aflukket gård med mange små buske og blomster, spise- og legeplads, boldbane samt overdækket terrasse. Til hver lejlighed hører der desuden brugsret til eget aflåst kælderrum. Ejendommen har fået nyt tag på i 2005 og 2006 og samtidig med fik 4. sal lejlighederne mulighed for at sætte trappe i og forbinde 4. og 5. sal, så der er indrettet mange spændende rum på 5. sal med åbent til kip og med terrasse. Det er tilladt at holde 1 husdyr.",
    "website": "https://njalsaga.probo.dk/"
@@ -3762,7 +3762,7 @@
  "93": {
   "id": 93,
   "url": "https://ab-sundbyvester.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -3838,7 +3838,7 @@
   "note": "",
   "kind": "waitly",
   "facts": {
-   "L": 377,
+   "L": 376,
    "h": 46,
    "desc": "Ejendommen A/B Tjørnerækken på Tjørnerækken 9 i København S fremstår som en robust boligblok med karakteristisk murstensarkitektur. Bygningen, opført i mørke mursten, skiller sig ud med sine markante røde altaner, der giver en levende kontrast til den ellers stramme facade. Disse altaner tilfører ikke blot æstetisk værdi, men også praktisk udendørs plads til beboerne, hvilket er et stort plus i bymiljøet. Bygningen er placeret i et livligt kvarter tæt på flere bymæssige faciliteter, hvilket gør den ideel for beboere, der ønsker nem adgang til både rekreative områder og dagligdagens nødvendigheder som shopping, transport og kulturelle tilbud. Boligblokkens placering i København S betyder også, at beboerne nyder godt af nærheden til både byens puls og mere rolige, grønne områder. Det er tilladt at have kat, men ikke hund.",
    "website": "https://tjoerneraekken.probo.dk/"
@@ -3943,7 +3943,7 @@
  "98": {
   "id": 98,
   "url": "https://www.abvennelyst.dk/opskrivning-paa-den-eksterne-venteliste/",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Klik her for at komme til opskrivningssiden”",
@@ -4233,7 +4233,7 @@
   "note": "",
   "kind": "waitly",
   "facts": {
-   "L": 381,
+   "L": 409,
    "h": 184,
    "desc": "Vores to huse, matr. SØ 69 og SØ 1475, blev bygget af Københavns Kommune i 1938 som udlejningsejendom. På daværrende tidspunkt var lejlighederne meget moderne med eget toilet med rindende vand. På loftet var der indrettet vaskerum, hvor husmødrene kunne gå op og ordne storvasken i store grukedler. Derefter kunne tøjet hænge til tørre i de store tørrerum ved siden af eller på tørresnore i gården. Det var også i gården man bankede gulvtæpperne før støvsugeren og tæppefejerens tid. Lejlighederne blev opvarmet af en centralt placeret kakkelovn, hvor man fyrede med koks og kul. Disse blev typisk opbevaret i kælderrummene, hvor man så måtte hente en spandfuld ad gangen. I køkkenerne og på toiletterne var der kun koldt vand, men man varmede vandet på gasblussene i køkkenet. Senere gjorde gasvandvarmeren – og el-vandvarmeren deres indtog. Det betød at man nu kunne bruge toiletterne som badeværelser ved at opsætte en bruseslange og vandtæt beklædning på væggene. Efterhånden blev kakkelovnene udskiftet til petroleumsovne og senere igen til olie- eller elradiatorer. Men i 1991 blev der så endeligt langt fjernvarme ind, som vi har det idag. Få år senere fik vi udskiftet vinduerne til thermovinduer i plast, og disse to ting kunne virkeligt mærkes dels på varmen i lejligheden men osse i høj grad på pengepungen. Ejendommen blev i 1996 solgt af Københavns Kommune til selskabet Thor I/S, som var dannet med det ene formål at afvikle alle Københavns Kommunes udlejningsejendomme. Gennem flere møder og afstemning blev det af beboerne endeligt besluttet at købe ejendommen og lave andelsboligforeningen Stjernen, som blev stiftet 22. september 1997. Foreningen startede med 207 lejligheder, men er ved sammenlægning af lejligheder pr. marts 2015 bestående af 182 lejligheder, hvoraf 172 er andelslejligheder og 10 er lejelejligheder.",
    "website": "https://www.abstjernen.dk"
@@ -4506,7 +4506,7 @@
  "110": {
   "id": 110,
   "url": "https://abgroenlandsgaarden.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -4814,7 +4814,7 @@
   "note": "",
   "kind": "waitly",
   "facts": {
-   "L": 251,
+   "L": 250,
    "h": 173,
    "desc": "A/B Enggården er en klassisk andelsboligforening beliggende i et attraktivt område i København SV. Ejendommen består af en velholdt murstensbygning med altaner, der giver beboerne mulighed for at nyde udelivet i private rammer. Bygningen har et tidstypisk arkitektonisk udtryk med store vinduer, der sikrer masser af naturligt lys i boligerne. Foreningen har grønne fællesarealer, cykelparkering og en rolig beliggenhed med nem adgang til offentlig transport, indkøbsmuligheder og rekreative områder. Området er ideelt for både familier og singler, der ønsker en bolig tæt på byen, men stadig i et roligt og hyggeligt kvarter.",
    "website": "https://abenggaarden.probo.dk"
@@ -4844,7 +4844,7 @@
  "119": {
   "id": 119,
   "url": "https://detblaastempel.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -4871,7 +4871,7 @@
  "120": {
   "id": 120,
   "url": "https://dybboels.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -4898,7 +4898,7 @@
  "121": {
   "id": 121,
   "url": "https://tusindfryd.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -4925,13 +4925,13 @@
  "122": {
   "id": 122,
   "url": "https://gas-erik.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
-  "page_rule": "kunne ikke hentes: robots.txt tillader ikke hentning",
+  "page_rule": "kunne ikke hentes: robots.txt kunne ikke hentes (midlertidigt) – ikke hentet",
   "page_vq": null,
   "s": "nv",
   "vq": null,
-  "rule": "kunne ikke hentes: robots.txt tillader ikke hentning",
+  "rule": "kunne ikke hentes: robots.txt kunne ikke hentes (midlertidigt) – ikke hentet",
   "acc": "indstilling",
   "acc_why": "Hvis du ønsker at blive skrevet op på den eksterne venteliste, skal du jvf. vedtægterne, indstilles af en and…",
   "note": "",
@@ -5209,7 +5209,7 @@
  "129": {
   "id": 129,
   "url": "https://abglkongevej.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -5408,7 +5408,7 @@
  "134": {
   "id": 134,
   "url": "https://colbjoernsensgade31-33.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -5520,7 +5520,7 @@
  "137": {
   "id": 137,
   "url": "https://istedmysunde.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -6008,7 +6008,7 @@
   "note": "Waitly viser kontaktadressen Burgundyvej.",
   "kind": "waitly",
   "facts": {
-   "L": 340,
+   "L": 341,
    "h": 99,
    "fee": "250 kr./år",
    "desc": "Dahlia Hus er en moderne og stilfuld bygning med 99 andelslejligheder. Der er en god blanding af alt fra 2-værelses lejligheder til 5-værelses lejligheder hvilke som minimum enten har en altan eller en terrasse. Stuelejligederne har adgang til deres eget lille grønne areal ud mod gade og gård mens enkelte lejligheder har egen tagterrasse. Ejendommen har en stor kælder hvor der er plads til både cykelparkering, egne kælderrum og affaldssortering. På taget er samtidig at finde en stor fælles tagterrasse med et væksthus hvor foreningens frivillige gartnergruppe står for driften af det grønne. De enkelte lejligheder kan være meget forskellige i forhold til design, da de oprindelige andelshavere har haft mulighed for at foretage individuelle tilvalg. Fælles for lejlighederne er dog, at der er gulvvarme i samtlige af lejlighedernes rum og tilslutning til genvindingsanlæg som sørger for en høj grad af komfort. Generel information om den interne venteliste: Som andelshaver skal du skrive dig op på den interne venteliste, for at kunne købe en anden andel internt i foreningen. Når du køber en andel via den interne liste, så skal du fraflytte og sælge den andel du bor i, da det ikke er tilladt at eje flere andele i foreningen. Der er ikke en separat sammenlægningsventeliste. Når du køber via den interne venteliste, så bruger du din plads ventelisten og skal skrive dig op på ny, for at kunne byde igen. Når du takker ja til en andel og får den tilbudt, så bruger du din plads på ventelisten, også selvom du senere i processen afslår, fx pga. manglende bankgodkendelse. Du kan selv indstille dine kriterier på Waitly, i forhold til m2, antal værelser og etage. På Waitly er det også muligt, selv at sætte sig aktiv eller passiv. Der er ikke en begrænsning på hvor mange lejligheder du kan afslå, når du er opskrevet. Det er gratis at stå på listen. Hvis du fraflytter foreningen, så er det ikke muligt at bibeholde sin plads på den interne venteliste. Du skal i stedet indstilles af en andelshaver, for at blive opskrevet på den eksterne venteliste. Ancienniteten kan ikke overflyttes fra den interne til den eksterne venteliste. Det er meget forskelligt hvor mange lejligheder der kommer til salg om året, og derfor kan hverken bestyrelsen eller ØENS give et bud på hvor længe du skal vente. Generel information om den eksterne venteliste: Du kan selv indstille dine kriterier på Waitly, i forhold til m2, antal værelser og etage. På Waitly er det også muligt selv at sætte sig aktiv eller passiv. Der er ikke en begrænsning på hvor mange lejligheder du kan afslå, når du er opskrevet. Når du takker ja til en andel og får den tilbudt, så bruger du din plads på ventelisten, også selvom du senere i processen afslår, fx pga. manglende bankgodkendelse. Du beholder din plads på den eksterne venteliste, også selv om den der har indstillet dig er fraflyttet foreningen. Det koster 250 kr./år, gældende fra opskrivningsdatoen. Det er meget forskelligt hvor mange lejligheder der kommer til sa",
@@ -6156,7 +6156,7 @@
  "155": {
   "id": 155,
   "url": "https://irishustaarnet.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -6269,13 +6269,13 @@
  "158": {
   "id": 158,
   "url": "https://valbyandelsboligforening.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
-  "page_rule": "kunne ikke hentes: robots.txt tillader ikke hentning",
+  "page_rule": "kunne ikke hentes: robots.txt kunne ikke hentes (midlertidigt) – ikke hentet",
   "page_vq": null,
   "s": "nv",
   "vq": null,
-  "rule": "kunne ikke hentes: robots.txt tillader ikke hentning",
+  "rule": "kunne ikke hentes: robots.txt kunne ikke hentes (midlertidigt) – ikke hentet",
   "acc": "alle",
   "acc_why": null,
   "note": "",
@@ -6296,7 +6296,7 @@
  "159": {
   "id": 159,
   "url": "https://broenshave.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -6694,13 +6694,13 @@
  "168": {
   "id": 168,
   "url": "https://praestekaervej.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
-  "page_rule": "kunne ikke hentes: robots.txt tillader ikke hentning",
+  "page_rule": "kunne ikke hentes: robots.txt kunne ikke hentes (midlertidigt) – ikke hentet",
   "page_vq": null,
   "s": "nv",
   "vq": null,
-  "rule": "kunne ikke hentes: robots.txt tillader ikke hentning",
+  "rule": "kunne ikke hentes: robots.txt kunne ikke hentes (midlertidigt) – ikke hentet",
   "acc": "alle",
   "acc_why": null,
   "note": "",
@@ -7070,7 +7070,7 @@
  "177": {
   "id": 177,
   "url": "https://ab-bakkegaard.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -7190,7 +7190,7 @@
  "180": {
   "id": 180,
   "url": "https://www.boligfa.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -7226,7 +7226,7 @@
  "181": {
   "id": 181,
   "url": "https://denkongeligefamilie.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -7298,7 +7298,7 @@
  "183": {
   "id": 183,
   "url": "https://abfag.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -7364,7 +7364,7 @@
  "185": {
   "id": 185,
   "url": "https://probo.dk/login/",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -7468,7 +7468,7 @@
  "188": {
   "id": 188,
   "url": "https://fh43.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -7605,7 +7605,7 @@
     "url": "https://find-virksomhed.dk/firma/andelsboligforeningen-gl-kongevej-179-allegade-28a-b-31378982",
     "affil": false,
     "affil_rule": "postnr",
-    "affil_reason": "Sidens postnummer [2500, 2500, 2500] passer ikke til bydelen Frederiksberg C",
+    "affil_reason": "Sidens postnummer [2500, 2500] passer ikke til bydelen Frederiksberg C",
     "page_status": "nv",
     "page_vq": null,
     "s": "nv"
@@ -7654,7 +7654,7 @@
  "193": {
   "id": 193,
   "url": "https://ab-jaeger.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -7855,7 +7855,7 @@
  "198": {
   "id": 198,
   "url": "https://thielesvej.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -7891,7 +7891,7 @@
  "199": {
   "id": 199,
   "url": "https://ab-jaeger.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -7936,7 +7936,7 @@
  "200": {
   "id": 200,
   "url": "https://ab-jaeger.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -7981,7 +7981,7 @@
  "201": {
   "id": 201,
   "url": "https://ab-jaeger.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -8443,9 +8443,9 @@
  "210": {
   "id": 210,
   "url": "https://abs13.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
-  "page_rule": "kunne ikke hentes: robots.txt tillader ikke hentning",
+  "page_rule": "kunne ikke hentes: robots.txt kunne ikke hentes (midlertidigt) – ikke hentet",
   "page_vq": null,
   "s": "nv",
   "vq": null,
@@ -8470,7 +8470,7 @@
  "211": {
   "id": 211,
   "url": "https://moltkeshave.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -8554,7 +8554,7 @@
  "213": {
   "id": 213,
   "url": "https://ab-jaeger.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -8719,7 +8719,7 @@
  "217": {
   "id": 217,
   "url": "https://www.oxelberg.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -8746,7 +8746,7 @@
  "218": {
   "id": 218,
   "url": "https://abpilealle3941.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -8773,7 +8773,7 @@
  "219": {
   "id": 219,
   "url": "https://ownr.dk/companies/public-profile/18646633",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "kunne ikke hentes: HTTP 403",
   "page_vq": null,
@@ -8839,7 +8839,7 @@
  "221": {
   "id": 221,
   "url": "https://rolfsvej.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -8866,7 +8866,7 @@
  "222": {
   "id": 222,
   "url": "https://www.ab-rosenhaven.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -8932,7 +8932,7 @@
  "224": {
   "id": 224,
   "url": "https://soho.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -8968,7 +8968,7 @@
  "225": {
   "id": 225,
   "url": "https://waitly.eu/da/foreninger/2450-koebenhavn-sv/andelsboligforeningen-stubmoellegaarden",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -9004,7 +9004,7 @@
  "226": {
   "id": 226,
   "url": "https://steenhus.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -9079,7 +9079,7 @@
  "228": {
   "id": 228,
   "url": "https://sondermarksgaarden.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -9106,7 +9106,7 @@
  "229": {
   "id": 229,
   "url": "https://waitly.eu/da",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -9271,7 +9271,7 @@
  "233": {
   "id": 233,
   "url": "https://flatr.dk/privatlivspolitik",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -9307,7 +9307,7 @@
  "234": {
   "id": 234,
   "url": "https://vibo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -9379,7 +9379,7 @@
  "236": {
   "id": 236,
   "url": "https://www.abf-langelandsvej28-44.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -9683,7 +9683,7 @@
  "247": {
   "id": 247,
   "url": "https://jtpsma.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -9710,7 +9710,7 @@
  "248": {
   "id": 248,
   "url": "https://probo.dk/login/",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -9737,7 +9737,7 @@
  "249": {
   "id": 249,
   "url": "https://ablibrandesalle.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -9775,7 +9775,7 @@
  "251": {
   "id": 251,
   "url": "https://lany.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -9865,7 +9865,7 @@
  "252": {
   "id": 252,
   "url": "https://mariendalsvej23a-b.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -9903,7 +9903,7 @@
  "254": {
   "id": 254,
   "url": "https://www.paqle.dk/p/abf-nordre-fasanvej-92/472481",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -9952,7 +9952,7 @@
  "257": {
   "id": 257,
   "url": "https://abf-slotskroen.dk/home/",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -9992,7 +9992,7 @@
  "259": {
   "id": 259,
   "url": "https://www.andelsnoglen.dk/andelsboliger/W4031",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -10030,7 +10030,7 @@
  "260": {
   "id": 260,
   "url": "https://aarhusbolig.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -10057,7 +10057,7 @@
  "261": {
   "id": 261,
   "url": "https://profiler.dk/32582621",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -10084,7 +10084,7 @@
  "262": {
   "id": 262,
   "url": "https://rolfsvej.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -10111,7 +10111,7 @@
  "263": {
   "id": 263,
   "url": "https://www.creditsafe.com/cs/en.html",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -10149,7 +10149,7 @@
  "265": {
   "id": 265,
   "url": "https://akselmoellershave.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -10198,7 +10198,7 @@
  "268": {
   "id": 268,
   "url": "https://www.paqle.dk/p/ab-af-1976-lykkesholms-alle-6-6a/547554",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -10225,7 +10225,7 @@
  "269": {
   "id": 269,
   "url": "https://abahorn.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -10263,7 +10263,7 @@
  "271": {
   "id": 271,
   "url": "https://abakselsind.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -10301,7 +10301,7 @@
  "273": {
   "id": 273,
   "url": "https://frederiksberg.cylex.dk/firma/ab-al-fred/11988041.html",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "kunne ikke hentes: robots.txt tillader ikke hentning",
   "page_vq": null,
@@ -10339,7 +10339,7 @@
  "275": {
   "id": 275,
   "url": "https://alhambrahus.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -10396,7 +10396,7 @@
  "277": {
   "id": 277,
   "url": "https://alleparken.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -10507,7 +10507,7 @@
  "280": {
   "id": 280,
   "url": "https://amicisvej.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -10570,7 +10570,7 @@
  "282": {
   "id": 282,
   "url": "https://beboer.byogbolig.com/forening/vodroffsvej/",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -10599,7 +10599,7 @@
  "283": {
   "id": 283,
   "url": "https://www.solbjergnu.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -10637,7 +10637,7 @@
  "285": {
   "id": 285,
   "url": "https://abnysprog.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -10686,7 +10686,7 @@
  "288": {
   "id": 288,
   "url": "https://vores-birkerod.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -10746,7 +10746,7 @@
  "292": {
   "id": 292,
   "url": "https://ingolf.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "closed",
   "page_rule": "lukket-tekst",
   "page_vq": "Foreningen har ingen venteliste.",
@@ -10773,7 +10773,7 @@
  "293": {
   "id": 293,
   "url": "https://bakkegaardsalle10-12.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -10800,7 +10800,7 @@
  "294": {
   "id": 294,
   "url": "https://bakkegardsalle.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -10838,7 +10838,7 @@
  "296": {
   "id": 296,
   "url": "https://www.berlingske.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -10865,7 +10865,7 @@
  "297": {
   "id": 297,
   "url": "https://bendzogskelgaarden.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -10892,7 +10892,7 @@
  "298": {
   "id": 298,
   "url": "https://andelsbo-adm.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -10930,7 +10930,7 @@
  "300": {
   "id": 300,
   "url": "https://abbentzonshus.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -10957,7 +10957,7 @@
  "301": {
   "id": 301,
   "url": "https://bentzonshus.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -11236,7 +11236,7 @@
  "306": {
   "id": 306,
   "url": "https://abbentzonsvej45.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -11308,7 +11308,7 @@
  "307": {
   "id": 307,
   "url": "https://www.bentzons.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -11346,7 +11346,7 @@
  "309": {
   "id": 309,
   "url": "https://abbillebrahe.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -11406,7 +11406,7 @@
  "313": {
   "id": 313,
   "url": "https://bogohus.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -11433,7 +11433,7 @@
  "314": {
   "id": 314,
   "url": "https://abbogovej4.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -11460,7 +11460,7 @@
  "315": {
   "id": 315,
   "url": "https://boho.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -11498,7 +11498,7 @@
  "317": {
   "id": 317,
   "url": "https://abborupsalle148.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -11555,7 +11555,7 @@
  "319": {
   "id": 319,
   "url": "https://abbulowsvej5b.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -11582,7 +11582,7 @@
  "320": {
   "id": 320,
   "url": "https://caritetlarsvej1416.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "closed",
   "page_rule": "lukket-tekst",
   "page_vq": "OBS. der er ikke venteliste i andelsboligforeningen.",
@@ -11621,7 +11621,7 @@
  "322": {
   "id": 322,
   "url": "https://carlforch.wordpress.com",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -11659,7 +11659,7 @@
  "324": {
   "id": 324,
   "url": "https://abchristianrich.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -11697,7 +11697,7 @@
  "326": {
   "id": 326,
   "url": "https://www.bf-dalgas.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -11724,7 +11724,7 @@
  "327": {
   "id": 327,
   "url": "https://dalgashus.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -11751,7 +11751,7 @@
  "328": {
   "id": 328,
   "url": "https://abdana.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -11800,7 +11800,7 @@
  "331": {
   "id": 331,
   "url": "https://dannefaerd.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -11838,9 +11838,9 @@
  "333": {
   "id": 333,
   "url": "https://domus.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
-  "page_rule": "kunne ikke hentes: robots.txt tillader ikke hentning",
+  "page_rule": "kunne ikke hentes: robots.txt kunne ikke hentes (midlertidigt) – ikke hentet",
   "page_vq": null,
   "s": "nv",
   "vq": null,
@@ -11865,7 +11865,7 @@
  "334": {
   "id": 334,
   "url": "https://www.ditogmitfrb.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -11892,7 +11892,7 @@
  "335": {
   "id": 335,
   "url": "https://virmo.dk/firma/32481272-andelsboligforeningen-dr-abildgaards-all%C3%A9-12",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -11957,7 +11957,7 @@
  "338": {
   "id": 338,
   "url": "https://abduevej.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -11995,7 +11995,7 @@
  "340": {
   "id": 340,
   "url": "https://egeholm.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -12022,7 +12022,7 @@
  "341": {
   "id": 341,
   "url": "https://alleparken1.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -12071,7 +12071,7 @@
  "344": {
   "id": 344,
   "url": "https://andelsboligforeningenfa49.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "closed",
   "page_rule": "lukket-tekst",
   "page_vq": "Foreningen har ikke venteliste og hendvendelserang. venteliste, vil ikke blive besvaret.",
@@ -12099,7 +12099,7 @@
  "345": {
   "id": 345,
   "url": "https://falkebo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -12165,7 +12165,7 @@
  "347": {
   "id": 347,
   "url": "https://probo.dk/login/",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -12192,9 +12192,9 @@
  "348": {
   "id": 348,
   "url": "https://ab-falken.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
-  "page_rule": "kunne ikke hentes: robots.txt tillader ikke hentning",
+  "page_rule": "kunne ikke hentes: robots.txt kunne ikke hentes (midlertidigt) – ikke hentet",
   "page_vq": null,
   "s": "nv",
   "vq": null,
@@ -12219,9 +12219,9 @@
  "349": {
   "id": 349,
   "url": "https://ab-falken.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
-  "page_rule": "kunne ikke hentes: robots.txt tillader ikke hentning",
+  "page_rule": "kunne ikke hentes: robots.txt kunne ikke hentes (midlertidigt) – ikke hentet",
   "page_vq": null,
   "s": "nv",
   "vq": null,
@@ -12246,7 +12246,7 @@
  "350": {
   "id": 350,
   "url": "https://falkoner-alle23.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -12273,7 +12273,7 @@
  "351": {
   "id": 351,
   "url": "https://falkoneralle45-roarsvej1.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -12300,7 +12300,7 @@
  "352": {
   "id": 352,
   "url": "https://sindshvilevej1.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -12327,9 +12327,9 @@
  "353": {
   "id": 353,
   "url": "https://ab-falken.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
-  "page_rule": "kunne ikke hentes: robots.txt tillader ikke hentning",
+  "page_rule": "kunne ikke hentes: robots.txt kunne ikke hentes (midlertidigt) – ikke hentet",
   "page_vq": null,
   "s": "nv",
   "vq": null,
@@ -12365,7 +12365,7 @@
  "355": {
   "id": 355,
   "url": "https://www.falkonerhjoernet.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -12392,7 +12392,7 @@
  "356": {
   "id": 356,
   "url": "https://www.falkonerhjoernet.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -12419,7 +12419,7 @@
  "357": {
   "id": 357,
   "url": "https://abfalkonerfolkvarsvej.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -12446,7 +12446,7 @@
  "358": {
   "id": 358,
   "url": "https://falsterborg.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -12473,7 +12473,7 @@
  "359": {
   "id": 359,
   "url": "https://falstersguldborgvej.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -12500,7 +12500,7 @@
  "360": {
   "id": 360,
   "url": "https://www.degulesider.dk/andelsboligforeningen+fasanhuset+frederiksberg/66977253/firma",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "kunne ikke hentes: robots.txt tillader ikke hentning",
   "page_vq": null,
@@ -12557,7 +12557,7 @@
  "362": {
   "id": 362,
   "url": "https://www.fiskars.com/en-us",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -12584,7 +12584,7 @@
  "363": {
   "id": 363,
   "url": "https://floradanicahuset.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -12611,7 +12611,7 @@
  "364": {
   "id": 364,
   "url": "https://folkvarsvej27-29.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -12676,7 +12676,7 @@
  "367": {
   "id": 367,
   "url": "https://folkvarsvej15-17.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -12703,7 +12703,7 @@
  "368": {
   "id": 368,
   "url": "https://www.folkvars.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -12730,7 +12730,7 @@
  "369": {
   "id": 369,
   "url": "https://probo.dk/login/",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -12757,7 +12757,7 @@
  "370": {
   "id": 370,
   "url": "https://fhst.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -12784,7 +12784,7 @@
  "371": {
   "id": 371,
   "url": "https://abskipperclement.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -12811,7 +12811,7 @@
  "372": {
   "id": 372,
   "url": "https://abforchhammersvej.wordpress.com",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -12838,7 +12838,7 @@
  "373": {
   "id": 373,
   "url": "https://svanemosegaardsvej.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -12957,7 +12957,7 @@
  "378": {
   "id": 378,
   "url": "https://forhaabningsholmsalle49.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -13051,7 +13051,7 @@
  "382": {
   "id": 382,
   "url": "https://abfrederiksbergalle.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -13078,7 +13078,7 @@
  "383": {
   "id": 383,
   "url": "https://abfa.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -13105,7 +13105,7 @@
  "384": {
   "id": 384,
   "url": "https://abfrederiksbergalle55.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -13132,7 +13132,7 @@
  "385": {
   "id": 385,
   "url": "https://www.abfrederik.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -13159,9 +13159,9 @@
  "386": {
   "id": 386,
   "url": "https://fb5.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
-  "page_rule": "kunne ikke hentes: robots.txt tillader ikke hentning",
+  "page_rule": "kunne ikke hentes: robots.txt kunne ikke hentes (midlertidigt) – ikke hentet",
   "page_vq": null,
   "s": "nv",
   "vq": null,
@@ -13186,7 +13186,7 @@
  "387": {
   "id": 387,
   "url": "https://www.abfrederik.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -13213,7 +13213,7 @@
  "388": {
   "id": 388,
   "url": "https://vejlauget.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -13240,7 +13240,7 @@
  "389": {
   "id": 389,
   "url": "https://www.danmarkbolig.dk/da/",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -13285,7 +13285,7 @@
  "390": {
   "id": 390,
   "url": "https://www.abfrederik.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -13334,7 +13334,7 @@
  "393": {
   "id": 393,
   "url": "https://vejlauget.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -13361,7 +13361,7 @@
  "394": {
   "id": 394,
   "url": "https://frederiksvej32-34.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -13388,7 +13388,7 @@
  "395": {
   "id": 395,
   "url": "https://abfrederiksvej33-37.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -13415,7 +13415,7 @@
  "396": {
   "id": 396,
   "url": "https://abfrederiksvej33-37.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -13442,7 +13442,7 @@
  "397": {
   "id": 397,
   "url": "https://frederiksvej5.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -13480,7 +13480,7 @@
  "399": {
   "id": 399,
   "url": "https://abfrejassal.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -13529,7 +13529,7 @@
  "402": {
   "id": 402,
   "url": "https://fuglebakkegaard.andelsboligweb.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "closed",
   "page_rule": "lukket-tekst",
   "page_vq": "VI HAR HVERKEN INTERN ELLER EKSTERN VENTELISTE.",
@@ -13557,7 +13557,7 @@
  "403": {
   "id": 403,
   "url": "https://vedfuglebakken.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -13584,7 +13584,7 @@
  "404": {
   "id": 404,
   "url": "https://fuglevangsvej7-9.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -13611,7 +13611,7 @@
  "405": {
   "id": 405,
   "url": "https://faelleseje.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -13638,7 +13638,7 @@
  "406": {
   "id": 406,
   "url": "https://ownr.dk/companies/public-profile/12267428",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "kunne ikke hentes: HTTP 403",
   "page_vq": null,
@@ -13665,7 +13665,7 @@
  "407": {
   "id": 407,
   "url": "https://glkongevej135ab.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -13728,7 +13728,7 @@
  "409": {
   "id": 409,
   "url": "https://dkboligsalg.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -13830,7 +13830,7 @@
  "412": {
   "id": 412,
   "url": "https://abgarvergaarden.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -13857,7 +13857,7 @@
  "413": {
   "id": 413,
   "url": "https://abg.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -13884,7 +13884,7 @@
  "414": {
   "id": 414,
   "url": "https://gammelkongevej.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -13911,7 +13911,7 @@
  "415": {
   "id": 415,
   "url": "https://www.vinstedet.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -13949,7 +13949,7 @@
  "417": {
   "id": 417,
   "url": "https://www.andelsnoglen.dk/andelsboliger/Q4LLK1",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -13987,7 +13987,7 @@
  "418": {
   "id": 418,
   "url": "https://www.ab18.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -14014,7 +14014,7 @@
  "419": {
   "id": 419,
   "url": "https://glkongevej172.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -14052,7 +14052,7 @@
  "421": {
   "id": 421,
   "url": "https://www.64ad.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -14164,7 +14164,7 @@
  "426": {
   "id": 426,
   "url": "https://abgodthaabsvej.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -14211,7 +14211,7 @@
  "428": {
   "id": 428,
   "url": "https://abgodthaabsvej.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -14249,7 +14249,7 @@
  "430": {
   "id": 430,
   "url": "https://kjaerknudsen.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -14334,7 +14334,7 @@
  "434": {
   "id": 434,
   "url": "https://grundtvigssidevej.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -14372,9 +14372,9 @@
  "436": {
   "id": 436,
   "url": "https://118.dk/firma/AB+Grundtvigsvej+3,+3a,+3b/1864-Frederiksberg+C?where=1864+FREDERIKSBERG+C&n=1&page=1&areaId=aa&sid=a%22OWaaa)O1ZW",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
-  "page_rule": "kunne ikke hentes: robots.txt tillader ikke hentning",
+  "page_rule": "kunne ikke hentes: robots.txt kunne ikke hentes (midlertidigt) – ikke hentet",
   "page_vq": null,
   "s": "nv",
   "vq": null,
@@ -14399,7 +14399,7 @@
  "437": {
   "id": 437,
   "url": "https://abg.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -14426,7 +14426,7 @@
  "438": {
   "id": 438,
   "url": "https://abg.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -14453,7 +14453,7 @@
  "439": {
   "id": 439,
   "url": "https://ng.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -14491,7 +14491,7 @@
  "441": {
   "id": 441,
   "url": "https://guldfa.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -14518,7 +14518,7 @@
  "442": {
   "id": 442,
   "url": "https://probo.dk/login/",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -14545,9 +14545,9 @@
  "443": {
   "id": 443,
   "url": "https://www.kvadratbolig.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
-  "page_rule": "kunne ikke hentes: robots.txt tillader ikke hentning",
+  "page_rule": "kunne ikke hentes: robots.txt kunne ikke hentes (midlertidigt) – ikke hentet",
   "page_vq": null,
   "s": "nv",
   "vq": null,
@@ -14572,7 +14572,7 @@
  "444": {
   "id": 444,
   "url": "https://hcoerstedsvej43.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -14599,7 +14599,7 @@
  "445": {
   "id": 445,
   "url": "https://hcorsted11.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -14626,7 +14626,7 @@
  "446": {
   "id": 446,
   "url": "https://abhcoe.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -14653,7 +14653,7 @@
  "447": {
   "id": 447,
   "url": "https://hcoe.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -14713,9 +14713,9 @@
  "451": {
   "id": 451,
   "url": "https://annekset49a.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
-  "page_rule": "kunne ikke hentes: robots.txt tillader ikke hentning",
+  "page_rule": "kunne ikke hentes: robots.txt kunne ikke hentes (midlertidigt) – ikke hentet",
   "page_vq": null,
   "s": "nv",
   "vq": null,
@@ -14740,7 +14740,7 @@
  "452": {
   "id": 452,
   "url": "https://hcoe18.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -14833,7 +14833,7 @@
  "455": {
   "id": 455,
   "url": "https://hattensensalle6-10.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -14860,7 +14860,7 @@
  "456": {
   "id": 456,
   "url": "https://hauchsborg.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -14917,7 +14917,7 @@
  "458": {
   "id": 458,
   "url": "https://abhavnefjord.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -14977,7 +14977,7 @@
  "462": {
   "id": 462,
   "url": "https://helgesvej23.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -15004,7 +15004,7 @@
  "463": {
   "id": 463,
   "url": "https://helgesvej25.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -15031,7 +15031,7 @@
  "464": {
   "id": 464,
   "url": "https://helgesvej.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -15058,7 +15058,7 @@
  "465": {
   "id": 465,
   "url": "https://helgesvej.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -15085,7 +15085,7 @@
  "466": {
   "id": 466,
   "url": "https://helgesvej.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -15114,7 +15114,7 @@
  "467": {
   "id": 467,
   "url": "https://helgesvej.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -15141,7 +15141,7 @@
  "468": {
   "id": 468,
   "url": "https://abhelgesvej.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -15168,7 +15168,7 @@
  "469": {
   "id": 469,
   "url": "https://profiler.dk/83181214",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -15195,7 +15195,7 @@
  "470": {
   "id": 470,
   "url": "https://hsvg.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -15222,13 +15222,13 @@
  "471": {
   "id": 471,
   "url": "https://www.ab-hjoernet1.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
-  "page_rule": "kunne ikke hentes: robots.txt tillader ikke hentning",
+  "page_rule": "kunne ikke hentes: robots.txt kunne ikke hentes (midlertidigt) – ikke hentet",
   "page_vq": null,
   "s": "nv",
   "vq": null,
-  "rule": "kunne ikke hentes: robots.txt tillader ikke hentning",
+  "rule": "kunne ikke hentes: robots.txt kunne ikke hentes (midlertidigt) – ikke hentet",
   "acc": "alle",
   "acc_why": null,
   "note": "",
@@ -15249,7 +15249,7 @@
  "472": {
   "id": 472,
   "url": "https://holgerdanskesvej29-37.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -15294,7 +15294,7 @@
  "473": {
   "id": 473,
   "url": "https://holgerdanskesvej3ab.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -15378,7 +15378,7 @@
  "475": {
   "id": 475,
   "url": "https://hollaend.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -15416,9 +15416,9 @@
  "477": {
   "id": 477,
   "url": "https://boligtilaeldre.frederiksberg.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
-  "page_rule": "kunne ikke hentes: robots.txt tillader ikke hentning",
+  "page_rule": "kunne ikke hentes: robots.txt kunne ikke hentes (midlertidigt) – ikke hentet",
   "page_vq": null,
   "s": "nv",
   "vq": null,
@@ -15454,7 +15454,7 @@
  "479": {
   "id": 479,
   "url": "https://hhbeboer.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -15481,7 +15481,7 @@
  "480": {
   "id": 480,
   "url": "https://hostrupshus.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -15508,7 +15508,7 @@
  "481": {
   "id": 481,
   "url": "https://beboer.byogbolig.com/forening/hostrupvej11/",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -15546,7 +15546,7 @@
  "483": {
   "id": 483,
   "url": "https://hostrupshus.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -15573,7 +15573,7 @@
  "484": {
   "id": 484,
   "url": "https://howitz.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -15636,7 +15636,7 @@
  "486": {
   "id": 486,
   "url": "https://howitzvej2325.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -15672,7 +15672,7 @@
  "487": {
   "id": 487,
   "url": "https://abhh.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -15795,7 +15795,7 @@
  "492": {
   "id": 492,
   "url": "https://jmthorvald.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -15822,7 +15822,7 @@
  "493": {
   "id": 493,
   "url": "https://jakobdannefaerd.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -15849,9 +15849,9 @@
  "494": {
   "id": 494,
   "url": "https://www.boliglag.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
-  "page_rule": "kunne ikke hentes: robots.txt tillader ikke hentning",
+  "page_rule": "kunne ikke hentes: robots.txt kunne ikke hentes (midlertidigt) – ikke hentet",
   "page_vq": null,
   "s": "nv",
   "vq": null,
@@ -15887,7 +15887,7 @@
  "496": {
   "id": 496,
   "url": "https://probo.dk/login/",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -15914,7 +15914,7 @@
  "497": {
   "id": 497,
   "url": "https://juliusvalen.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -15941,7 +15941,7 @@
  "498": {
   "id": 498,
   "url": "https://juliusvalentinersvej31.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -15968,7 +15968,7 @@
  "499": {
   "id": 499,
   "url": "https://andelsboligforeningen-pilely.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -15995,13 +15995,13 @@
  "500": {
   "id": 500,
   "url": "https://www.kammarahbeksminde.dk/",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
-  "page_rule": "kunne ikke hentes: HTTP 404",
+  "page_rule": "ingen statustekst",
   "page_vq": null,
   "s": "nv",
   "vq": null,
-  "rule": "kunne ikke hentes: HTTP 404",
+  "rule": "ingen statustekst",
   "acc": "alle",
   "acc_why": null,
   "note": "",
@@ -16022,7 +16022,7 @@
  "501": {
   "id": 501,
   "url": "https://flatr.dk/andelsboligforeninger/a-b-karins-minde",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -16052,9 +16052,9 @@
  "502": {
   "id": 502,
   "url": "https://www.randers.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
-  "page_rule": "ingen statustekst",
+  "page_rule": "kunne ikke hentes: ReadTimeout: HTTPSConnectionPool(host='www.randers.dk', port=443): Read timed ou",
   "page_vq": null,
   "s": "nv",
   "vq": null,
@@ -16079,7 +16079,7 @@
  "503": {
   "id": 503,
   "url": "https://abkastanjegaarden.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -16106,7 +16106,7 @@
  "504": {
   "id": 504,
   "url": "https://frederiksberg.cylex.dk/firma/a-b-kilevej-3/12035331.html",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "kunne ikke hentes: robots.txt tillader ikke hentning",
   "page_vq": null,
@@ -16144,7 +16144,7 @@
  "506": {
   "id": 506,
   "url": "https://moovitapp.com",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "kunne ikke hentes: HTTP 202",
   "page_vq": null,
@@ -16182,7 +16182,7 @@
  "508": {
   "id": 508,
   "url": "https://probo.dk/login/",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -16209,7 +16209,7 @@
  "509": {
   "id": 509,
   "url": "https://abkochsvej5b.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -16247,7 +16247,7 @@
  "511": {
   "id": 511,
   "url": "https://abkonggeorgsvej49.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -16274,7 +16274,7 @@
  "512": {
   "id": 512,
   "url": "https://www.adressehistorie.com",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "kunne ikke hentes: HTTP 403",
   "page_vq": null,
@@ -16312,9 +16312,9 @@
  "514": {
   "id": 514,
   "url": "https://boligtilaeldre.frederiksberg.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
-  "page_rule": "kunne ikke hentes: robots.txt tillader ikke hentning",
+  "page_rule": "kunne ikke hentes: robots.txt kunne ikke hentes (midlertidigt) – ikke hentet",
   "page_vq": null,
   "s": "nv",
   "vq": null,
@@ -16339,7 +16339,7 @@
  "515": {
   "id": 515,
   "url": "https://abkonggeorgsvej.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -16377,7 +16377,7 @@
  "517": {
   "id": 517,
   "url": "https://kronprinsensvej6aog6b.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -16404,7 +16404,7 @@
  "518": {
   "id": 518,
   "url": "https://sofie.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -16431,7 +16431,7 @@
  "519": {
   "id": 519,
   "url": "https://liba.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -16458,7 +16458,7 @@
  "520": {
   "id": 520,
   "url": "https://brandesalle.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -16485,7 +16485,7 @@
  "521": {
   "id": 521,
   "url": "https://brandesalle.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -16512,7 +16512,7 @@
  "522": {
   "id": 522,
   "url": "https://www.ab-brande.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -16539,7 +16539,7 @@
  "523": {
   "id": 523,
   "url": "https://brandesalle.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -16577,7 +16577,7 @@
  "525": {
   "id": 525,
   "url": "https://abladegaarden.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -16604,7 +16604,7 @@
  "526": {
   "id": 526,
   "url": "https://www.berlingske.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -16775,7 +16775,7 @@
  "529": {
   "id": 529,
   "url": "https://ablindegaard.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -16813,7 +16813,7 @@
  "531": {
   "id": 531,
   "url": "https://lindenborghus.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -16840,7 +16840,7 @@
  "532": {
   "id": 532,
   "url": "https://ablindevang.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -16867,7 +16867,7 @@
  "533": {
   "id": 533,
   "url": "https://lolland-falster.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -16894,7 +16894,7 @@
  "534": {
   "id": 534,
   "url": "https://lollandsvej.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -16921,7 +16921,7 @@
  "535": {
   "id": 535,
   "url": "https://lollandsvej.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -16959,7 +16959,7 @@
  "537": {
   "id": 537,
   "url": "https://lollandsvej.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -16986,7 +16986,7 @@
  "538": {
   "id": 538,
   "url": "https://lollandsvej31-33.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -17013,7 +17013,7 @@
  "539": {
   "id": 539,
   "url": "https://www.ab-lollandsvej.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -17049,7 +17049,7 @@
  "540": {
   "id": 540,
   "url": "https://lollandsvej.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -17087,7 +17087,7 @@
  "542": {
   "id": 542,
   "url": "https://ablykkesholmsalle.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -17114,7 +17114,7 @@
  "543": {
   "id": 543,
   "url": "https://lykkesholmsalle.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -17141,7 +17141,7 @@
  "544": {
   "id": 544,
   "url": "https://www.ab-lykkesholm.dk/salg5Csttv.html",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "kunne ikke hentes: HTTP 404",
   "page_vq": null,
@@ -17168,7 +17168,7 @@
  "545": {
   "id": 545,
   "url": "https://frederiksberg-c.cylex.dk/firma/andelsboligforening-lykkesholms-all%C3%A9-34/11988550.html",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "kunne ikke hentes: robots.txt tillader ikke hentning",
   "page_vq": null,
@@ -17195,7 +17195,7 @@
  "546": {
   "id": 546,
   "url": "https://madvighus.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -17222,7 +17222,7 @@
  "547": {
   "id": 547,
   "url": "https://www.ditogmitfrb.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -17249,7 +17249,7 @@
  "548": {
   "id": 548,
   "url": "https://madvighus.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -17276,7 +17276,7 @@
  "549": {
   "id": 549,
   "url": "https://roskildesudvikling2.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -17325,7 +17325,7 @@
  "552": {
   "id": 552,
   "url": "https://mariesofie.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -17352,7 +17352,7 @@
  "553": {
   "id": 553,
   "url": "https://beboer.byogbolig.com/forening/marielyst/",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -17455,7 +17455,7 @@
  "557": {
   "id": 557,
   "url": "https://abmariendalsvej62.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -17491,13 +17491,13 @@
  "558": {
   "id": 558,
   "url": "https://abmarienhaab.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
-  "page_rule": "kunne ikke hentes: robots.txt tillader ikke hentning",
+  "page_rule": "kunne ikke hentes: robots.txt kunne ikke hentes (midlertidigt) – ikke hentet",
   "page_vq": null,
   "s": "nv",
   "vq": null,
-  "rule": "kunne ikke hentes: robots.txt tillader ikke hentning",
+  "rule": "kunne ikke hentes: robots.txt kunne ikke hentes (midlertidigt) – ikke hentet",
   "acc": "alle",
   "acc_why": null,
   "note": "",
@@ -17540,7 +17540,7 @@
  "561": {
   "id": 561,
   "url": "https://abmartensensalle.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -17567,7 +17567,7 @@
  "562": {
   "id": 562,
   "url": "https://www.lokalbolig.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -17605,7 +17605,7 @@
  "564": {
   "id": 564,
   "url": "https://mathildevej.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -17632,7 +17632,7 @@
  "565": {
   "id": 565,
   "url": "https://abmathildevej8.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -17659,7 +17659,7 @@
  "566": {
   "id": 566,
   "url": "https://matrnr53q.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -17716,7 +17716,7 @@
  "568": {
   "id": 568,
   "url": "https://mynstershus.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -17754,7 +17754,7 @@
  "570": {
   "id": 570,
   "url": "https://www.ditogmitfrb.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -17781,7 +17781,7 @@
  "571": {
   "id": 571,
   "url": "https://njfjordsalle14.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -17808,7 +17808,7 @@
  "572": {
   "id": 572,
   "url": "https://njfjordsalle.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -17835,7 +17835,7 @@
  "573": {
   "id": 573,
   "url": "https://njfjordsalle9.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -17862,7 +17862,7 @@
  "574": {
   "id": 574,
   "url": "https://abnev26-28.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -17889,7 +17889,7 @@
  "575": {
   "id": 575,
   "url": "https://njfjordsalle13.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -17938,7 +17938,7 @@
  "578": {
   "id": 578,
   "url": "https://probo.dk/login/",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -17965,7 +17965,7 @@
  "579": {
   "id": 579,
   "url": "https://abnordrefasanvej.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -17992,9 +17992,9 @@
  "580": {
   "id": 580,
   "url": "https://dk.near-place.com",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
-  "page_rule": "kunne ikke hentes: robots.txt tillader ikke hentning",
+  "page_rule": "ingen statustekst",
   "page_vq": null,
   "s": "nv",
   "vq": null,
@@ -18019,7 +18019,7 @@
  "581": {
   "id": 581,
   "url": "https://ndrfasanvej146.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -18046,7 +18046,7 @@
  "582": {
   "id": 582,
   "url": "https://frederiksbergliv.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -18073,7 +18073,7 @@
  "583": {
   "id": 583,
   "url": "https://probo.dk/login/",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -18100,7 +18100,7 @@
  "584": {
   "id": 584,
   "url": "https://www.frederiksberg.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -18127,7 +18127,7 @@
  "585": {
   "id": 585,
   "url": "https://abnordfasan150.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -18165,7 +18165,7 @@
  "587": {
   "id": 587,
   "url": "https://trap.lex.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -18214,7 +18214,7 @@
  "590": {
   "id": 590,
   "url": "https://beboer.byogbolig.com/forening/nest/",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -18241,7 +18241,7 @@
  "591": {
   "id": 591,
   "url": "https://abnielsebbesenshus.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -18279,7 +18279,7 @@
  "593": {
   "id": 593,
   "url": "https://www.yelp.com",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "kunne ikke hentes: robots.txt tillader ikke hentning",
   "page_vq": null,
@@ -18317,7 +18317,7 @@
  "595": {
   "id": 595,
   "url": "https://ndr-fasanvej140.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -18344,7 +18344,7 @@
  "596": {
   "id": 596,
   "url": "https://abnordfasan150.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -18371,7 +18371,7 @@
  "597": {
   "id": 597,
   "url": "https://ndrfasanvej151-153.probo.dk/member/login/",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -18398,7 +18398,7 @@
  "598": {
   "id": 598,
   "url": "https://nfv103.andelsboligweb.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -18447,7 +18447,7 @@
  "601": {
   "id": 601,
   "url": "https://nfv103.andelsboligweb.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -18474,7 +18474,7 @@
  "602": {
   "id": 602,
   "url": "https://abnfasanvej.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -18501,7 +18501,7 @@
  "603": {
   "id": 603,
   "url": "https://www.byggeadministration.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -18539,7 +18539,7 @@
  "605": {
   "id": 605,
   "url": "https://abnordrefasanvej30-36.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -18577,7 +18577,7 @@
  "607": {
   "id": 607,
   "url": "https://norsvej4.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -18604,7 +18604,7 @@
  "608": {
   "id": 608,
   "url": "https://abnybakkehus.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -18631,7 +18631,7 @@
  "609": {
   "id": 609,
   "url": "https://ffb-bolig.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -18739,7 +18739,7 @@
  "613": {
   "id": 613,
   "url": "https://abnyeland.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -18805,7 +18805,7 @@
  "615": {
   "id": 615,
   "url": "https://ng.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -18868,7 +18868,7 @@
  "617": {
   "id": 617,
   "url": "https://abnyelandsvej.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -18904,7 +18904,7 @@
  "618": {
   "id": 618,
   "url": "https://nyvej.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -18931,7 +18931,7 @@
  "619": {
   "id": 619,
   "url": "https://kobenhavn-sv.cylex.dk/andelsboligforeninger.html",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "kunne ikke hentes: robots.txt tillader ikke hentning",
   "page_vq": null,
@@ -18958,7 +18958,7 @@
  "620": {
   "id": 620,
   "url": "https://orlalehmannsvej4.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -18996,7 +18996,7 @@
  "622": {
   "id": 622,
   "url": "https://aboxford.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -19023,7 +19023,7 @@
  "623": {
   "id": 623,
   "url": "https://abpmv5-7.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -19050,7 +19050,7 @@
  "624": {
   "id": 624,
   "url": "https://paludanmullersvej6.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -19088,7 +19088,7 @@
  "626": {
   "id": 626,
   "url": "https://www.berlingske.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -19115,7 +19115,7 @@
  "627": {
   "id": 627,
   "url": "http://frederiksbergboligfond.dk/Ejendomme/Peter-Bangs-Hus.aspx",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "kunne ikke hentes: HTTP 403",
   "page_vq": null,
@@ -19164,7 +19164,7 @@
  "630": {
   "id": 630,
   "url": "https://bofaellesskab.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -19202,7 +19202,7 @@
  "632": {
   "id": 632,
   "url": "https://abpilegaarden.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -19295,7 +19295,7 @@
  "635": {
   "id": 635,
   "url": "https://probo.dk/login/",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -19322,7 +19322,7 @@
  "636": {
   "id": 636,
   "url": "https://frederiksberg.cylex.dk/firma/a-b-rahbeks-alle-36/12035990.html",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "kunne ikke hentes: robots.txt tillader ikke hentning",
   "page_vq": null,
@@ -19360,7 +19360,7 @@
  "638": {
   "id": 638,
   "url": "https://abroaks.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -19387,7 +19387,7 @@
  "639": {
   "id": 639,
   "url": "https://roarshave.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -19458,7 +19458,7 @@
  "644": {
   "id": 644,
   "url": "https://roarsvej.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -19485,7 +19485,7 @@
  "645": {
   "id": 645,
   "url": "https://vores-frederiksberg.dk/erhverv/ab-roarsvej-5-7/c3dff941-3462-41a2-41b0-08dbf2d2b509",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -19523,7 +19523,7 @@
  "647": {
   "id": 647,
   "url": "https://abrofa.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -19561,7 +19561,7 @@
  "649": {
   "id": 649,
   "url": "https://rolfsvej.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -19599,7 +19599,7 @@
  "651": {
   "id": 651,
   "url": "https://rolfsvej23.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -19626,7 +19626,7 @@
  "652": {
   "id": 652,
   "url": "https://abrolfsvej.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -19653,7 +19653,7 @@
  "653": {
   "id": 653,
   "url": "https://rolfsvej.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -19680,7 +19680,7 @@
  "654": {
   "id": 654,
   "url": "https://abrolfvejyrsavej.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -19707,7 +19707,7 @@
  "655": {
   "id": 655,
   "url": "https://abrolf.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -19745,7 +19745,7 @@
  "657": {
   "id": 657,
   "url": "https://abrolf.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -19772,7 +19772,7 @@
  "658": {
   "id": 658,
   "url": "https://rolfsvej.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -19799,7 +19799,7 @@
  "659": {
   "id": 659,
   "url": "https://abroligbo.dk/mdocuments-library/",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -19837,7 +19837,7 @@
  "661": {
   "id": 661,
   "url": "https://rolighedsvej22.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -19864,7 +19864,7 @@
  "662": {
   "id": 662,
   "url": "https://rolighedsvej3-5.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -19902,7 +19902,7 @@
  "664": {
   "id": 664,
   "url": "https://rosenoernsalle46-54.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -19929,7 +19929,7 @@
  "665": {
   "id": 665,
   "url": "https://rosenorn.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -19956,7 +19956,7 @@
  "666": {
   "id": 666,
   "url": "https://roxy.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -19994,7 +19994,7 @@
  "668": {
   "id": 668,
   "url": "https://sagasvej10.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -20060,7 +20060,7 @@
  "670": {
   "id": 670,
   "url": "https://absagasvej.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -20087,7 +20087,7 @@
  "671": {
   "id": 671,
   "url": "https://skv.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -20114,7 +20114,7 @@
  "672": {
   "id": 672,
   "url": "https://skv.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -20141,7 +20141,7 @@
  "673": {
   "id": 673,
   "url": "https://flatr.dk/andelsboligforeninger/a-b-nikolajgarden",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -20179,9 +20179,9 @@
  "675": {
   "id": 675,
   "url": "https://gaihede.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
-  "page_rule": "kunne ikke hentes: robots.txt tillader ikke hentning",
+  "page_rule": "kunne ikke hentes: robots.txt kunne ikke hentes (midlertidigt) – ikke hentet",
   "page_vq": null,
   "s": "nv",
   "vq": null,
@@ -20206,7 +20206,7 @@
  "676": {
   "id": 676,
   "url": "https://abschlegelsalle4.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -20233,7 +20233,7 @@
  "677": {
   "id": 677,
   "url": "https://www.paqle.dk/p/a-b-sch%C3%B8nbergsgade-19/275589",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -20271,7 +20271,7 @@
  "679": {
   "id": 679,
   "url": "https://sanktmarkusalle5.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -20298,7 +20298,7 @@
  "680": {
   "id": 680,
   "url": "https://solbjergpark.dk/",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -20336,7 +20336,7 @@
  "682": {
   "id": 682,
   "url": "https://absindshvile.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -20363,7 +20363,7 @@
  "683": {
   "id": 683,
   "url": "https://absindshvile.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -20390,7 +20390,7 @@
  "684": {
   "id": 684,
   "url": "https://sindshvilevej.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -20417,9 +20417,9 @@
  "685": {
   "id": 685,
   "url": "https://sindshvile.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
-  "page_rule": "kunne ikke hentes: robots.txt tillader ikke hentning",
+  "page_rule": "kunne ikke hentes: robots.txt kunne ikke hentes (midlertidigt) – ikke hentet",
   "page_vq": null,
   "s": "nv",
   "vq": null,
@@ -20444,7 +20444,7 @@
  "686": {
   "id": 686,
   "url": "https://sindshvilevej15.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -20471,7 +20471,7 @@
  "687": {
   "id": 687,
   "url": "https://shv.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -20520,7 +20520,7 @@
  "690": {
   "id": 690,
   "url": "https://sindshvile7.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -20547,7 +20547,7 @@
  "691": {
   "id": 691,
   "url": "https://sindshvile7.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -20574,7 +20574,7 @@
  "692": {
   "id": 692,
   "url": "https://sindshvilevej9-9a.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -20601,7 +20601,7 @@
  "693": {
   "id": 693,
   "url": "https://www.andelsnoglen.dk/andelsboliger/8YSCY0",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -20639,7 +20639,7 @@
  "694": {
   "id": 694,
   "url": "https://skorpen.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -20677,7 +20677,7 @@
  "696": {
   "id": 696,
   "url": "https://frederiksberg.cylex.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "kunne ikke hentes: robots.txt tillader ikke hentning",
   "page_vq": null,
@@ -20704,7 +20704,7 @@
  "697": {
   "id": 697,
   "url": "https://thermwork.dk/referencer",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -20731,7 +20731,7 @@
  "698": {
   "id": 698,
   "url": "https://absmallegade3032.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -20758,7 +20758,7 @@
  "699": {
   "id": 699,
   "url": "https://smallegade38bcd.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -20785,7 +20785,7 @@
  "700": {
   "id": 700,
   "url": "https://absmallegade.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -20823,7 +20823,7 @@
  "702": {
   "id": 702,
   "url": "https://smallegade54.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -20850,7 +20850,7 @@
  "703": {
   "id": 703,
   "url": "https://profiler.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -20877,7 +20877,7 @@
  "704": {
   "id": 704,
   "url": "https://vores-frederiksberg.dk/erhverv/ab-sofiero/ab302c84-ed3b-4068-3a86-08dbf2d2b509",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -20904,7 +20904,7 @@
  "705": {
   "id": 705,
   "url": "https://bofaellesskab.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -20931,7 +20931,7 @@
  "706": {
   "id": 706,
   "url": "https://solbjergab.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -20958,7 +20958,7 @@
  "707": {
   "id": 707,
   "url": "https://absolbjerg.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -20985,7 +20985,7 @@
  "708": {
   "id": 708,
   "url": "https://sinuz.dk/",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -21012,7 +21012,7 @@
  "709": {
   "id": 709,
   "url": "https://absolgaard.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -21050,7 +21050,7 @@
  "711": {
   "id": 711,
   "url": "https://arkiv.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -21124,7 +21124,7 @@
  "714": {
   "id": 714,
   "url": "https://steenwillemoes.andelsboligweb.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -21151,7 +21151,7 @@
  "715": {
   "id": 715,
   "url": "https://www.andelsnoglen.dk/andelsboliger/EQ8WDR",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -21189,7 +21189,7 @@
  "716": {
   "id": 716,
   "url": "https://absteenwinkelsvej.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -21216,7 +21216,7 @@
  "717": {
   "id": 717,
   "url": "https://absteenwinkelsvej.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -21243,7 +21243,7 @@
  "718": {
   "id": 718,
   "url": "https://storemariendal.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -21270,7 +21270,7 @@
  "719": {
   "id": 719,
   "url": "https://suomisvej.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -21297,7 +21297,7 @@
  "720": {
   "id": 720,
   "url": "https://absvanemosegaard.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -21324,7 +21324,7 @@
  "721": {
   "id": 721,
   "url": "https://absvanemosegaardsvej13-15.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -21351,7 +21351,7 @@
  "722": {
   "id": 722,
   "url": "https://svanemosegaardsvej.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -21378,7 +21378,7 @@
  "723": {
   "id": 723,
   "url": "https://absvanemosegaardsvej5-7.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -21416,7 +21416,7 @@
  "725": {
   "id": 725,
   "url": "https://absvanholmsvej6a6b.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -21443,7 +21443,7 @@
  "726": {
   "id": 726,
   "url": "https://absvanholmsvej.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -21470,7 +21470,7 @@
  "727": {
   "id": 727,
   "url": "https://absvanholm.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -21508,7 +21508,7 @@
  "729": {
   "id": 729,
   "url": "https://sveahus.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -21535,9 +21535,9 @@
  "730": {
   "id": 730,
   "url": "https://lokaljobs.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
-  "page_rule": "kunne ikke hentes: robots.txt tillader ikke hentning",
+  "page_rule": "kunne ikke hentes: robots.txt kunne ikke hentes (midlertidigt) – ikke hentet",
   "page_vq": null,
   "s": "nv",
   "vq": null,
@@ -21562,7 +21562,7 @@
  "731": {
   "id": 731,
   "url": "https://soendermarksvaenget.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -21589,7 +21589,7 @@
  "732": {
   "id": 732,
   "url": "https://fasanvej.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -21616,7 +21616,7 @@
  "733": {
   "id": 733,
   "url": "https://www.andelsnoglen.dk/andelsboliger/BQKM0",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -21654,7 +21654,7 @@
  "734": {
   "id": 734,
   "url": "https://erhvervplus.dk/erhvervsbasen/a-b-thorsgaard-382158",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "kunne ikke hentes: robots.txt tillader ikke hentning",
   "page_vq": null,
@@ -21681,7 +21681,7 @@
  "735": {
   "id": 735,
   "url": "https://thorvaldsensvej.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -21719,7 +21719,7 @@
  "737": {
   "id": 737,
   "url": "https://art-tek.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -21746,7 +21746,7 @@
  "738": {
   "id": 738,
   "url": "https://thulens.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -21773,7 +21773,7 @@
  "739": {
   "id": 739,
   "url": "https://ab-thuroehus.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -21800,7 +21800,7 @@
  "740": {
   "id": 740,
   "url": "https://abthuroevej6-8.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -21827,7 +21827,7 @@
  "741": {
   "id": 741,
   "url": "https://b2bhint.com/en",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -21854,7 +21854,7 @@
  "742": {
   "id": 742,
   "url": "https://abtarnet.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -21892,7 +21892,7 @@
  "744": {
   "id": 744,
   "url": "https://kbhejendomsservice.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -21930,7 +21930,7 @@
  "746": {
   "id": 746,
   "url": "https://abvesterhus.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -21957,7 +21957,7 @@
  "747": {
   "id": 747,
   "url": "https://villamagnolia.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -21984,7 +21984,7 @@
  "748": {
   "id": 748,
   "url": "https://sanktknudsvejdanasvej.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -22011,7 +22011,7 @@
  "749": {
   "id": 749,
   "url": "https://www.dbu.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -22038,7 +22038,7 @@
  "750": {
   "id": 750,
   "url": "https://abvodroffsvej.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -22087,7 +22087,7 @@
  "753": {
   "id": 753,
   "url": "https://mithjem.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -22114,7 +22114,7 @@
  "754": {
   "id": 754,
   "url": "https://www.brikk.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -22152,7 +22152,7 @@
  "756": {
   "id": 756,
   "url": "https://estatistik.dk/virksomhed/ab-vono/12845499",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -22179,7 +22179,7 @@
  "757": {
   "id": 757,
   "url": "https://vaernedamsvej11.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -22251,7 +22251,7 @@
  "759": {
   "id": 759,
   "url": "https://homannlaw.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -22278,7 +22278,7 @@
  "760": {
   "id": 760,
   "url": "https://wagnsborg.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -22316,7 +22316,7 @@
  "762": {
   "id": 762,
   "url": "https://abwilkensgaard.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -22354,7 +22354,7 @@
  "764": {
   "id": 764,
   "url": "https://absteenwinkelsworsaae.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -22381,7 +22381,7 @@
  "765": {
   "id": 765,
   "url": "https://ownr.dk/companies/public-profile/30967461",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "kunne ikke hentes: HTTP 403",
   "page_vq": null,
@@ -22419,7 +22419,7 @@
  "767": {
   "id": 767,
   "url": "https://abearoe.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -22446,7 +22446,7 @@
  "768": {
   "id": 768,
   "url": "https://frederiksberg.cylex.dk/firma/a-b-%C3%A6r%C3%B8vej-6/12035912.html",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "kunne ikke hentes: robots.txt tillader ikke hentning",
   "page_vq": null,
@@ -22473,7 +22473,7 @@
  "769": {
   "id": 769,
   "url": "https://aboernen.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -22500,9 +22500,9 @@
  "770": {
   "id": 770,
   "url": "https://118.dk/firma/AB+%C3%85boulevard+21/1960-Frederiksberg+C?where=1960+FREDERIKSBERG+C&n=3&page=1&areaId=aa%27@&sid=a%22SVaaa%25_/@.",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
-  "page_rule": "kunne ikke hentes: robots.txt tillader ikke hentning",
+  "page_rule": "kunne ikke hentes: robots.txt kunne ikke hentes (midlertidigt) – ikke hentet",
   "page_vq": null,
   "s": "nv",
   "vq": null,
@@ -22527,7 +22527,7 @@
  "771": {
   "id": 771,
   "url": "https://juliusvalen.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -22565,7 +22565,7 @@
  "773": {
   "id": 773,
   "url": "https://glkongevej.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -22603,7 +22603,7 @@
  "775": {
   "id": 775,
   "url": "https://waitly.eu/da/foreninger/2450-koebenhavn-sv/andelsboligforeningen-stubmoellegaarden",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -22639,7 +22639,7 @@
  "776": {
   "id": 776,
   "url": "https://www.ahornsgade6.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -22666,7 +22666,7 @@
  "777": {
   "id": 777,
   "url": "https://www.abmerkur.dk/DK.aspx",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "closed",
   "page_rule": "lukket-tekst",
   "page_vq": "Den eksterne venteliste er lukket",
@@ -22707,7 +22707,7 @@
  "778": {
   "id": 778,
   "url": "https://nannasgaard.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -22734,7 +22734,7 @@
  "779": {
   "id": 779,
   "url": "https://abkristine.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -22761,7 +22761,7 @@
  "780": {
   "id": 780,
   "url": "https://waitly.eu/da/foreninger/2450-koebenhavn-sv/andelsboligforeningen-stubmoellegaarden",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -22899,7 +22899,7 @@
  "784": {
   "id": 784,
   "url": "https://abvingaarden.dk/bestyrelsen.html",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -23088,7 +23088,7 @@
  "789": {
   "id": 789,
   "url": "https://ab-jaeger.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -23133,7 +23133,7 @@
  "790": {
   "id": 790,
   "url": "https://www.abkronen.dk/oversigtoverparknet.asp",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -23169,7 +23169,7 @@
  "791": {
   "id": 791,
   "url": "https://ab-jaeger.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -23241,7 +23241,7 @@
  "793": {
   "id": 793,
   "url": "https://www.ab-valkyrien.dk/venteliste/",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "closed",
   "page_rule": "lukket-tekst",
   "page_vq": "Ventelisten er fyldt og der optages derfor ikke flere personer for øjeblikket.",
@@ -23356,7 +23356,7 @@
  "796": {
   "id": 796,
   "url": "https://haraldsted.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -23396,7 +23396,7 @@
  "798": {
   "id": 798,
   "url": "https://hrg5-7.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -23464,7 +23464,7 @@
  "800": {
   "id": 800,
   "url": "https://ab-jaeger.dk/%C2%A7%C2%A7-og-dokumenter/matrikelnumre/",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -23509,7 +23509,7 @@
  "801": {
   "id": 801,
   "url": "https://jagtvej3-5.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -23536,7 +23536,7 @@
  "802": {
   "id": 802,
   "url": "https://abjagtvej59.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -23577,7 +23577,7 @@
   "kind": "waitly",
   "facts": {
    "h": 450,
-   "L": 1722,
+   "L": 1721,
    "desc": "A/B Jæger ligger i hyggelige Jægersborggade på Nørrebro i København - en brostensbelagt gade, der stadig fremstår med sine originale bygninger, der blev anlagt i slutningen af 1800-tallet. Med undtagelse af et par ejendomme, udgør andelsforeningen AB-Jæger hele Jægersborggade. AB-Jæger er med sine omkring 450 andele og 65 erhvervslejemål på gadeplan, en af Danmarks største andelsboligforeninger. I A/B Jæger er de glade for det mangfoldige erhvervsliv i gaden, som andelsboligforeningen selv står for at udvælge med et særligt fokus på bæredygtighed, udvikling og iværksætteri. I foreningen lægges der vægt på fællesskab og beboerne arbejder sammen om at skabe et dejligt sted at bo og leve. Til foreningen hører en gård, og fælles vaskeri.",
    "website": "https://ab-jaeger.dk/"
   },
@@ -23654,7 +23654,7 @@
  "805": {
   "id": 805,
   "url": "https://abkronen.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -23693,7 +23693,7 @@
  "806": {
   "id": 806,
   "url": "https://probo.dk/login/",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -23762,7 +23762,7 @@
  "808": {
   "id": 808,
   "url": "https://abnoerrefaber.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -23789,7 +23789,7 @@
  "809": {
   "id": 809,
   "url": "https://ab-jaeger.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -23834,7 +23834,7 @@
  "810": {
   "id": 810,
   "url": "https://probo.dk/login/",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -23861,7 +23861,7 @@
  "811": {
   "id": 811,
   "url": "http://abpegasus.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "closed",
   "page_rule": "lukket-tekst",
   "page_vq": "Vores venteliste er i øjeblikket lukket for opskrivelse.",
@@ -23994,18 +23994,18 @@
  },
  "814": {
   "id": 814,
-  "url": "https://www.peterfabersgade.dk/kontakt",
-  "vdate": "2026-12-10",
-  "page_status": "closed",
-  "page_rule": "lukket-tekst",
-  "page_vq": "Ekstern venteliste (lukket for optag)",
-  "s": "closed",
-  "vq": "Ekstern venteliste (lukket for optag)",
-  "rule": "lukket-tekst",
+  "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/andelsboligforeningen-peter-fabers-gade-5-19",
+  "vdate": "2026-12-11",
+  "page_status": "nv",
+  "page_rule": "ingen statustekst",
+  "page_vq": null,
+  "s": "nv",
+  "vq": null,
+  "rule": "ingen statustekst",
   "acc": "alle",
   "acc_why": null,
   "note": "",
-  "kind": "own",
+  "kind": "waitly",
   "facts": {
    "h": 72,
    "desc": "GENERELT FAQ til boligsøgende Faq til erhverv Privatlivspolitik Karriere Kontakt Waitly+ Underdatabehandlere Handelsbetingelser Sitemap Fortryd aftale ERHVERV Partnere & Integrationer Erhverv Lejeboliger Administrationshuse Andelsboligforeninger Kolonihave Cases Priser Waitly samarbejder med ABF © Waitly ApS"
@@ -24023,28 +24023,27 @@
    {
     "url": "https://www.peterfabersgade.dk/kontakt",
     "affil": true,
-    "affil_rule": "A",
-    "affil_reason": "Gade og husnummer passer (peterfabersgade 5)",
-    "page_status": "closed",
-    "page_vq": "Ekstern venteliste (lukket for optag)",
-    "s": "closed"
+    "affil_rule": "C",
+    "affil_reason": "Foreningens eget domæne/administratorside (peterfabersgade.dk)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
    },
    {
     "url": "https://www.peterfabersgade.dk/foreningens-handvaerkere",
     "affil": true,
-    "affil_rule": "A",
-    "affil_reason": "Gade og husnummer passer (peterfabersgade 5)",
+    "affil_rule": "C",
+    "affil_reason": "Foreningens eget domæne/administratorside (peterfabersgade.dk)",
     "page_status": "nv",
     "page_vq": null,
     "s": "nv"
    }
-  ],
-  "confirmed": "2026-12-10"
+  ]
  },
  "815": {
   "id": 815,
   "url": "https://www.abf-rep.dk/medlemsservice/medlemsfordele/ventelistesystemet-waitly",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -24067,7 +24066,7 @@
     "s": "nv"
    },
    {
-    "url": "https://abfb2c.b2clogin.com/abfb2c.onmicrosoft.com/b2c_1_signin/oauth2/v2.0/authorize?client_id=3cc5b5c1-a7b3-4575-a0bc-fb18e93c2212&redirect_uri=https%3A%2F%2Fwww.abf-rep.dk%2F&response_type=code%20id_token&scope=openid%20profile%20offline_access&state=OpenIdConnect.AuthenticationProperties%3DEuHlS0zTd3lvJh9ExzjwXdGkbMpqxP_fZ27GjD1Y94-fmMyHK7XIHeFTLjLX2GmyI9aypdTBs3l3uy9mL4th5F3ycBZ31oMRKwHdsrLGrvTG-ol68ZI_KNaSl0CgmlExx8vYfpnrp37IB2iaz2xFXCdwhxfIKzE97-GbZXUP2jrmrCGDhmUYdqlOFqaWhQEHCTn5Ki186l6qA87-DaEOVMPNvZdrD9_JGwFq-s1vh-fi_7PkNmwWTCDTkO2j1WIboBq-jkQbNHV3va8R8w3KNtja_AguczXfs7fmOBVeraD_GZlDSG60IqdTlKSMjyMZjgNBjq1827knkbkRKisYkXrV4e7ktPu0TrGUQmwiihU6a6rxfwZGkY_9Wq5dZKrJwuYNqi7D0ofghq_Xt3IraMbSF9HBaKy6GZjI9oOZzP4jqs9ozF9fLn_2wtOBI_m-P27K9_11afalHSkrBxGOISddpijLy9n5y9bYRwrjUWbJhQhADRn_6HwS5dDPxhseyJpe3lF6jBgNwiWFNocNWrgQsZHGwbRKLoTWiRaFRvgbofOag98hthHlw4M6blmGFWPxair2qk5RQo0nCH-48VINGQP47pXQRu4O6vwp2RjnBayMJPqAEqV0jrYIkM58&response_mode=form_post&nonce=639325352195840180.NTAxNDZjMGEtMzUzMy00ZTM0LWI4ZmUtYTk0N2M4ZDAyMTg3NDJiMjBjOTEtN2JjMC00Mzg5LTlmOGQtNmY4NGIwMDYxNTUz&x-client-SKU=ID_NET461&x-client-ver=5.3.0.0",
+    "url": "https://abfb2c.b2clogin.com/abfb2c.onmicrosoft.com/b2c_1_signin/oauth2/v2.0/authorize?client_id=3cc5b5c1-a7b3-4575-a0bc-fb18e93c2212&redirect_uri=https%3A%2F%2Fwww.abf-rep.dk%2F&response_type=code%20id_token&scope=openid%20profile%20offline_access&state=OpenIdConnect.AuthenticationProperties%3Dl8ur-uH31sDOEnCsHTgI1fuppgxhmoHxq8pf_bxbtuJ-OfXto_wjywU4aYeK6i0UYt-z6iDxSbSas_zxTnhdsNgKh1Qldm4ywzpa2ou2wpdZ1QFuhklqSg20whBk-bthVICYfcKnbX7E52tOkGV_vHDKlWC1sAyxPoTEfoSH7DcdcVMC7V_jMsnPXLHfR8M_amTlBSFrccC_51nWhWd3nfX_igy6cztpgJyQejrEPNBSlcY_M9vrhKI63lCrWu2Ezy5OYXvEN3Kaf4QmTU1yi6uAVUTyMHnDZFipXmC474lQRjxf0TAdZ9QknBegwnMEb2XIUR93xA1hHcTh9NVDSC-JFMiiX70d82iUuIs7hIvKwGgxF7vfvXMBSfEZk5ByNXELzr4hDBDjMfcDiqlbALBQdQZ8Qy-2lM_y2X1aLDKH3kZmXpBLDHSwXnSnO5DaI3lgyz7jl5GQqUVRo1EkCIZyl9QTaPsAegI89FjjY-hwDrt1-VcFCpeY07eAYSeeB06aDX_IEhESckDTM9_ETb37ruDSfBUvZ0SYBgfAmQ-TEMgF0x3M1vpzI9juUIqhtkamQWTap8FLlrSwyteHgYigX-Yb-kYxTaVyNZL0vXRX5mnSRQwGWh7k8PBdN8v3&response_mode=form_post&nonce=639326079376892560.NGY4ZDk0MGQtYmE1Zi00YTM3LTk0ZTItZmM5NWVkMGI1YjkwNWMzZmM5MWEtODQ2OS00YjRiLTkyZjgtNTVkZmMwMDIxMDhl&x-client-SKU=ID_NET461&x-client-ver=5.3.0.0",
     "affil": false,
     "affil_rule": "ingen",
     "affil_reason": "Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
@@ -24298,7 +24297,7 @@
  "822": {
   "id": 822,
   "url": "https://www.ab-thor.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -24334,7 +24333,7 @@
  "823": {
   "id": 823,
   "url": "https://tibirkegaarden.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -24452,7 +24451,7 @@
  "826": {
   "id": 826,
   "url": "https://virkliheden.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -24526,7 +24525,7 @@
  "829": {
   "id": 829,
   "url": "https://probo.dk/login/",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -24552,14 +24551,14 @@
  },
  "830": {
   "id": 830,
-  "url": "https://andelslisterne.dk/vare/a-b-aegirsgade-50-52-og-nannasgade-16",
-  "vdate": "2026-12-10",
-  "page_status": "nv",
-  "page_rule": "kunne ikke hentes: HTTP 406",
-  "page_vq": null,
+  "url": "https://andelslisterne.dk/vare/a-b-aegirsgade-50-52-og-nannasgade-16/",
+  "vdate": "2026-12-11",
+  "page_status": "open",
+  "page_rule": "tilmeldingsknap",
+  "page_vq": "Knap: “Skriv dig op”",
   "s": "nv",
   "vq": null,
-  "rule": "tilknytning afvist: Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
+  "rule": "tilknytning afvist: Sidens postnummer [2100] passer ikke til bydelen Nørrebro",
   "acc": "alle",
   "acc_why": null,
   "note": "",
@@ -24567,10 +24566,37 @@
   "facts": {},
   "pages": [
    {
-    "url": "https://andelslisterne.dk/vare/a-b-aegirsgade-50-52-og-nannasgade-16",
+    "url": "https://andelslisterne.dk/vare/a-b-aegirsgade-50-52-og-nannasgade-16/",
     "affil": false,
-    "affil_rule": "ingen",
-    "affil_reason": "Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [2100] passer ikke til bydelen Nørrebro",
+    "page_status": "open",
+    "page_vq": "Knap: “Skriv dig op”",
+    "s": "nv"
+   },
+   {
+    "url": "https://andelslisterne.dk/ventelister-til-andelsboliger/",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [2100] passer ikke til bydelen Nørrebro",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://andelslisterne.dk/vare-kategori/ventelister-andelsboliger-kobenhavn/",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [2100] passer ikke til bydelen Nørrebro",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://andelslisterne.dk/vare-kategori/ventelister-andelsboliger-kobenhavn/amager/",
+    "affil": false,
+    "affil_rule": "postnr",
+    "affil_reason": "Sidens postnummer [2100] passer ikke til bydelen Nørrebro",
     "page_status": "nv",
     "page_vq": null,
     "s": "nv"
@@ -24704,7 +24730,7 @@
  "834": {
   "id": 834,
   "url": "https://beboer.byogbolig.com/forening/collinsgade/",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -24836,7 +24862,7 @@
  "839": {
   "id": 839,
   "url": "https://hesseloegaard.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -24863,7 +24889,7 @@
  "840": {
   "id": 840,
   "url": "https://ab-hesteskoen.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -24978,7 +25004,7 @@
  "843": {
   "id": 843,
   "url": "https://bitschminde.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -25106,7 +25132,7 @@
  "847": {
   "id": 847,
   "url": "https://bellmansgade.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -25133,7 +25159,7 @@
  "848": {
   "id": 848,
   "url": "https://abndrfrihavnsg.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -25160,7 +25186,7 @@
  "849": {
   "id": 849,
   "url": "https://noejsomhedsvej5.dk/venteliste.html",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -25196,7 +25222,7 @@
  "850": {
   "id": 850,
   "url": "https://abnoejsomhedsvej9-11.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -25223,7 +25249,7 @@
  "851": {
   "id": 851,
   "url": "https://jagtgaarden.net/koeb-og-salg/venteliste/",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "tidsbegrænset-uden-for-perioden",
   "page_vq": "På nuværende tidspunkt er det kun ventelisten med kategori (4) hvor vi opkræver årligt gebyr i januar måned.",
@@ -25286,7 +25312,7 @@
  "852": {
   "id": 852,
   "url": "https://xn--abringkbinggrden-oob05a.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -25511,7 +25537,7 @@
  "858": {
   "id": 858,
   "url": "https://abviben.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -25538,7 +25564,7 @@
  "859": {
   "id": 859,
   "url": "https://strandblvd-faaborggade.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -25565,7 +25591,7 @@
  "860": {
   "id": 860,
   "url": "https://abstudsgaarden.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -25603,7 +25629,7 @@
  "861": {
   "id": 861,
   "url": "http://svanemoellebo.dk/DK.aspx",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -25639,7 +25665,7 @@
  "862": {
   "id": 862,
   "url": "https://estatistik.dk/virksomhed/ab-thyra/26846188",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -25704,7 +25730,7 @@
  "864": {
   "id": 864,
   "url": "https://ab-venneminde.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -25731,7 +25757,7 @@
  "865": {
   "id": 865,
   "url": "https://venneminde.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -25812,7 +25838,7 @@
  "868": {
   "id": 868,
   "url": "https://viborggade72a72b.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -25839,7 +25865,7 @@
  "869": {
   "id": 869,
   "url": "https://aarhusgade.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -25866,7 +25892,7 @@
  "870": {
   "id": 870,
   "url": "https://ab-jaeger.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -25950,9 +25976,9 @@
  "872": {
   "id": 872,
   "url": "https://www.aabvarde.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
-  "page_rule": "kunne ikke hentes: robots.txt tillader ikke hentning",
+  "page_rule": "kunne ikke hentes: robots.txt kunne ikke hentes (midlertidigt) – ikke hentet",
   "page_vq": null,
   "s": "nv",
   "vq": null,
@@ -25977,7 +26003,7 @@
  "873": {
   "id": 873,
   "url": "https://fredericiagade.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -26118,7 +26144,7 @@
  "879": {
   "id": 879,
   "url": "https://probo.dk/login/",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -26145,7 +26171,7 @@
  "880": {
   "id": 880,
   "url": "https://nansensborg.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -26172,7 +26198,7 @@
  "881": {
   "id": 881,
   "url": "https://www.abnansensgade.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -26322,7 +26348,7 @@
  "887": {
   "id": 887,
   "url": "https://roerholmsgade.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -26349,7 +26375,7 @@
  "888": {
   "id": 888,
   "url": "https://roerholmsgade.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -26418,7 +26444,7 @@
  "890": {
   "id": 890,
   "url": "https://absanktpaulsgade14.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -26467,7 +26493,7 @@
  "893": {
   "id": 893,
   "url": "https://abvingaarden.dk/ventelister.html",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -26525,7 +26551,7 @@
  "1000": {
   "id": 1000,
   "url": "http://blaesenborg.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -26563,7 +26589,7 @@
  "1002": {
   "id": 1002,
   "url": "https://hcoe.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -26590,7 +26616,7 @@
  "1003": {
   "id": 1003,
   "url": "https://abhcorstedbillebrahe.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -26628,7 +26654,7 @@
  "1005": {
   "id": 1005,
   "url": "https://sonderlindbjerg.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -26655,7 +26681,7 @@
  "1006": {
   "id": 1006,
   "url": "https://lykkesholm.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -26682,7 +26708,7 @@
  "1007": {
   "id": 1007,
   "url": "https://beboer.byogbolig.com/forening/ab-oeresundsvej-kirkegaardsvej/",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -26720,7 +26746,7 @@
  "1009": {
   "id": 1009,
   "url": "https://www.creditsafe.com/cs/en.html",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -26747,7 +26773,7 @@
  "1010": {
   "id": 1010,
   "url": "https://absolbjerg.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -26774,7 +26800,7 @@
  "1011": {
   "id": 1011,
   "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/andelsboligforeningen-svanhaab",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -26804,7 +26830,7 @@
  "1012": {
   "id": 1012,
   "url": "https://gilbjerggaard.probo.dk",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
