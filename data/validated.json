@@ -1973,7 +1973,7 @@
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
   "s": "open",
-  "vq": "»Ekstern venteliste« · 814 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 813 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "signup": "https://app.waitly.dk/signup/bde916e6-7d53-4841-a86a-b8475fe7204b",
   "acc": "alle",
@@ -1982,7 +1982,7 @@
   "kind": "waitly",
   "facts": {
    "h": 64,
-   "L": 814,
+   "L": 813,
    "desc": "A/B Positiv blev dannet i 1984, og i de efterfølgende år blev foreningens ejendom byfornyet. Foreningen består af 64 andele og flere fælles faciliteter, som fx et vaskeri, et hobbyrum og en stor grøn gård, som vi deler med naboejendommene gennem et gårdlaug. En gang om året mødes andelshaverne til en arbejdsdag, hvor ejendommen og omgivelserne får en større overhaling. Det er tilladt at holde husdyr.",
    "website": "https://positiv.probo.dk"
   },
@@ -2038,7 +2038,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 814,
+    "total": 813,
     "public": true
    }
   ],
@@ -2822,7 +2822,7 @@
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
   "s": "open",
-  "vq": "»Relations venteliste« · 67 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Relations venteliste« · 64 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Relations venteliste)",
   "signup": "https://app.waitly.dk/signup/76ccd65c-2cf8-4c41-ae6a-b8600242e29d",
   "acc": "relation",
@@ -2835,7 +2835,7 @@
    "wait": "2-3 år",
    "desc": "A/B Nørrebrogade 66-70 blev etableret i 1985 og består af 56 andelslejligheder, og 8 erhvervslejemål i to bygninger, som er delt af en passage. For enden af passagen finder man erhvervsakademi- et KEA, som i kontortid tilbyder en genvej til biografen Empire, mens Assistens Kirkegård byder sig til på den anden side af Nørrebrogade.",
    "website": "http://ab66-70.dk/",
-   "L": 67
+   "L": 64
   },
   "pages": [
    {
@@ -2889,7 +2889,7 @@
    {
     "name": "Relations venteliste",
     "kind": "relation",
-    "total": 67,
+    "total": 64,
     "public": true
    }
   ],
@@ -4118,7 +4118,7 @@
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Link til Waitly (ekstern)”",
   "s": "open",
-  "vq": "»Ekstern venteliste« · 529 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 528 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "signup": "https://app.waitly.dk/signup/14317091-2024-4a1a-9f52-ae376eb8569c",
   "acc": "alle",
@@ -4126,7 +4126,7 @@
   "note": "",
   "kind": "own",
   "facts": {
-   "L": 529,
+   "L": 528,
    "h": 85,
    "desc": "A/B Amagervold er en andelsbolig forening med 85 lejligehder, som består af: ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;15 stk. 1-vær. lejligheder på 44-50kvm. ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;45 stk. 2.-vær. lejligheder på 59-74 kvm. ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;17 stk. 3-vær. lejligheder på 73-96 kvm. ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8 stk. 4-vær. lejligheder på 110-124 kvm. Der tages forbehold for antal af hver lejlighedstype, da sammenlægninger af lejligheder er tilladt jf. vedtægter.&nbsp;&nbsp; &nbsp; Ejendommen ligger i 2300 København S – med adresse i hhv.: ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Amagerbrogade 9A – 9B ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Flinterenden 1 – 7 ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Markmandsgade 4 Om ejendommen A/B Amagervold er en veldrevet andel"
   },
@@ -4173,7 +4173,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 529,
+    "total": 528,
     "public": true
    }
   ],
@@ -4603,7 +4603,7 @@
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
   "s": "open",
-  "vq": "»Ekstern venteliste« · 274 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 273 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "signup": "https://app.waitly.dk/signup/ac248b00-1ef6-46e1-88c8-b3e5ed724110",
   "acc": "alle",
@@ -4611,7 +4611,7 @@
   "note": "",
   "kind": "waitly",
   "facts": {
-   "L": 274,
+   "L": 273,
    "h": 264,
    "desc": "A/B Njal L/Saga A er en stor andelsboligforening med 264 beboelseslejligheder. Andelshaverne må selv sælge deres andele, så den eksterne venteliste er hovedsageligt til salg af tilbageværende udlejede boliger i foreningen. Vores ejendom ligger i hjertet af Islands Brygge i København, hvor du inden for kort afstand har både det lækre havnebassin, maser af hyggelige caféer, indkøb, den lokale Metro station og Københavns Universitet Amager. Ejendommen består af to ejendomme fra henholdsvis 1907 og 1911, og de er løbende renoveret og vedligeholdt. Andelsboligforeningen blev stiftet i 2001, og der er 220 andelshavere og 264 lejligheder til rådighed. Ejendommen byder på vaskekælder, cykelkælder samt en hyggelig aflukket gård med mange små buske og blomster, spise- og legeplads, boldbane samt overdækket terrasse. Til hver lejlighed hører der desuden brugsret til eget aflåst kælderrum. Ejendommen har fået nyt tag på i 2005 og 2006 og samtidig med fik 4. sal lejlighederne mulighed for at sætte trappe i og forbinde 4. og 5. sal, så der er indrettet mange spændende rum på 5. sal med åbent til kip og med terrasse. Det er tilladt at holde 1 husdyr.",
    "website": "https://njalsaga.probo.dk/"
@@ -4656,7 +4656,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 274,
+    "total": 273,
     "public": true
    }
   ],
@@ -4774,7 +4774,7 @@
    {
     "name": "Intern venteliste",
     "kind": "beboere",
-    "total": 40,
+    "total": 39,
     "public": false
    },
    {
@@ -4880,7 +4880,7 @@
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
   "s": "open",
-  "vq": "»Ekstern venteliste« · 377 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 376 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "signup": "https://app.waitly.dk/signup/f56ec7b5-f99f-4d9f-a35e-e3fc79fbeebd",
   "acc": "alle",
@@ -4888,7 +4888,7 @@
   "note": "",
   "kind": "waitly",
   "facts": {
-   "L": 377,
+   "L": 376,
    "h": 46,
    "desc": "Ejendommen A/B Tjørnerækken på Tjørnerækken 9 i København S fremstår som en robust boligblok med karakteristisk murstensarkitektur. Bygningen, opført i mørke mursten, skiller sig ud med sine markante røde altaner, der giver en levende kontrast til den ellers stramme facade. Disse altaner tilfører ikke blot æstetisk værdi, men også praktisk udendørs plads til beboerne, hvilket er et stort plus i bymiljøet. Bygningen er placeret i et livligt kvarter tæt på flere bymæssige faciliteter, hvilket gør den ideel for beboere, der ønsker nem adgang til både rekreative områder og dagligdagens nødvendigheder som shopping, transport og kulturelle tilbud. Boligblokkens placering i København S betyder også, at beboerne nyder godt af nærheden til både byens puls og mere rolige, grønne områder. Det er tilladt at have kat, men ikke hund.",
    "website": "https://tjoerneraekken.probo.dk/"
@@ -4927,7 +4927,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 377,
+    "total": 376,
     "public": true
    }
   ],
@@ -5353,7 +5353,7 @@
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
   "s": "open",
-  "vq": "»Ekstern venteliste« · 381 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 409 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "signup": "https://app.waitly.dk/signup/69c7e5fe-9185-4edf-a50c-5a422ccb8fbe",
   "acc": "alle",
@@ -5361,7 +5361,7 @@
   "note": "",
   "kind": "waitly",
   "facts": {
-   "L": 381,
+   "L": 409,
    "h": 184,
    "desc": "Vores to huse, matr. SØ 69 og SØ 1475, blev bygget af Københavns Kommune i 1938 som udlejningsejendom. På daværrende tidspunkt var lejlighederne meget moderne med eget toilet med rindende vand. På loftet var der indrettet vaskerum, hvor husmødrene kunne gå op og ordne storvasken i store grukedler. Derefter kunne tøjet hænge til tørre i de store tørrerum ved siden af eller på tørresnore i gården. Det var også i gården man bankede gulvtæpperne før støvsugeren og tæppefejerens tid. Lejlighederne blev opvarmet af en centralt placeret kakkelovn, hvor man fyrede med koks og kul. Disse blev typisk opbevaret i kælderrummene, hvor man så måtte hente en spandfuld ad gangen. I køkkenerne og på toiletterne var der kun koldt vand, men man varmede vandet på gasblussene i køkkenet. Senere gjorde gasvandvarmeren – og el-vandvarmeren deres indtog. Det betød at man nu kunne bruge toiletterne som badeværelser ved at opsætte en bruseslange og vandtæt beklædning på væggene. Efterhånden blev kakkelovnene udskiftet til petroleumsovne og senere igen til olie- eller elradiatorer. Men i 1991 blev der så endeligt langt fjernvarme ind, som vi har det idag. Få år senere fik vi udskiftet vinduerne til thermovinduer i plast, og disse to ting kunne virkeligt mærkes dels på varmen i lejligheden men osse i høj grad på pengepungen. Ejendommen blev i 1996 solgt af Københavns Kommune til selskabet Thor I/S, som var dannet med det ene formål at afvikle alle Københavns Kommunes udlejningsejendomme. Gennem flere møder og afstemning blev det af beboerne endeligt besluttet at købe ejendommen og lave andelsboligforeningen Stjernen, som blev stiftet 22. september 1997. Foreningen startede med 207 lejligheder, men er ved sammenlægning af lejligheder pr. marts 2015 bestående af 182 lejligheder, hvoraf 172 er andelslejligheder og 10 er lejelejligheder.",
    "website": "https://www.abstjernen.dk"
@@ -5427,7 +5427,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 381,
+    "total": 409,
     "public": true
    }
   ],
@@ -6128,7 +6128,7 @@
    {
     "name": "Intern venteliste",
     "kind": "beboere",
-    "total": 43,
+    "total": 44,
     "public": false
    },
    {
@@ -6183,7 +6183,7 @@
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
   "s": "open",
-  "vq": "»Ekstern venteliste« · 251 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 250 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "signup": "https://app.waitly.dk/signup/1b46fe24-5c93-4746-ba49-ca487315a6c7",
   "acc": "alle",
@@ -6191,7 +6191,7 @@
   "note": "",
   "kind": "waitly",
   "facts": {
-   "L": 251,
+   "L": 250,
    "h": 173,
    "desc": "A/B Enggården er en klassisk andelsboligforening beliggende i et attraktivt område i København SV. Ejendommen består af en velholdt murstensbygning med altaner, der giver beboerne mulighed for at nyde udelivet i private rammer. Bygningen har et tidstypisk arkitektonisk udtryk med store vinduer, der sikrer masser af naturligt lys i boligerne. Foreningen har grønne fællesarealer, cykelparkering og en rolig beliggenhed med nem adgang til offentlig transport, indkøbsmuligheder og rekreative områder. Området er ideelt for både familier og singler, der ønsker en bolig tæt på byen, men stadig i et roligt og hyggeligt kvarter.",
    "website": "https://abenggaarden.probo.dk"
@@ -6236,7 +6236,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 251,
+    "total": 250,
     "public": true
    }
   ],
@@ -7825,7 +7825,7 @@
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
   "s": "open",
-  "vq": "»Ekstern venteliste« · 340 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 341 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "signup": "https://app.waitly.dk/signup/48f597b4-bc42-4d6a-b240-d9dff17fc368",
   "acc": "alle",
@@ -7833,7 +7833,7 @@
   "note": "",
   "kind": "waitly",
   "facts": {
-   "L": 340,
+   "L": 341,
    "h": 99,
    "fee": "250 kr./år",
    "desc": "Dahlia Hus er en moderne og stilfuld bygning med 99 andelslejligheder. Der er en god blanding af alt fra 2-værelses lejligheder til 5-værelses lejligheder hvilke som minimum enten har en altan eller en terrasse. Stuelejligederne har adgang til deres eget lille grønne areal ud mod gade og gård mens enkelte lejligheder har egen tagterrasse. Ejendommen har en stor kælder hvor der er plads til både cykelparkering, egne kælderrum og affaldssortering. På taget er samtidig at finde en stor fælles tagterrasse med et væksthus hvor foreningens frivillige gartnergruppe står for driften af det grønne. De enkelte lejligheder kan være meget forskellige i forhold til design, da de oprindelige andelshavere har haft mulighed for at foretage individuelle tilvalg. Fælles for lejlighederne er dog, at der er gulvvarme i samtlige af lejlighedernes rum og tilslutning til genvindingsanlæg som sørger for en høj grad af komfort. Generel information om den interne venteliste: Som andelshaver skal du skrive dig op på den interne venteliste, for at kunne købe en anden andel internt i foreningen. Når du køber en andel via den interne liste, så skal du fraflytte og sælge den andel du bor i, da det ikke er tilladt at eje flere andele i foreningen. Der er ikke en separat sammenlægningsventeliste. Når du køber via den interne venteliste, så bruger du din plads ventelisten og skal skrive dig op på ny, for at kunne byde igen. Når du takker ja til en andel og får den tilbudt, så bruger du din plads på ventelisten, også selvom du senere i processen afslår, fx pga. manglende bankgodkendelse. Du kan selv indstille dine kriterier på Waitly, i forhold til m2, antal værelser og etage. På Waitly er det også muligt, selv at sætte sig aktiv eller passiv. Der er ikke en begrænsning på hvor mange lejligheder du kan afslå, når du er opskrevet. Det er gratis at stå på listen. Hvis du fraflytter foreningen, så er det ikke muligt at bibeholde sin plads på den interne venteliste. Du skal i stedet indstilles af en andelshaver, for at blive opskrevet på den eksterne venteliste. Ancienniteten kan ikke overflyttes fra den interne til den eksterne venteliste. Det er meget forskelligt hvor mange lejligheder der kommer til salg om året, og derfor kan hverken bestyrelsen eller ØENS give et bud på hvor længe du skal vente. Generel information om den eksterne venteliste: Du kan selv indstille dine kriterier på Waitly, i forhold til m2, antal værelser og etage. På Waitly er det også muligt selv at sætte sig aktiv eller passiv. Der er ikke en begrænsning på hvor mange lejligheder du kan afslå, når du er opskrevet. Når du takker ja til en andel og får den tilbudt, så bruger du din plads på ventelisten, også selvom du senere i processen afslår, fx pga. manglende bankgodkendelse. Du beholder din plads på den eksterne venteliste, også selv om den der har indstillet dig er fraflyttet foreningen. Det koster 250 kr./år, gældende fra opskrivningsdatoen. Det er meget forskelligt hvor mange lejligheder der kommer til sa",
@@ -7879,7 +7879,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 340,
+    "total": 341,
     "public": true
    }
   ],
@@ -11821,7 +11821,7 @@
    {
     "name": "Intern venteliste",
     "kind": "beboere",
-    "total": 126,
+    "total": 127,
     "public": false
    },
    {
@@ -29335,7 +29335,7 @@
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
   "s": "open",
-  "vq": "»Ekstern venteliste« · 1722 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 1721 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "signup": "https://app.waitly.dk/signup/9e6b730a-a16b-42c2-8915-1bd9ab5ca3fd",
   "acc": "alle",
@@ -29344,7 +29344,7 @@
   "kind": "waitly",
   "facts": {
    "h": 450,
-   "L": 1722,
+   "L": 1721,
    "desc": "A/B Jæger ligger i hyggelige Jægersborggade på Nørrebro i København - en brostensbelagt gade, der stadig fremstår med sine originale bygninger, der blev anlagt i slutningen af 1800-tallet. Med undtagelse af et par ejendomme, udgør andelsforeningen AB-Jæger hele Jægersborggade. AB-Jæger er med sine omkring 450 andele og 65 erhvervslejemål på gadeplan, en af Danmarks største andelsboligforeninger. I A/B Jæger er de glade for det mangfoldige erhvervsliv i gaden, som andelsboligforeningen selv står for at udvælge med et særligt fokus på bæredygtighed, udvikling og iværksætteri. I foreningen lægges der vægt på fællesskab og beboerne arbejder sammen om at skabe et dejligt sted at bo og leve. Til foreningen hører en gård, og fælles vaskeri.",
    "website": "https://ab-jaeger.dk/"
   },
@@ -29418,7 +29418,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 1722,
+    "total": 1721,
     "public": true
    }
   ],
@@ -33578,7 +33578,7 @@
  "1011": {
   "id": 1011,
   "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/andelsboligforeningen-svanhaab",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -37211,14 +37211,14 @@
  },
  "5620": {
   "s": "open",
-  "vq": "»Ekstern venteliste« · 672 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 671 opskrivninger · »Tilmeld dig listen«",
   "url": "https://waitly.eu/da/foreninger/2450-koebenhavn-sv/andelsboligforeningen-stubmoellegaarden",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "acc": "alle",
   "note": "",
   "id": 5620,
   "facts": {
-   "L": 672,
+   "L": 671,
    "h": 170,
    "desc": "A/B Stubmøllegården ligger i den sydvestlige del af Kongens Enghave, som er et grønt, stille og børnevenligt område. Vi er tæt på naturskønne områder, men samtidig centralt placeret og tæt på daglige fornødenheder, ikke mindst Mozarts Plads metrostation. 3 af vores nærmeste naboer er Karens Minde Kulturhus, Sydhavnstippen og Valbyparken. Der er i alt cirka 160 andelslejligheder i Stubmøllegården. Da bygningerne blev opført omkring 1940 bestod den af - med ganske få undtagelser - étværelses og toværelses lejligheder. Gennem årene er nogle af lejlighederne blevet lagt sammen i forskellige kombinationer, men der fortsat flest 'ettere' og 'toere'. Der er altaner mod enten gård eller gade i langt de fleste lejligheder. Lejligheder i stueetagen har mulighed for etablering af trappe med direkte a"
   },
@@ -37243,13 +37243,13 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 672,
+    "total": 671,
     "public": true
    }
   ],
   "signup": "https://app.waitly.dk/signup/724b23db-e091-4867-b360-9863057719b7",
   "home": "https://stubnet.probo.dk/",
-  "vdate": "2026-12-10",
+  "vdate": "2026-12-11",
   "on_waitly": true
  },
  "5959": {
