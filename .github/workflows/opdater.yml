@@ -3,9 +3,12 @@
 name: Opdater og udgiv
 
 on:
+  # GitHub starter planlagte kørsler "best effort" og springer dem af og til over.
+  # Derfor er der en reservekørsel 2 timer efter hver; den opdaterer kun, hvis
+  # seneste opdatering er over 6 timer gammel (se jobbet "tjek").
   schedule:
-    - cron: "17 4 * * *"    # ca. kl. 05.17 / 06.17 dansk tid
-    - cron: "17 15 * * *"   # ca. kl. 16.17 / 17.17 dansk tid
+    - cron: "17 4,6 * * *"    # ca. kl. 05.17 (reserve 07.17) dansk vintertid
+    - cron: "17 15,17 * * *"  # ca. kl. 16.17 (reserve 18.17) dansk vintertid
   workflow_dispatch:
     inputs:
       full:
@@ -14,7 +17,7 @@ on:
         default: false
   push:
     branches: [main]
-    paths: ["pipeline/**", "web/template.html", "data/overrides.json", "tests/**", "run.py"]
+    paths: ["pipeline/**", "web/template.html", "data/overrides.json", "tests/**", "run.py", ".github/workflows/**"]
 
 permissions:
   contents: write
@@ -26,7 +29,35 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  tjek:
+    runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.t.outputs.run }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: data/update_state.json
+          sparse-checkout-cone-mode: false
+      - id: t
+        name: Er en opdatering nødvendig?
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import datetime, json, os
+          if os.environ["EVENT"] != "schedule":
+              print("run=true"); raise SystemExit
+          try:
+              last = json.load(open("data/update_state.json"))["last_update"]
+              age = (datetime.datetime.now() - datetime.datetime.fromisoformat(last)).total_seconds() / 3600
+          except Exception:
+              age = 999
+          print("run=" + ("true" if age > 6 else "false"))
+          PY
+        env:
+          EVENT: ${{ github.event_name }}
+
   opdater:
+    needs: tjek
+    if: needs.tjek.outputs.run == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
@@ -50,12 +81,7 @@ jobs:
         run: python run.py --test
 
       - name: Opdatér data (read → validate → build; collect + match ugentligt)
-        if: github.event_name != 'push'
         run: python run.py --update ${{ inputs.full && '--full' || '' }}
-
-      - name: Byg siden (uden netværk) ved kodeændringer
-        if: github.event_name == 'push'
-        run: python run.py --step build
 
       - name: Browsertest af siden
         run: |

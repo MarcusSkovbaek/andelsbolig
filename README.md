@@ -13,7 +13,7 @@ ventelistestatus, metroafstand, faciliteter, filtre, kort-liste og KML-eksport.
 
 Siden er én statisk HTML-fil og kan derfor ligge på enhver webserver uden backend.
 
-- **GitHub Pages (anbefalet):** `.github/workflows/opdater.yml` kører kl. ca. 05.17 og 16.17 (UTC 04.17/15.17)
+- **GitHub Pages (anbefalet, https://marcusskovbaek.github.io/andelsbolig/):** `.github/workflows/opdater.yml` kører kl. ca. 05.17 og 16.17 (UTC 04.17/15.17) med en reservekørsel 2 timer senere, som kun opdaterer, hvis den planlagte kørsel er udeblevet,
   hver dag. Den kører unit-tests → `python run.py --update` → browsertest (Playwright) → gemmer de
   opdaterede data i repoet → udgiver `index.html` og KML-filen på GitHub Pages. Den kan også startes
   manuelt under *Actions → Opdater og udgiv → Run workflow* (vælg *full* for også at hente Andelsbasen).
