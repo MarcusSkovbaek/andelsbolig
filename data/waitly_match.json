@@ -140,6 +140,13 @@
     "why": "samme navn og samme gade/husnummer (platanvej)"
    }
   ],
+  "170": [
+   {
+    "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/andelsboligforeningen-alleparken-v",
+    "p": 5,
+    "why": "manuelt godkendt"
+   }
+  ],
   "278": [
    {
     "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/andelsboligforeningen-alleparken-v",
@@ -217,6 +224,13 @@
     "why": "samme gade og husnummer (steenstrupsalle 13) og fælles ord i navnet"
    }
   ],
+  "727": [
+   {
+    "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/andelsboligforeningen-svanhaab",
+    "p": 5,
+    "why": "manuelt godkendt"
+   }
+  ],
   "1011": [
    {
     "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/andelsboligforeningen-svanhaab",
@@ -292,6 +306,13 @@
     "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-lyoevej-sprogoevej",
     "p": 4,
     "why": "samme navn og samme gade/husnummer (lyoevej)"
+   }
+  ],
+  "208": [
+   {
+    "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-marienborg",
+    "p": 5,
+    "why": "manuelt godkendt"
    }
   ],
   "207": [
@@ -567,6 +588,13 @@
     "why": "samme navn og samme gade/husnummer (classensgade)"
    }
   ],
+  "836": [
+   {
+    "url": "https://waitly.eu/da/foreninger/2100-koebenhavn-oe/a-b-glaenoegaard",
+    "p": 5,
+    "why": "manuelt godkendt"
+   }
+  ],
   "838": [
    {
     "url": "https://waitly.eu/da/foreninger/2100-koebenhavn-oe/a-b-hesselminde",
@@ -705,6 +733,13 @@
     "url": "https://waitly.eu/da/foreninger/2100-koebenhavn-oe/andelsboligforeningen-thyra-koebenhavn",
     "p": 3,
     "why": "samme navn i samme bydel"
+   }
+  ],
+  "865": [
+   {
+    "url": "https://waitly.eu/da/foreninger/2100-koebenhavn-oe/andelsboligforeningen-venneminde",
+    "p": 5,
+    "why": "manuelt godkendt"
    }
   ],
   "837": [
@@ -889,6 +924,13 @@
     "why": "samme navn og samme gade/husnummer (haraldsgade)"
    }
   ],
+  "796": [
+   {
+    "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/andelsboligforeningen-haraldsteds",
+    "p": 5,
+    "why": "manuelt godkendt"
+   }
+  ],
   "799": [
    {
     "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/andelsboligforeningen-holtehus",
@@ -950,6 +992,13 @@
     "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/andelsboligforeningen-valhalla",
     "p": 3,
     "why": "samme navn i samme bydel (Waitly viser en anden adresse, fx en anden opgang eller bestyrelsens adresse)"
+   }
+  ],
+  "826": [
+   {
+    "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/andelsboligforeningen-virkliheden",
+    "p": 5,
+    "why": "manuelt godkendt"
    }
   ],
   "828": [

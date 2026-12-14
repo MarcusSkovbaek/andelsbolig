@@ -135,6 +135,20 @@ class Tilknytning(unittest.TestCase):
         nr = waitly.new_record(dict(e, units=41, founded=None, website=None))
         self.assertEqual((nr["id"], nr["a"], nr["zip"]), (5000 + 1946, "Valby", 2500))
 
+    def test_manuel_kobling_laegges_oveni_den_automatiske(self):
+        # dublet i vores data: begge foreninger skal vise Waitly-sidens status
+        e = W("A/B Marienborg", "Mariendalsvej 33, 2000 Frederiksberg")
+        recs = [{"id": 207, "n": "A/B Marienborg", "ad": "Mariendalsvej 33, 2000 Frederiksberg", "zip": 2000},
+                {"id": 208, "n": "A/B Mariendalsvej 29A-37B", "ad": "Mariendalsvej 29A, 2000 Frederiksberg", "zip": 2000}]
+        m = waitly.match([e], recs, {208: [{"action": "waitly_link", "url": e["url"]}]})
+        self.assertEqual(sorted(m["links"]), [207, 208])
+        self.assertEqual(m["links"][208][0]["p"], 5)
+        # en manuel kobling alene gør ikke siden til en ny forening
+        m = waitly.match([W("Andelsboligforeningen Haraldsteds", "Haraldsgade 35, 2200 København N")],
+                         [{"id": 796, "n": "A/B Haraldsted", "ad": "Haraldsgade 19, 2200 København N", "zip": 2200}],
+                         {796: [{"action": "waitly_link", "url": BASE + "x/Andelsboligforeningen Haraldsteds"}]})
+        self.assertEqual((list(m["links"]), m["unmatched"]), ([796], []))
+
 
 if __name__ == "__main__":
     unittest.main()

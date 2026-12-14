@@ -133,4 +133,6 @@ reference/              prototypen
 - **Status *Ikke oplyst*** betyder ikke, at listen er lukket – kun at Waitly ikke oplyser det. Mange foreninger har ventelisten på egen hjemmeside eller hos administratoren; kortet linker dertil.
 - **Waitly er selvmodsigende** for enkelte sider (knap uden åben liste eller omvendt); de vises som *Ikke oplyst*.
 - **Waitly-sider uden adresse** eller med administratorens adresse kan ikke altid knyttes; de tilføjes som egne foreninger, hvis de har ventelister.
+- **34 Waitly-sider vises ikke på kortet:** de har hverken ventelister eller adresse (eller kun et navn, der ikke findes i vores data), så de ville alligevel være *Ikke oplyst* og kan ikke placeres. Alle 187 Waitly-sider med ventelister står på kortet.
+- **Dubletter i vores egne data** (samme forening under to navne, fx Marienborg / Mariendalsvej 29A-37B) kobles begge til samme Waitly-side, så de viser samme status.
 - **Nye foreninger** fra Andelsbasen får id ≥ 1000 i alfabetisk rækkefølge; tilføjes der senere en ny forening, kan disse id'er rykke.

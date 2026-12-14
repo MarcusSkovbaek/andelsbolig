@@ -327,8 +327,15 @@ def match(entries: list[dict], recs: list[dict], ovr: dict[int, list[dict]] | No
         for rid in {rid for (rid, u) in forced if u == e["url"]} - {s[2] for s in scored}:
             scored.append((5, 0, rid, "manuelt godkendt"))
         scored.sort(reverse=True)
+        # manuelt godkendte koblinger lægges OVENI den automatiske (dubletter i vores data deler én Waitly-side)
+        manual = [s for s in scored if s[3] == "manuelt godkendt"]
+        scored = [s for s in scored if s[3] != "manuelt godkendt"]
+        for s in manual:
+            links.setdefault(s[2], []).append({"url": e["url"], "p": s[0], "why": s[3]})
         strong = [s for s in scored if s[0] >= 3]
         if not strong:
+            if manual:
+                continue
             if scored:
                 review.append({"url": e["url"], "name": e["name"], "addr": [a["text"] for a in e["addresses"]][:3],
                                "why": "kun svag tilknytning", "cands": [{"id": s[2], "p": s[0], "why": s[3]} for s in scored[:4]]})

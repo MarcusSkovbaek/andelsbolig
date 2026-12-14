@@ -21,6 +21,55 @@
    "url": "https://waitly.eu/da/foreninger/2100-koebenhavn-oe/andelsboligforeningen-ahorn",
    "reason": "Waitly-siden er en Ahorn på Øster Allé (Østerbro); A/B Ahorn i datasættet ligger på Frederiksberg.",
    "reviewed": "2026-12-11"
+  },
+  {
+   "id": 796,
+   "action": "waitly_link",
+   "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/andelsboligforeningen-haraldsteds",
+   "reason": "Samme forening: Haraldsgade, ca. 154/170 enheder; Waitly staver navnet »Haraldsteds«.",
+   "reviewed": "2026-12-14"
+  },
+  {
+   "id": 826,
+   "action": "waitly_link",
+   "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/andelsboligforeningen-virkliheden",
+   "reason": "Samme forening: Waitly-navnet »Virkliheden« staves som foreningens eget domæne (virkliheden.probo.dk), 40/48 enheder på Nørrebrogade.",
+   "reviewed": "2026-12-14"
+  },
+  {
+   "id": 865,
+   "action": "waitly_link",
+   "url": "https://waitly.eu/da/foreninger/2100-koebenhavn-oe/andelsboligforeningen-venneminde",
+   "reason": "Samme forening: Venneminde på Østerbro med 117 enheder (vores data: 116); den anden Venneminde-side (80 enheder) er A/B Venneminde (Drejøgade).",
+   "reviewed": "2026-12-14"
+  },
+  {
+   "id": 208,
+   "action": "waitly_link",
+   "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-marienborg",
+   "reason": "Dublet i vores data: Waitly-siden for A/B Marienborg skriver »ligger på Mariendalsvej 29-37« og »66 boliger« (vores data: 65). Samme forening som #207.",
+   "reviewed": "2026-12-14"
+  },
+  {
+   "id": 170,
+   "action": "waitly_link",
+   "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/andelsboligforeningen-alleparken-v",
+   "reason": "Dublet i vores data: Alleparken V = Alleparken 5, 52 enheder begge steder; Waitly viser administratorens adresse. Samme forening som #278.",
+   "reviewed": "2026-12-14"
+  },
+  {
+   "id": 727,
+   "action": "waitly_link",
+   "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/andelsboligforeningen-svanhaab",
+   "reason": "Svanhåb med 30 enheder (Forhåbningsholms Allé); Waitly viser administratorens adresse. Svanhåb (Svanholmsvej) har 10 enheder og er en anden forening.",
+   "reviewed": "2026-12-14"
+  },
+  {
+   "id": 836,
+   "action": "waitly_link",
+   "url": "https://waitly.eu/da/foreninger/2100-koebenhavn-oe/a-b-glaenoegaard",
+   "reason": "Samme forening: Glænøgaard på Østerbro, 189 enheder på Waitly (vores data: 187); Waitly-siden har ingen adresse.",
+   "reviewed": "2026-12-14"
   }
  ]
 }
