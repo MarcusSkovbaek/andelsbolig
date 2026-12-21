@@ -2567,7 +2567,7 @@
   "note": "",
   "s": "open",
   "src": "Waitly · aflæst 21.12.2026",
-  "L": 303,
+  "L": 304,
   "sold": null,
   "wait": null,
   "price": null,
@@ -2585,7 +2585,7 @@
    12.5365
   ],
   "vurl": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/a-b-lersoegaard",
-  "vq": "»Relationsventeliste« · 303 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Relationsventeliste« · 304 opskrivninger · »Tilmeld dig listen«",
   "id": 59,
   "zip": 2200,
   "home": "https://www.abl1926.dk/",
@@ -2605,7 +2605,7 @@
    {
     "name": "Relationsventeliste",
     "kind": "relation",
-    "total": 303,
+    "total": 304,
     "public": true
    }
   ],
@@ -2677,7 +2677,7 @@
   "note": "",
   "s": "open",
   "src": "Waitly · aflæst 21.12.2026",
-  "L": 1500,
+  "L": 1499,
   "sold": null,
   "wait": "6–8 år (foreningens skøn)",
   "price": null,
@@ -2698,7 +2698,7 @@
    12.539283
   ],
   "vurl": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/a-b-borups-plads",
-  "vq": "»Ekstern venteliste« · 1500 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 1499 opskrivninger · »Tilmeld dig listen«",
   "id": 61,
   "zip": 2200,
   "home": "https://borupsplads.dk/",
@@ -2718,7 +2718,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 1500,
+    "total": 1499,
     "public": true
    }
   ],
@@ -4082,7 +4082,7 @@
   "note": "",
   "s": "open",
   "src": "Waitly · aflæst 21.12.2026",
-  "L": 340,
+  "L": 339,
   "sold": null,
   "wait": null,
   "price": null,
@@ -4100,7 +4100,7 @@
    12.602
   ],
   "vurl": "https://waitly.eu/da/foreninger/2300-koebenhavn-s/a-b-sundbyhave",
-  "vq": "»Ekstern venteliste« · 340 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 339 opskrivninger · »Tilmeld dig listen«",
   "id": 91,
   "zip": 2300,
   "home": "https://sundbyhave.probo.dk/",
@@ -4114,7 +4114,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 340,
+    "total": 339,
     "public": true
    }
   ],
@@ -4703,7 +4703,7 @@
    {
     "name": "Indstillingsliste",
     "kind": "indstilling",
-    "total": 88,
+    "total": 87,
     "public": false
    },
    {
@@ -5509,7 +5509,7 @@
   "note": "",
   "s": "open",
   "src": "Waitly · aflæst 21.12.2026",
-  "L": 447,
+  "L": 449,
   "sold": null,
   "wait": null,
   "price": null,
@@ -5527,7 +5527,7 @@
    12.545156
   ],
   "vurl": "https://waitly.eu/da/foreninger/1674-koebenhavn-v/a-b-tusindfryd",
-  "vq": "»Ekstern venteliste« · 447 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 449 opskrivninger · »Tilmeld dig listen«",
   "id": 121,
   "zip": 1674,
   "home": "https://tusindfryd.probo.dk/",
@@ -5535,7 +5535,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 447,
+    "total": 449,
     "public": true
    }
   ],
@@ -5844,7 +5844,7 @@
   "note": "",
   "s": "open",
   "src": "Waitly · aflæst 21.12.2026",
-  "L": 873,
+  "L": 875,
   "sold": null,
   "wait": null,
   "price": null,
@@ -5862,7 +5862,7 @@
    12.553153
   ],
   "vurl": "https://waitly.eu/da/foreninger/1610-koebenhavn-v/gammel-kongevej",
-  "vq": "»37 A - Ekstern venteliste« · 873 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»37 A - Ekstern venteliste« · 875 opskrivninger · »Tilmeld dig listen«",
   "id": 129,
   "zip": 1610,
   "home": "https://abglkongevej.probo.dk",
@@ -5876,7 +5876,7 @@
    {
     "name": "37 A - Ekstern venteliste",
     "kind": "alle",
-    "total": 873,
+    "total": 875,
     "public": true
    }
   ],
@@ -7503,7 +7503,7 @@
   "note": "",
   "s": "open",
   "src": "Waitly · aflæst 21.12.2026",
-  "L": 225,
+  "L": 224,
   "sold": null,
   "wait": null,
   "price": null,
@@ -7521,7 +7521,7 @@
    12.50553
   ],
   "vurl": "https://waitly.eu/da/foreninger/2720-vanloese/a-b-bakkegaarden",
-  "vq": "»Ekstern venteliste« · 225 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 224 opskrivninger · »Tilmeld dig listen«",
   "id": 163,
   "zip": 2720,
   "home": "https://abbakkegaarden.probo.dk/",
@@ -7547,7 +7547,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 225,
+    "total": 224,
     "public": true
    }
   ],
@@ -7655,7 +7655,7 @@
   "note": "",
   "s": "open",
   "src": "Waitly · aflæst 21.12.2026",
-  "L": 195,
+  "L": 194,
   "sold": null,
   "wait": null,
   "price": null,
@@ -7676,7 +7676,7 @@
    12.49048
   ],
   "vurl": "https://waitly.eu/da/foreninger/2720-vanloese/a-b-gennemloebet-1-11",
-  "vq": "»Ekstern venteliste« · 195 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 194 opskrivninger · »Tilmeld dig listen«",
   "id": 166,
   "zip": 2720,
   "home": "https://abgennemloebet1-11.probo.dk",
@@ -7690,7 +7690,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 195,
+    "total": 194,
     "public": true
    }
   ],
@@ -10326,7 +10326,7 @@
    {
     "name": "Intern venteliste",
     "kind": "beboere",
-    "total": 126,
+    "total": 127,
     "public": false
    },
    {
@@ -10352,7 +10352,7 @@
   "note": "Intern liste (24) går forud.",
   "s": "open",
   "src": "Waitly · aflæst 21.12.2026",
-  "L": 250,
+  "L": 249,
   "sold": null,
   "wait": null,
   "price": null,
@@ -10370,7 +10370,7 @@
    12.536795
   ],
   "vurl": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/a-b-vesterbrogade-176-kochsvej-44-46",
-  "vq": "»Ekstern venteliste« · 250 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 249 opskrivninger · »Tilmeld dig listen«",
   "id": 232,
   "zip": 1812,
   "home": "https://veko.probo.dk/",
@@ -10384,7 +10384,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 250,
+    "total": 249,
     "public": true
    }
   ],
@@ -31798,7 +31798,7 @@
   "note": "Kun intern venteliste for beboere (Waitly). 237 boliger.",
   "s": "open",
   "src": "Waitly · aflæst 21.12.2026",
-  "L": 148,
+  "L": 149,
   "sold": null,
   "wait": null,
   "price": null,
@@ -31816,7 +31816,7 @@
    12.570503
   ],
   "vurl": "https://waitly.eu/da/foreninger/2100-kobenhavn-o/2032-ab-bellmansgade-7-37",
-  "vq": "»Relationsventeliste« · 148 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Relationsventeliste« · 149 opskrivninger · »Tilmeld dig listen«",
   "id": 781,
   "zip": 2100,
   "home": "https://bellmansgade.dk/",
@@ -31830,7 +31830,7 @@
    {
     "name": "Relationsventeliste",
     "kind": "relation",
-    "total": 148,
+    "total": 149,
     "public": true
    }
   ],
@@ -32848,7 +32848,7 @@
   "note": "9. Prioritet: intern, familie, ekstern. Kilde angiver adresse Hamletsgade 23.",
   "s": "open",
   "src": "Waitly · aflæst 21.12.2026",
-  "L": 175,
+  "L": 173,
   "sold": null,
   "wait": null,
   "price": null,
@@ -32866,7 +32866,7 @@
    12.544348
   ],
   "vurl": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/a-b-nannasgaard",
-  "vq": "»Ekstern venteliste« · 175 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 173 opskrivninger · »Tilmeld dig listen«",
   "id": 807,
   "zip": 2200,
   "home": "https://nannasgaard.probo.dk/",
@@ -32886,7 +32886,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 175,
+    "total": 173,
     "public": true
    }
   ],
@@ -33770,7 +33770,7 @@
   "note": "",
   "s": "open",
   "src": "Waitly · aflæst 21.12.2026",
-  "L": 408,
+  "L": 409,
   "sold": null,
   "wait": null,
   "price": null,
@@ -33788,7 +33788,7 @@
    12.555705
   ],
   "vurl": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/a-b-wiliansgaard",
-  "vq": "»Ekstern venteliste« · 408 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 409 opskrivninger · »Tilmeld dig listen«",
   "id": 829,
   "zip": 2200,
   "home": "https://wiliansgaard.probo.dk/",
@@ -33796,7 +33796,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 408,
+    "total": 409,
     "public": true
    }
   ],
@@ -34786,7 +34786,7 @@
    {
     "name": "for andelshavere, der ønsker anden bolig i ejendommen",
     "kind": "beboere",
-    "total": 42,
+    "total": 41,
     "public": false
    },
    {
@@ -34851,7 +34851,7 @@
   "note": "",
   "s": "open",
   "src": "Waitly · aflæst 21.12.2026",
-  "L": 353,
+  "L": 354,
   "sold": null,
   "wait": null,
   "price": null,
@@ -34869,7 +34869,7 @@
    12.560177
   ],
   "vurl": "https://waitly.eu/da/foreninger/2100-kobenhavn/2040-ab-ryparken",
-  "vq": "»Ekstern interesseliste« · 353 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern interesseliste« · 354 opskrivninger · »Tilmeld dig listen«",
   "id": 854,
   "zip": 2100,
   "home": "https://www.ryparken.dk/",
@@ -34883,7 +34883,7 @@
    {
     "name": "Ekstern interesseliste",
     "kind": "alle",
-    "total": 353,
+    "total": 354,
     "public": true
    }
   ],
@@ -34968,7 +34968,7 @@
    {
     "name": "Sammenlægning",
     "kind": "beboere",
-    "total": 33,
+    "total": 32,
     "public": false
    },
    {
@@ -38525,15 +38525,15 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 205,
+    "total": 206,
     "public": true
    }
   ],
   "vurl": "https://waitly.eu/da/foreninger/1700-koebenhavn-v/a-b-lille-colbjoernsensgade-1-3",
-  "vq": "»Ekstern venteliste« · 205 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 206 opskrivninger · »Tilmeld dig listen«",
   "vdate": "2026-12-21",
   "src": "Waitly · aflæst 21.12.2026",
-  "L": 205,
+  "L": 206,
   "desc": "Ejendommen på Lille Colbjørnsensgade 1-3, 1700 København V fremstår som en klassisk københavnsk hjørneejendom med historisk arkitektur og detaljeret facade. Bygningen er opført i lyse farver med udsmykkede vinduesrammer og gesimser, der tilføjer et elegant udtryk. De store vinduer tillader et godt lysindfald, hvilket skaber en lys og rummelig atmosfære i de enkelte lejligheder. Bygningen ligger i et travlt og centralt område af Vesterbro, men har stadig en rolig charme. Gaden er præget af tætliggende bygninger og smalle veje, som giver en autentisk københavneroplevelse. Ejendommens beliggenhed",
   "wy": null,
   "fee": "",
@@ -39220,15 +39220,15 @@
    {
     "name": "C / Ekstern liste",
     "kind": "alle",
-    "total": 581,
+    "total": 584,
     "public": true
    }
   ],
   "vurl": "https://waitly.eu/da/foreninger/2100-koebenhavn-oe/a-b-vennebo",
-  "vq": "»C / Ekstern liste« · 581 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»C / Ekstern liste« · 584 opskrivninger · »Tilmeld dig listen«",
   "vdate": "2026-12-21",
   "src": "Waitly · aflæst 21.12.2026",
-  "L": 581,
+  "L": 584,
   "desc": "Om området Andelsboligerne er beliggende på Landskronagade, Vennemindevej, Kildevældsgade og Bryggervangen. Et hyggeligt og roligt område på Østerbro, lige ved siden af Kildevældsparken og tæt på Fælledparken. Om foreningen Ejendommen er opført i 1902 og er i flot stand med nyere tag, nyere termovinduer, nyrenoveret facade samt nye tagterrasser/altaner. A/B Vennebo er stiftet i 1981 og består af 104 andelsboliger og 12 erhvervslejemål. Gårdmiljøet tilhørende ejendommen er fantastisk for både voksne og børn. Foreningen råder derudover over et hav af fællesfaciliteter: fitness, spa, sauna, hobby",
   "wy": null,
   "fee": "",
@@ -39941,15 +39941,15 @@
    {
     "name": "Relations venteliste",
     "kind": "relation",
-    "total": 778,
+    "total": 779,
     "public": true
    }
   ],
   "vurl": "https://waitly.eu/da/foreninger/2300-koebenhavn-s/a-b-bergthora",
-  "vq": "»Relations venteliste« · 778 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Relations venteliste« · 779 opskrivninger · »Tilmeld dig listen«",
   "vdate": "2026-12-21",
   "src": "Waitly · aflæst 21.12.2026",
-  "L": 778,
+  "L": 779,
   "desc": "OBS. Du skal have en relation til en i foreningen for at blive skrevet på ventelisten. Om foreningen: A/B Bergthora består af 133, 2-værelses lejligheder, 59, 3-værelses lejligheder samt 41 sammenlagte lejligheder (opgjort år 2009). I kælderetagen, med adgang fra gården, er der etableret 3 cykelkældre og et gårdtoilet. I forbindelse med hver køkkentrappe er der i kælderen et rum der tidligere rummede vaskekældre, disse udlejes til interesserede beboere. Til hver lejlighed hører der et pulterrum, placeringen af pulterrummet varierer fra opgang til opgang; nogle har loftsrum andre har kælderrum.",
   "wy": null,
   "fee": "",
@@ -40204,15 +40204,15 @@
    {
     "name": "Relationsventeliste",
     "kind": "relation",
-    "total": 404,
+    "total": 406,
     "public": true
    }
   ],
   "vurl": "https://waitly.eu/da/foreninger/2300-koebenhavn-s/a-b-kurland",
-  "vq": "»Relationsventeliste« · 404 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Relationsventeliste« · 406 opskrivninger · »Tilmeld dig listen«",
   "vdate": "2026-12-21",
   "src": "Waitly · aflæst 21.12.2026",
-  "L": 404,
+  "L": 406,
   "desc": "Om området: A/B Kurland ligger i et roligt område på Amager, tæt ved Amagerbro metro. I området har du alt hvad du skal bruge af indkøbsmuligheder, gode spisesteder og cafeer. Derudover er der ikke langt til Amager Strandpark. Om foreningen: A/B Kurland er en veldrevet andelsforening beliggende på Amagerbro. Ejendommene strækker sig fra Kurlandsgade nr. 19/20-28/29 til Romsdalsgade nr. 7-13 og blev bygget i 1936. Andelsforeningen A/B Kurland blev stiftet i 2003 og består i dag af 144 andelsboliger, 10 lejelejligheder samt ét erhvervslejemål. OBS. For at stå på ventelisten skal man have en rela",
   "wy": null,
   "fee": "",
@@ -41384,15 +41384,15 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 654,
+    "total": 653,
     "public": true
    }
   ],
   "vurl": "https://waitly.eu/da/foreninger/2400-kobenhavn-nv/2011-ab-oldermandsgarden-af-1996",
-  "vq": "»Ekstern venteliste« · 654 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 653 opskrivninger · »Tilmeld dig listen«",
   "vdate": "2026-12-21",
   "src": "Waitly · aflæst 21.12.2026",
-  "L": 654,
+  "L": 653,
   "wy": null,
   "fee": "",
   "sold": null,
@@ -41792,15 +41792,15 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 161,
+    "total": 160,
     "public": true
    }
   ],
   "vurl": "https://waitly.eu/da/foreninger/2400-koebenhavn-nv/a-b-enighedens-park-5",
-  "vq": "»Ekstern venteliste« · 161 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 160 opskrivninger · »Tilmeld dig listen«",
   "vdate": "2026-12-21",
   "src": "Waitly · aflæst 21.12.2026",
-  "L": 161,
+  "L": 160,
   "desc": "Ejendommen på Bygmestervej 23-29, 2400 København NV, er en moderne og velholdt bygning, der tilbyder en kombination af funktionalitet og komfort. Med sine flere etager og rummelige altaner giver bygningen beboerne mulighed for at nyde et udendørs liv i hjertet af byen. Den grønne gårdhave i midten af komplekset skaber et fælles område, hvor beboerne kan samles og nyde afslappende øjeblikke. Bygningen er ideel for dem, der ønsker en bolig i et område med nem adgang til både byens faciliteter og grønne områder, samtidig med at de kan nyde en moderne og indbydende boligoplevelse.",
   "wy": null,
   "fee": "",
@@ -42474,15 +42474,15 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 330,
+    "total": 331,
     "public": true
    }
   ],
   "vurl": "https://waitly.eu/da/foreninger/2450-kobenhavn-sv/2115-ab-sondertrandhus",
-  "vq": "»Ekstern venteliste« · 330 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 331 opskrivninger · »Tilmeld dig listen«",
   "vdate": "2026-12-21",
   "src": "Waitly · aflæst 21.12.2026",
-  "L": 330,
+  "L": 331,
   "desc": "Om foreningen A/B Sønderstrandhus har adresse på Mozarts Plads 3, 2450 København SV, og administreres af Boligadministratorerne A/S. Bygningen er opført i 1932 af den Bauhaus-inspirerede arkitekt Elliot Hjuler, der tegnede stort set alle de store boligkomplekser i det kvarter, der uofficielt kaldes Musikbyen, fordi gaderne i 1930'erne blev opkaldt efter komponister som Mozart, Wagner, Beethoven og Gluck. Sønderstrandhus strækker sig over flere af disse gader - Mozartsvej, Beethovensvej, Wagnersvej og Glucksvej - og har en markant, monumental facade ud mod selve pladsen. Hjuler bevægede sig gen",
   "wy": null,
   "fee": "",
@@ -43538,15 +43538,15 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 137,
+    "total": 139,
     "public": true
    }
   ],
   "vurl": "https://waitly.eu/da/foreninger/2700-broenshoej/a-b-nordfeldvej-13-21",
-  "vq": "»Ekstern venteliste« · 137 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 139 opskrivninger · »Tilmeld dig listen«",
   "vdate": "2026-12-21",
   "src": "Waitly · aflæst 21.12.2026",
-  "L": 137,
+  "L": 139,
   "desc": "AB Nordfeldvej 13-21 ligger i Brønshøj, cirka 5 min gang fra Brønshøj Torv. Foreningen ligger trukket lidt tilbage fra Frederikssundsvej, så man er tæt på offentlig transport, men uden at man kan høre trafikken. Alle lejligheder (undtagen en) har altan eller have ud mod en stor grøn gård så man hurtigt kan glemme, at man faktisk er i meget tæt på byen. Selve ejendommen er fra 1930’erme og foreningen blev stiftet i 1980’erne. De fleste af foreningens 34 lejligheder er halvanden værelseslejligheder, men der er enkelte to og tre værelseslejligheder i ejendommen. Så størrelsen svinger fra 44 m2 ti",
   "wy": null,
   "fee": "",

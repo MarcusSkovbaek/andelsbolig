@@ -3018,7 +3018,7 @@
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
   "s": "open",
-  "vq": "»Relationsventeliste« · 303 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Relationsventeliste« · 304 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Relationsventeliste)",
   "signup": "https://app.waitly.dk/signup/1eb605c2-5fe4-4981-bd4f-3ad6868281e4",
   "acc": "relation",
@@ -3029,7 +3029,7 @@
    "h": 356,
    "desc": "Ejendommen på matrikelnummer 5245 Udenbys klædebo Kvarter, København ligger på Hothers Plads 1-35, Midgårdsgade 5-15 og Borgmestervangen 10-22 og er opført i 1926 som 370 lejligheder. Andelsboligforeningen er omfatter i dag 328 lejligheder i størrelsen 30 m2 til 150 m2. Ejendommen er centralt beliggende ved Nørrebro metro og togstation og ud til den sorte plads. Ejendommen ligger i en karré bestående af 3 særskilte andelsboligforeninger, med et fælles aflåst gårdlaug. I gårdlauget er der grønne tiltag, og fokus på bæredygtighed. Gårdlauget har ligeledes hønsegård med høns. I midten af gården ligger et stort fælleshus, som man som medlem har mulighed for at leje til private arrangementer. I fælleshuset er der ligeledes forskellige klubber som er oprettet foreningen. Foreningen råder også over en hotellejlighed, som man som medlem kan leje til sin familie. Foreningen har fællesvaskeri, barnevognsrum og mulighed for leje af ekstra loft/kælderrum. Vores fællesskab er i høj grad baseret på godt naboskab og gensidigt hensyn. Den daglige drift varetages af CEJ Ejendomsadministration A/S v/ administrator Anna Hedegaard.",
    "website": "https://www.abl1926.dk/",
-   "L": 303
+   "L": 304
   },
   "pages": [
    {
@@ -3080,7 +3080,7 @@
    {
     "name": "Relationsventeliste",
     "kind": "relation",
-    "total": 303,
+    "total": 304,
     "public": true
    }
   ],
@@ -3132,7 +3132,7 @@
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
   "s": "open",
-  "vq": "»Ekstern venteliste« · 1500 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 1499 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "signup": "https://app.waitly.dk/signup/88ba6647-7b12-4f59-8985-77a8d76559c3",
   "acc": "alle",
@@ -3141,7 +3141,7 @@
   "kind": "waitly",
   "facts": {
    "wait": "6 år",
-   "L": 1500,
+   "L": 1499,
    "h": 208,
    "desc": "Vores ejendom blev opført af Københavns Kommune i 1923, da der var stadigt stigende behov for boliger. Der var pulterrum på loftet og beskyttelsesrum og koksrum i kældrene. Der var oprindeligt 224 lejligheder i ejendommen og hertil en række forretninger på Borups Plads. Manden bag bygningen var arkitekt Alf Cock-Clausen. Ejendommen og de omkringliggende karréer er tidstypiske i deres nyklassicistiske udtryk. Området er bevaringsværdigt, og det stiller en del krav til de løsninger, vi kan benytte os af, når vi vedligeholder og renoverer ejendommen. I slutningen af 1980’erne blev der indlagt fjernvarme i lejlighederne. Og i 1996, da Københavns Kommune blev pålagt at afhænde sine store ejendomsbesiddelser, lykkedes det en lille hårdtarbejdende gruppe – under ledelse af daværende beboerforeningsformand Benno Falster-Brenold – at få tilstrækkelig opbakning fra ejendommens lejere til at købe ejendommen med henblik på at drive den som en privat andelsboligforening. Læs mere om foreningens og ejendommens historie her. Om boligudbyderen Om området",
    "website": "https://borupsplads.dk/"
@@ -3195,7 +3195,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 1500,
+    "total": 1499,
     "public": true
    }
   ],
@@ -4671,7 +4671,7 @@
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
   "s": "open",
-  "vq": "»Ekstern venteliste« · 340 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 339 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "signup": "https://app.waitly.dk/signup/e509d167-12c1-414b-859b-250dc248186f",
   "acc": "alle",
@@ -4679,7 +4679,7 @@
   "note": "",
   "kind": "waitly",
   "facts": {
-   "L": 340,
+   "L": 339,
    "h": 172,
    "desc": "A/B Sundbyhave blev stiftet i 1977 efter at udlejer AP Pension havde tilbudt ejendommens beboere at købe ejendommen. Foreningen består af 2 matrikler I København, og er beliggende på Maltagade 3A-13 og Elbagade 45-67, 2300 København S. Foreningens lejligheder er fra ca. 28m2-132m2. Der er 2 store haver/gårde hørende til foreningen til deling med to naboforeninger. Prioriteringsrækkefølge ved salg 1. Salg til nærmeste familie (søskende, forældre eller børn), hvis man har boet i andelen mere end 1 år og man fraflytter foreningen. 2. Sammenlægning 3. Intern beboerliste 4. Ekstern venteliste",
    "website": "https://sundbyhave.probo.dk/"
@@ -4718,7 +4718,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 340,
+    "total": 339,
     "public": true
    }
   ],
@@ -5421,7 +5421,7 @@
    {
     "name": "Indstillingsliste",
     "kind": "indstilling",
-    "total": 88,
+    "total": 87,
     "public": false
    },
    {
@@ -6315,14 +6315,14 @@
   "page_rule": "ingen statustekst",
   "page_vq": null,
   "s": "open",
-  "vq": "»Ekstern venteliste« · 447 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 449 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "acc": "alle",
   "acc_why": null,
   "note": "",
   "kind": "admin",
   "facts": {
-   "L": 447,
+   "L": 449,
    "h": 30,
    "desc": "A/B Tusindfryd ligger på&nbsp;Enghavevej og Sundevedsgade, i hjertet af Vesterbro. Her får du både hyggeligt lokalmiljø, og pulserende byliv. Området byder på et væld af skønne cafeer, fine specialbutikker, lækre restauranter og masser af indkøbsmuligheder - lige udenfor døren. herfra har du blot 200 meter til metroen på Enghave Plads. Lejlighederne i AB Tusindfryd er generelt i 3 størrelser med følgende andelsværdi og boligafgift:&nbsp;(opdateret den 30-03-2021): Andelsbolig på 35-44 kvm. Andelsværdi mellem kr. 623.000-784.000. Boligafgift pr. mdr. mellem kr. 1.966-2.475. Andelsbolig på 50-56 kvm. Andelsværdi mellem kr. 891.000-997.000. Boligafgift pr. mdr. mellem kr. 2.800-3.150. Andelsbolig på 71-89 kvm. Andelsværdi mellem kr. 1.265.000-1.585.000. Boligafgift pr. mdr. mellem kr. 3.990-5"
   },
@@ -6345,7 +6345,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 447,
+    "total": 449,
     "public": true
    }
   ],
@@ -6696,14 +6696,14 @@
   "page_rule": "ingen statustekst",
   "page_vq": null,
   "s": "open",
-  "vq": "»37 A - Ekstern venteliste« · 873 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»37 A - Ekstern venteliste« · 875 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (37 A - Ekstern venteliste)",
   "acc": "alle",
   "acc_why": null,
   "note": "",
   "kind": "admin",
   "facts": {
-   "L": 873,
+   "L": 875,
    "h": 50,
    "desc": "Andelsboligforeningen ligger på Gammel Kongevej, en af Københavns mest attraktive adresser. Det er et skønt område med masser af muligheder og god plads til både børnefamilier eller unge par. Området byder på grønne oaser, hyggelige cafeer og lækre restauranter. Foreningen blev stiftet i 1988 og rummer 50 lejligheder og ligger i en fin ældre ejendom. Der er et gennemsnitligt salg på 5 boliger om året."
   },
@@ -6732,7 +6732,7 @@
    {
     "name": "37 A - Ekstern venteliste",
     "kind": "alle",
-    "total": 873,
+    "total": 875,
     "public": true
    }
   ],
@@ -8472,7 +8472,7 @@
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
   "s": "open",
-  "vq": "»Ekstern venteliste« · 225 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 224 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "signup": "https://app.waitly.dk/signup/6b92d3f9-9963-4e6c-b6f9-bc2620a2c78b",
   "acc": "alle",
@@ -8480,7 +8480,7 @@
   "note": "",
   "kind": "waitly",
   "facts": {
-   "L": 225,
+   "L": 224,
    "h": 113,
    "desc": "Se foreningens hjemmeside.",
    "website": "https://abbakkegaarden.probo.dk/"
@@ -8531,7 +8531,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 225,
+    "total": 224,
     "public": true
    }
   ],
@@ -8652,7 +8652,7 @@
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
   "s": "open",
-  "vq": "»Ekstern venteliste« · 195 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 194 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "signup": "https://app.waitly.dk/signup/9b1aed7f-3bab-4b30-a0ca-fc9004c57617",
   "acc": "alle",
@@ -8660,7 +8660,7 @@
   "note": "",
   "kind": "waitly",
   "facts": {
-   "L": 195,
+   "L": 194,
    "h": 37,
    "desc": "A/B Gennemløbet 1–11 er en lille, hyggelig og veldrevet andelsboligforening beliggende i hjertet af Vanløse. Ejendommen er opført i perioden 1935–1939 og fremstår i dag som en velholdt bygning med et charmerende udtryk. I 2019 fik de andelshavere, der ønskede det, opsat altaner, hvilket har tilføjet ekstra lys og luft til boligerne. Vi har 10 lejligheder med altaner. Foreningen afholder hvert år en fælles arbejdsdag, hvor beboerne mødes om praktiske opgaver og socialt samvær. Katte er tilladt i foreningen. Vi bor i et attraktivt område tæt på både Grøndalsparken, Damhussøen og Damhusengen, som giver gode muligheder for gåture, løb og udendørs aktiviteter. Derudover er der kort afstand til offentlig transport, indkøbsmuligheder og lokale caféer, hvilket gør hverdagen både nem og bekvem. Om andelsforeningen A/B Gennemløbet 1–11 er kendetegnet ved et godt naboskab og en uformel, venlig atmosfære. Foreningen lægger vægt på fællesskab, ansvarlig økonomi og løbende vedligeholdelse af ejendommen. Bestyrelsen arbejder engageret for at sikre en stabil drift og et trygt bomiljø, hvor beboerne føler sig hjemme og har mulighed for at præge deres fælles rammer."
   },
@@ -8698,7 +8698,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 195,
+    "total": 194,
     "public": true
    }
   ],
@@ -11826,7 +11826,7 @@
    {
     "name": "Intern venteliste",
     "kind": "beboere",
-    "total": 126,
+    "total": 127,
     "public": false
    },
    {
@@ -11848,7 +11848,7 @@
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
   "s": "open",
-  "vq": "»Ekstern venteliste« · 250 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 249 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "signup": "https://app.waitly.dk/signup/115e5f22-9c19-4bb9-899d-dade26aaf2ee",
   "acc": "alle",
@@ -11856,7 +11856,7 @@
   "note": "",
   "kind": "waitly",
   "facts": {
-   "L": 250,
+   "L": 249,
    "website": "https://veko.probo.dk/"
   },
   "pages": [
@@ -11893,7 +11893,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 250,
+    "total": 249,
     "public": true
    }
   ],
@@ -28403,7 +28403,7 @@
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
   "s": "open",
-  "vq": "»Relationsventeliste« · 148 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Relationsventeliste« · 149 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Relationsventeliste)",
   "signup": "https://app.waitly.dk/signup/63298eef-1d21-4522-95f5-991b2045f3e8",
   "acc": "relation",
@@ -28414,7 +28414,7 @@
    "h": 237,
    "desc": "A/B Bellmansgade er en andelsboligforening på Østerbro, tæt ved Svanemøllen station og Svanemøllestranden. Med perfekt placering tæt på både vand og by. I området finder du et utal af hyggelige cafeer, lækre restauranter og dejlige grønne pladser. De fleste boliger er på 3 værelser og har 81 kvm. eller 84 kvm. Der gælder følgende regler for den eksterne liste: ○ Man kan kun blive opskrevet på ventelisten på anbefaling af en andelshaver. ○ Er man en af de første 15 på ventelisten, kan man kun se nej 3 gange. Derefter bliver man smidt ud af listen. Svarer man ikke tæller dette også som et nej ○ Hvis man er et par, der skal købe lejligheden sammen skal begge navne være opskrevet ved tilmeldingen (dog kan der kun angives en e-mail adresse ved tilmeldingen). ○ Det er IKKE muligt at stå som passiv, når man er opskrevet på ventelisten. ○ Man kan IKKE ønske bestemte lejligheder, hverken størrelse, etage eller husnr. – dette gælder dog ikke for 1 værelses lejlighederne. ○ Lejligheder på mere end 3 værelser sælges kun internt i ejendommen. Om boligudbyderen Om området",
    "website": "https://bellmansgade.dk/",
-   "L": 148
+   "L": 149
   },
   "pages": [
    {
@@ -28450,7 +28450,7 @@
    {
     "name": "Relationsventeliste",
     "kind": "relation",
-    "total": 148,
+    "total": 149,
     "public": true
    }
   ],
@@ -29541,7 +29541,7 @@
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
   "s": "open",
-  "vq": "»Ekstern venteliste« · 175 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 173 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "signup": "https://app.waitly.dk/signup/9781c041-86e2-4f1b-ab66-1085fa0e8f04",
   "acc": "alle",
@@ -29549,7 +29549,7 @@
   "note": "",
   "kind": "waitly",
   "facts": {
-   "L": 175,
+   "L": 173,
    "desc": "A/B Nannasgård er en andelsboligforening beliggende i hjertet af Nørrebro på adresserne Mimersgade 64 og Hamletsgade 23, 2200 København N. Ejendommen har en klassisk rød murstensfacade med altaner, som giver bygningen et charmerende og funktionelt udtryk. Med sin placering på Nørrebro har beboerne nem adgang til områdets livlige atmosfære, hvor caféer, butikker og grønne områder er inden for kort afstand. A/B Nannasgård tilbyder en attraktiv kombination af byliv og komfort i et af Københavns mest populære kvarterer.",
    "website": "https://nannasgaard.probo.dk/"
   },
@@ -29593,7 +29593,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 175,
+    "total": 173,
     "public": true
    }
   ],
@@ -30573,14 +30573,14 @@
   "page_rule": "ingen statustekst",
   "page_vq": null,
   "s": "open",
-  "vq": "»Ekstern venteliste« · 408 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 409 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "acc": "alle",
   "acc_why": null,
   "note": "",
   "kind": "admin",
   "facts": {
-   "L": 408,
+   "L": 409,
    "h": 28,
    "desc": "Andelsboligforeningen består af 31 lejligheder, hvoraf 28 er andelsboliger og 3 er lejeboliger. Der er 20 lejligheder beliggende på Griffenfeldsgade 3, 3 hjørnelejligheder på Nørrebrogade 53B og 8 lejligheder på Nørrebrogade 53A. Herudover råder vi over 2 erhvervslejemål og en parkeringskælder. Obs: Foreningen er røgfri, hvilket betyder at der ikke må ryges i lejlighederne. Foreningen består af lejligheder i størrelserne 93 m2, 99 m2, 104 m2 og 213 m2. Det er muligt at leje P-Plads i kælderen, også for eksterne."
   },
@@ -30603,7 +30603,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 408,
+    "total": 409,
     "public": true
    }
   ],
@@ -31659,7 +31659,7 @@
    {
     "name": "for andelshavere, der ønsker anden bolig i ejendommen",
     "kind": "beboere",
-    "total": 42,
+    "total": 41,
     "public": false
    },
    {
@@ -31729,14 +31729,14 @@
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
   "s": "open",
-  "vq": "»Ekstern interesseliste« · 353 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern interesseliste« · 354 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern interesseliste)",
   "acc": "alle",
   "acc_why": null,
   "note": "",
   "kind": "waitly",
   "facts": {
-   "L": 353,
+   "L": 354,
    "h": 402,
    "desc": "Fotos: Møgelhøj Arkitekter/Fotograf Kim Orneborg. !!OBS!! Frit salg går forud for den eksterne interesseliste i denne forening! Andelsboligforeningen Ryparken er en forening beliggende på ydre Østerbro. Foreningen består af 11 boligblokke opført i årene 1933 - 1934 og råder over 402 andele og tre erhvervslejemål. Blokkene er tegnet af forskellige arkitekter, og har derfor mange forskellige indretninger og findes i forskellige størrelse rådene fra 55 m2 til 67 m2 med en enkelt sammenlagt lejlighed på 112 m2."
   },
@@ -31774,7 +31774,7 @@
    {
     "name": "Ekstern interesseliste",
     "kind": "alle",
-    "total": 353,
+    "total": 354,
     "public": true
    }
   ],
@@ -31879,7 +31879,7 @@
    {
     "name": "Sammenlægning",
     "kind": "beboere",
-    "total": 33,
+    "total": 32,
     "public": false
    },
    {
@@ -34551,14 +34551,14 @@
  },
  "5786": {
   "s": "open",
-  "vq": "»Ekstern venteliste« · 205 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 206 opskrivninger · »Tilmeld dig listen«",
   "url": "https://waitly.eu/da/foreninger/1700-koebenhavn-v/a-b-lille-colbjoernsensgade-1-3",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "acc": "alle",
   "note": "",
   "id": 5786,
   "facts": {
-   "L": 205,
+   "L": 206,
    "h": 29,
    "desc": "Ejendommen på Lille Colbjørnsensgade 1-3, 1700 København V fremstår som en klassisk københavnsk hjørneejendom med historisk arkitektur og detaljeret facade. Bygningen er opført i lyse farver med udsmykkede vinduesrammer og gesimser, der tilføjer et elegant udtryk. De store vinduer tillader et godt lysindfald, hvilket skaber en lys og rummelig atmosfære i de enkelte lejligheder. Bygningen ligger i et travlt og centralt område af Vesterbro, men har stadig en rolig charme. Gaden er præget af tætliggende bygninger og smalle veje, som giver en autentisk københavneroplevelse. Ejendommens beliggenhed tæt på både Københavns Hovedbanegård og Tivoli gør den særligt attraktiv for dem, der ønsker nem adgang til byens faciliteter og kulturtilbud. Denne ejendom er ideel for beboere, der ønsker at bo cen"
   },
@@ -34577,7 +34577,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 205,
+    "total": 206,
     "public": true
    }
   ],
@@ -35009,14 +35009,14 @@
  },
  "5226": {
   "s": "open",
-  "vq": "»C / Ekstern liste« · 581 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»C / Ekstern liste« · 584 opskrivninger · »Tilmeld dig listen«",
   "url": "https://waitly.eu/da/foreninger/2100-koebenhavn-oe/a-b-vennebo",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (C / Ekstern liste)",
   "acc": "alle",
   "note": "",
   "id": 5226,
   "facts": {
-   "L": 581,
+   "L": 584,
    "h": 104,
    "desc": "Om området Andelsboligerne er beliggende på Landskronagade, Vennemindevej, Kildevældsgade og Bryggervangen. Et hyggeligt og roligt område på Østerbro, lige ved siden af Kildevældsparken og tæt på Fælledparken. Om foreningen Ejendommen er opført i 1902 og er i flot stand med nyere tag, nyere termovinduer, nyrenoveret facade samt nye tagterrasser/altaner. A/B Vennebo er stiftet i 1981 og består af 104 andelsboliger og 12 erhvervslejemål. Gårdmiljøet tilhørende ejendommen er fantastisk for både voksne og børn. Foreningen råder derudover over et hav af fællesfaciliteter: fitness, spa, sauna, hobbyrum for de unge, beboerlokale som kan lejes af foreningens beboere, billardrum, cykelkældre og fællesvaskeri. I gården er der også grillfaciliteter, en lille fodboldbane med kunstgræs, en hyggelig leg"
   },
@@ -35041,7 +35041,7 @@
    {
     "name": "C / Ekstern liste",
     "kind": "alle",
-    "total": 581,
+    "total": 584,
     "public": true
    }
   ],
@@ -35478,14 +35478,14 @@
  },
  "5190": {
   "s": "open",
-  "vq": "»Relations venteliste« · 778 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Relations venteliste« · 779 opskrivninger · »Tilmeld dig listen«",
   "url": "https://waitly.eu/da/foreninger/2300-koebenhavn-s/a-b-bergthora",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Relations venteliste)",
   "acc": "relation",
   "note": "",
   "id": 5190,
   "facts": {
-   "L": 778,
+   "L": 779,
    "h": 232,
    "desc": "OBS. Du skal have en relation til en i foreningen for at blive skrevet på ventelisten. Om foreningen: A/B Bergthora består af 133, 2-værelses lejligheder, 59, 3-værelses lejligheder samt 41 sammenlagte lejligheder (opgjort år 2009). I kælderetagen, med adgang fra gården, er der etableret 3 cykelkældre og et gårdtoilet. I forbindelse med hver køkkentrappe er der i kælderen et rum der tidligere rummede vaskekældre, disse udlejes til interesserede beboere. Til hver lejlighed hører der et pulterrum, placeringen af pulterrummet varierer fra opgang til opgang; nogle har loftsrum andre har kælderrum. For enkelte opgange er pulterrummet placeret i en anden opgang end lejligheden, en tilstødende opgang hvis muligt. Udover beboelserne er der i stueplan etableret beboervaskeri, med adgang fra Bergtho"
   },
@@ -35516,7 +35516,7 @@
    {
     "name": "Relations venteliste",
     "kind": "relation",
-    "total": 778,
+    "total": 779,
     "public": true
    }
   ],
@@ -35667,14 +35667,14 @@
  },
  "5333": {
   "s": "open",
-  "vq": "»Relationsventeliste« · 404 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Relationsventeliste« · 406 opskrivninger · »Tilmeld dig listen«",
   "url": "https://waitly.eu/da/foreninger/2300-koebenhavn-s/a-b-kurland",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Relationsventeliste)",
   "acc": "relation",
   "note": "",
   "id": 5333,
   "facts": {
-   "L": 404,
+   "L": 406,
    "h": 156,
    "desc": "Om området: A/B Kurland ligger i et roligt område på Amager, tæt ved Amagerbro metro. I området har du alt hvad du skal bruge af indkøbsmuligheder, gode spisesteder og cafeer. Derudover er der ikke langt til Amager Strandpark. Om foreningen: A/B Kurland er en veldrevet andelsforening beliggende på Amagerbro. Ejendommene strækker sig fra Kurlandsgade nr. 19/20-28/29 til Romsdalsgade nr. 7-13 og blev bygget i 1936. Andelsforeningen A/B Kurland blev stiftet i 2003 og består i dag af 144 andelsboliger, 10 lejelejligheder samt ét erhvervslejemål. OBS. For at stå på ventelisten skal man have en relation til en i foreningen."
   },
@@ -35693,7 +35693,7 @@
    {
     "name": "Relationsventeliste",
     "kind": "relation",
-    "total": 404,
+    "total": 406,
     "public": true
    }
   ],
@@ -36407,14 +36407,14 @@
  },
  "7011": {
   "s": "open",
-  "vq": "»Ekstern venteliste« · 654 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 653 opskrivninger · »Tilmeld dig listen«",
   "url": "https://waitly.eu/da/foreninger/2400-kobenhavn-nv/2011-ab-oldermandsgarden-af-1996",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "acc": "alle",
   "note": "",
   "id": 7011,
   "facts": {
-   "L": 654,
+   "L": 653,
    "h": 114
   },
   "pages": [],
@@ -36432,7 +36432,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 654,
+    "total": 653,
     "public": true
    }
   ],
@@ -36690,14 +36690,14 @@
  },
  "5791": {
   "s": "open",
-  "vq": "»Ekstern venteliste« · 161 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 160 opskrivninger · »Tilmeld dig listen«",
   "url": "https://waitly.eu/da/foreninger/2400-koebenhavn-nv/a-b-enighedens-park-5",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "acc": "alle",
   "note": "",
   "id": 5791,
   "facts": {
-   "L": 161,
+   "L": 160,
    "h": 50,
    "desc": "Ejendommen på Bygmestervej 23-29, 2400 København NV, er en moderne og velholdt bygning, der tilbyder en kombination af funktionalitet og komfort. Med sine flere etager og rummelige altaner giver bygningen beboerne mulighed for at nyde et udendørs liv i hjertet af byen. Den grønne gårdhave i midten af komplekset skaber et fælles område, hvor beboerne kan samles og nyde afslappende øjeblikke. Bygningen er ideel for dem, der ønsker en bolig i et område med nem adgang til både byens faciliteter og grønne områder, samtidig med at de kan nyde en moderne og indbydende boligoplevelse."
   },
@@ -36716,7 +36716,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 161,
+    "total": 160,
     "public": true
    }
   ],
@@ -37142,14 +37142,14 @@
  },
  "7115": {
   "s": "open",
-  "vq": "»Ekstern venteliste« · 330 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 331 opskrivninger · »Tilmeld dig listen«",
   "url": "https://waitly.eu/da/foreninger/2450-kobenhavn-sv/2115-ab-sondertrandhus",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "acc": "alle",
   "note": "",
   "id": 7115,
   "facts": {
-   "L": 330,
+   "L": 331,
    "h": 116,
    "desc": "Om foreningen A/B Sønderstrandhus har adresse på Mozarts Plads 3, 2450 København SV, og administreres af Boligadministratorerne A/S. Bygningen er opført i 1932 af den Bauhaus-inspirerede arkitekt Elliot Hjuler, der tegnede stort set alle de store boligkomplekser i det kvarter, der uofficielt kaldes Musikbyen, fordi gaderne i 1930'erne blev opkaldt efter komponister som Mozart, Wagner, Beethoven og Gluck. Sønderstrandhus strækker sig over flere af disse gader - Mozartsvej, Beethovensvej, Wagnersvej og Glucksvej - og har en markant, monumental facade ud mod selve pladsen. Hjuler bevægede sig gennem flere af tidens stilarter, fra Bedre Byggeskik og nyklassicisme til funktionalisme, og stod også bag andre Københavnske boligejendomme som Sejrøhus. Foreningen tæller 116 boliger, heraf 111 andels"
   },
@@ -37174,7 +37174,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 330,
+    "total": 331,
     "public": true
    }
   ],
@@ -37864,14 +37864,14 @@
  },
  "5088": {
   "s": "open",
-  "vq": "»Ekstern venteliste« · 137 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 139 opskrivninger · »Tilmeld dig listen«",
   "url": "https://waitly.eu/da/foreninger/2700-broenshoej/a-b-nordfeldvej-13-21",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "acc": "alle",
   "note": "",
   "id": 5088,
   "facts": {
-   "L": 137,
+   "L": 139,
    "h": 34,
    "desc": "AB Nordfeldvej 13-21 ligger i Brønshøj, cirka 5 min gang fra Brønshøj Torv. Foreningen ligger trukket lidt tilbage fra Frederikssundsvej, så man er tæt på offentlig transport, men uden at man kan høre trafikken. Alle lejligheder (undtagen en) har altan eller have ud mod en stor grøn gård så man hurtigt kan glemme, at man faktisk er i meget tæt på byen. Selve ejendommen er fra 1930’erme og foreningen blev stiftet i 1980’erne. De fleste af foreningens 34 lejligheder er halvanden værelseslejligheder, men der er enkelte to og tre værelseslejligheder i ejendommen. Så størrelsen svinger fra 44 m2 til 110 m2 de fleste er dog omkring de 45-55 m2. Det betyder også at lejlighederne primært bebos af singler og par uden den største familieflok. Ejendommen har fælles vaskeri i kælderen, hvor alle lejli"
   },
@@ -37890,7 +37890,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 137,
+    "total": 139,
     "public": true
    }
   ],
