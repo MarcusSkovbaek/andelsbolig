@@ -2,7 +2,7 @@
  "0": {
   "id": 0,
   "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-bentzonsvej",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -215,7 +215,7 @@
  "4": {
   "id": 4,
   "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/holger-danskes-vej-77-79-bogoevej-7",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -284,7 +284,7 @@
  "5": {
   "id": 5,
   "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-holger-danskes-vej-86-88",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -386,7 +386,7 @@
  "7": {
   "id": 7,
   "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-langelandsvej-24-26-bjarkesvej-8",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -461,7 +461,7 @@
  "8": {
   "id": 8,
   "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-langelandsvej-28-til-44",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -601,7 +601,7 @@
  "9": {
   "id": 9,
   "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-mariendalshus",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -800,7 +800,7 @@
  "13": {
   "id": 13,
   "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-slotsgaarden",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -898,7 +898,7 @@
  "15": {
   "id": 15,
   "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-fasanen",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -1051,7 +1051,7 @@
  "18": {
   "id": 18,
   "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-dronningensvej-6-8",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -1968,7 +1968,7 @@
  "38": {
   "id": 38,
   "url": "https://waitly.eu/da/foreninger/1420-koebenhavn-k/a-b-positiv",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -2240,12 +2240,12 @@
  "45": {
   "id": 45,
   "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/a-b-hellebaekgaard",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
   "s": "open",
-  "vq": "»Ekstern venteliste« · 1995 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 1996 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "signup": "https://app.waitly.dk/signup/84b6f36c-089e-4d20-97dc-258874f5ff16",
   "acc": "alle",
@@ -2254,7 +2254,7 @@
   "kind": "waitly",
   "facts": {
    "h": 190,
-   "L": 1995,
+   "L": 1996,
    "desc": "A/B Hellebækgård er en veldrevet andelsboligforening med en grøn og børnevenlig gård, et socialt sammenhold, mange fællesaktiviteter og en sund økonomi. Foreningen er centralt placeret på Nørrebro i et roligt åndehul mellem Assistens Kirkegård og Nørrebro Park (Nivægade 1-3, Gilbjerggade 2-4, Hellebæksgade 9-25, Humlebækgade 16-29). Huset er fra 1921 og tegnet af arkitekt, Kristen Gording. Dengang repræsenterede bygningen nye og banebrydende tendenser inden for den tidlige funktionalistiske arkitektur. Hellebækgård er derfor i dag klassificeret som bevaringsværdig. Andelsforeningen A/B Hellebækgård blev stiftet i 1997 og består i dag af omkring 190 lejligheder på mellem 59 og 168 m2, hvoraf mange er sammenlagt og gennemmoderniseret. I 1997 købte foreningen A/B Hellebækgård ejendommen af Københavns Kommune. Hellebækgård har 22 opgange med lejligheder fra stue til fjerde sal og er bygget op i mursten, som er pudset grå og har rødt tegltag. Væggene i gården er pudset op i en helt speciel lyseblå farve, som skaber en fantastisk stemning og giver masser af lys. Bygningen er i god stand, og bliver løbende renoveret i henhold til en vedligeholdelsesplan (senest 2019), som udarbejdes i tæt samarbejde med foreningens rådgivende ingeniør. I 2017 har A/B Hellebækgård fået specialdesignet og monteret altaner og har i 2018-2019 gennemgået en større renovering og fået udskiftet vinduer, repareret tag og foretaget smårenoveringer i kælder og på loft. Samtidig har vi fået monteret solceller på taget. Fælleskabet i A/B Hellebækgaard er i høj grad baseret på godt naboskab og gensidigt hensyn. Vi har en hyggelig, gennemrenoveret grøn gård med træer, legeplads, masser af blomster og urter, cykelskure mv. Gården benyttes flittigt – både sommer og vinter – til grillaftener i udekøkkenet og til leg. Gården er også samlingssted for foreningens beboere, og det er her, at vi hvert år holder gårdfest, halloween, juletræstænding og fastelavn. Vi har cykelværksted, snedkerrum og hobbyværksted i kælderen og forskellige laug, der holder kaniner og brygger øl.",
    "website": "http://hbg-kbh.dk/"
   },
@@ -2286,7 +2286,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 1995,
+    "total": 1996,
     "public": true
    }
   ],
@@ -2296,7 +2296,7 @@
  "46": {
   "id": 46,
   "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/a-b-linoleumshuset",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -2414,12 +2414,12 @@
  "48": {
   "id": 48,
   "url": "https://waitly.eu/da/foreninger/2200-kobenhavn-n/2056-ab-ole-mimer",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
   "s": "open",
-  "vq": "»Ekstern venteliste« · 417 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 418 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "signup": "https://app.waitly.dk/signup/a62e7753-3b6c-4dc4-aafe-a78e14ca1386",
   "acc": "alle",
@@ -2427,7 +2427,7 @@
   "note": "",
   "kind": "waitly",
   "facts": {
-   "L": 417,
+   "L": 418,
    "h": 27,
    "desc": "Om ejendommen Bygningen blev opført i 1901 og ligger på Ole Jørgensens Gade og Mimersgade på Nørrebro i København. Faciliteter Bad i kælderen Vaskemaskine og tørretumbler i kælderen Cykelparkering i gården Lofts- og kælderrum Internetforbindelse via Parknet Om boligudbyderen Om området",
    "website": "https://olemimer.probo.dk/"
@@ -2466,7 +2466,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 417,
+    "total": 418,
     "public": true
    }
   ],
@@ -2601,7 +2601,7 @@
  "52": {
   "id": 52,
   "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/andelsboligforeningen-ab-thor",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -2817,7 +2817,7 @@
  "56": {
   "id": 56,
   "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/a-b-noerrebrogade-66-70",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -2899,7 +2899,7 @@
  "57": {
   "id": 57,
   "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/a-b-rungstedlund",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -3013,7 +3013,7 @@
  "59": {
   "id": 59,
   "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/a-b-lersoegaard",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -3121,13 +3121,13 @@
   ],
   "signup": "https://app.waitly.dk/signup/94b887d3-1908-462b-8311-6cb07a3a3f54",
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "61": {
   "id": 61,
   "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/a-b-borups-plads",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -3258,7 +3258,7 @@
  "63": {
   "id": 63,
   "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/a-b-gilbjerggaard",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -3332,7 +3332,7 @@
  "64": {
   "id": 64,
   "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/a-b-heimdal",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -3610,12 +3610,12 @@
  "71": {
   "id": 71,
   "url": "https://waitly.eu/da/foreninger/2400-koebenhavn-nv/a-b-soenderborghus",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
   "s": "open",
-  "vq": "»Ekstern venteliste« · 511 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 510 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "signup": "https://app.waitly.dk/signup/292f8d3e-f1c8-417c-b12d-f40accedd695",
   "acc": "alle",
@@ -3623,7 +3623,7 @@
   "note": "",
   "kind": "waitly",
   "facts": {
-   "L": 511,
+   "L": 510,
    "h": 110,
    "desc": "Andelskrone er kr. 150,00 Mindste boligareal 47 kvm Største boligareal 150 kvm Mågevej 11-13 Hvidkildevej 4-16 Genforeningspladsen 1-15",
    "website": "https://absoenderborghus.probo.dk/"
@@ -3668,7 +3668,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 511,
+    "total": 510,
     "public": true
    }
   ],
@@ -3783,7 +3783,7 @@
  "75": {
   "id": 75,
   "url": "https://waitly.eu/da/foreninger/2400-koebenhavn-nv/andelsboligforeningen-kastanjebo",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -3847,7 +3847,7 @@
    {
     "name": "Anbefalet venteliste",
     "kind": "indstilling",
-    "total": 85,
+    "total": 86,
     "public": false
    },
    {
@@ -3922,7 +3922,7 @@
  "77": {
   "id": 77,
   "url": "https://waitly.eu/da/foreninger/2400-kobenhavn-nv/ab-montmestergarden",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -3967,7 +3967,7 @@
  "78": {
   "id": 78,
   "url": "https://waitly.eu/da/foreninger/2400-koebenhavn-nv/andelsboligforening-i-nordvest",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -4051,7 +4051,7 @@
  "80": {
   "id": 80,
   "url": "https://waitly.eu/da/foreninger/2400-koebenhavn-nv/a-b-boparken",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -4113,12 +4113,12 @@
  "81": {
   "id": 81,
   "url": "https://waitly.eu/da/foreninger/2300-kobenhavn-s/2029-ab-amagervold",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Link til Waitly (ekstern)”",
   "s": "open",
-  "vq": "»Ekstern venteliste« · 530 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 531 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "signup": "https://app.waitly.dk/signup/14317091-2024-4a1a-9f52-ae376eb8569c",
   "acc": "alle",
@@ -4126,7 +4126,7 @@
   "note": "",
   "kind": "own",
   "facts": {
-   "L": 530,
+   "L": 531,
    "h": 85,
    "desc": "A/B Amagervold er en andelsbolig forening med 85 lejligehder, som består af: ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;15 stk. 1-vær. lejligheder på 44-50kvm. ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;45 stk. 2.-vær. lejligheder på 59-74 kvm. ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;17 stk. 3-vær. lejligheder på 73-96 kvm. ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8 stk. 4-vær. lejligheder på 110-124 kvm. Der tages forbehold for antal af hver lejlighedstype, da sammenlægninger af lejligheder er tilladt jf. vedtægter.&nbsp;&nbsp; &nbsp; Ejendommen ligger i 2300 København S – med adresse i hhv.: ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Amagerbrogade 9A – 9B ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Flinterenden 1 – 7 ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Markmandsgade 4 Om ejendommen A/B Amagervold er en veldrevet andel"
   },
@@ -4173,7 +4173,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 530,
+    "total": 531,
     "public": true
    }
   ],
@@ -4274,7 +4274,7 @@
  "84": {
   "id": 84,
   "url": "https://waitly.eu/da/foreninger/2300-koebenhavn-s/a-b-eriksgaard",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -4335,7 +4335,7 @@
  "85": {
   "id": 85,
   "url": "https://waitly.eu/da/foreninger/2300-koebenhavn-s/andelsboligforeningen-hannover",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -4392,7 +4392,7 @@
  "86": {
   "id": 86,
   "url": "https://waitly.eu/da/foreninger/2300-koebenhavn-s/a-b-helgolandstrandpark-l",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -4444,7 +4444,7 @@
  "87": {
   "id": 87,
   "url": "https://waitly.eu/da/foreninger/2300-koebenhavn-s/a-b-kornblomsten",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -4598,7 +4598,7 @@
  "90": {
   "id": 90,
   "url": "https://waitly.eu/da/foreninger/2300-koebenhavn-s/a-b-njal-l-saga-a",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -4666,7 +4666,7 @@
  "91": {
   "id": 91,
   "url": "https://waitly.eu/da/foreninger/2300-koebenhavn-s/a-b-sundbyhave",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -4728,7 +4728,7 @@
  "92": {
   "id": 92,
   "url": "https://waitly.eu/da/foreninger/2300-koebenhavn-s/a-b-sundbyvester",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -4875,7 +4875,7 @@
  "95": {
   "id": 95,
   "url": "https://waitly.eu/da/foreninger/2300-koebenhavn-s/a-b-tjoerneraekken",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -4978,7 +4978,7 @@
  "97": {
   "id": 97,
   "url": "https://waitly.eu/da/foreninger/2300-koebenhavn-s/andelsboligforeningen-vennehoej",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -5076,12 +5076,12 @@
  "99": {
   "id": 99,
   "url": "https://waitly.eu/da/foreninger/2300-koebenhavn-s/a-b-axel-heides-gaard",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
   "s": "open",
-  "vq": "»Ekstern venteliste« · 434 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 436 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "signup": "https://app.waitly.dk/signup/a20e5a52-5eec-496d-bd6a-34fc547dbd1c",
   "acc": "alle",
@@ -5089,7 +5089,7 @@
   "note": "",
   "kind": "waitly",
   "facts": {
-   "L": 434,
+   "L": 436,
    "h": 84,
    "desc": "A/B Axel Heides Gård er en andelsboligforening med 84 lejligheder, fordelt på: 13 stk. 2-vær. lejligheder på 74 - 87 kvm. - alle beliggende i bygningens nordlige ender - i opgang 2C og 100B 56 stk. 3-vær. lejligheder på 85 - 105 kvm. - fordelt på alle opgangene - undtagen opgang 7B. 15 stk. 4-vær. lejligheder på 101 - 109 kvm. - alle placeret i opgang 100C, tv., samt hele opgang 7B. Ejendommen ligger i 2300 København S - med adresser i henholdsvis: J.C. Christensens Gade 2 A + B + C - stuen til 6. sal Axel Heides Gade 7 A - stuen til 5. sal samt 7B - 1. sal til 5. sal Artillerivej 100 B + C - 1. sal til 5. sal Om ejendommen Projekteringen af Axel Heides Gård begyndte i 2000/2001 og bygningen var klar til indflytning i efteråret 2003. Arkitekten var Søren D. Schmidt Alle lejligheder har altan - der er aflåste gadedøre med dørtelefon - elevator i alle opgangene - alle lejligheder har et mindre rum i aflåst område i kælderen. Ejendommen har et stort fælleslokale, som andelshaverne kan leje efter forudgående bestilling (400,- for 1. dag og 200,- pr. ekstra dag). Der er også en p-kælder med plads til 44 biler (kr. 500,- pr. måned), plads til 10 ladcykler (kr. 125,- pr. måned) samt plads til cykler i øvrigt - men foreningen kan dog ikke garantere, at der ved indflytning er en ledig p-plads. Man skrives i så fald på en venteliste. Hvis du er indehaver af en el-bil, er der mulighed for at få opsat en ladeboks. Pris kr. 200,- ekstra pr. måned + betaling for strømforbruget. I gården er der en græsplæne og en legeplads, der mest er til mindre børn. Der er også et antal borde med faste bænke. Gården er åben ud til den 'grønne kile', der løber mellem Artillerivej og Islands Brygge. Husdyrhold er tilladt - men læs selv de nærmere regler i ejendommens husorden, der findes nederst på siden. I løbet af 2025 er alle lejlighedernes vinduer, der kan åbnes, blevet udskiftet. De nye vinduer er med 3-lags energiruder. Ejendommens energimærkning fra 2026 er: A2010 Netto har en butik i ejendommens stueetage ud mod Artillerivej med indgang fra Axel Heides Gade. Du kan læse mere om ejendommen, lejlighederne og området på foreningens eksterne hjemmeside i linket øverst på siden: (https://axelheides.probo.dk/) Om boligudbyderen Om området",
    "website": "https://axelheides.probo.dk/"
@@ -5128,7 +5128,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 434,
+    "total": 436,
     "public": true
    }
   ],
@@ -5138,7 +5138,7 @@
  "100": {
   "id": 100,
   "url": "https://waitly.eu/da/foreninger/2300-koebenhavn-s/andelsboligforeningen-backersvej-13",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -5348,7 +5348,7 @@
  "104": {
   "id": 104,
   "url": "https://waitly.eu/da/foreninger/2300-koebenhavn-s/a-b-stjernen",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -5562,12 +5562,12 @@
  "108": {
   "id": 108,
   "url": "https://waitly.eu/da/foreninger/2300-koebenhavn-s/a-b-cumberland",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
   "s": "open",
-  "vq": "»Ekstern venteliste« · 165 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 164 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "signup": "https://app.waitly.dk/signup/bf52b27d-3c77-4555-8176-46c09994b887",
   "acc": "alle",
@@ -5575,7 +5575,7 @@
   "note": "",
   "kind": "waitly",
   "facts": {
-   "L": 165,
+   "L": 164,
    "h": 33,
    "desc": "Foreningen består af 33 enkelt eller dobbelt lejligheder. Foreningen har et dejligt gårdmiljø, hvor foreningens medlemmer kan mødes og lave forskellige aktiviteter. Der er mulighed for tøjtørring, solbadning, leg, boldspil, lektielæsning, grill, afslapning, dart eller bare en sludder for en sladder med en nabo. Om området",
    "website": "https://www.ab-cumberland915.dk/"
@@ -5632,7 +5632,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 165,
+    "total": 164,
     "public": true
    }
   ],
@@ -5642,7 +5642,7 @@
  "109": {
   "id": 109,
   "url": "https://waitly.eu/da/foreninger/2300-koebenhavn-s/a-b-den-gule-by",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -5723,19 +5723,19 @@
  "110": {
   "id": 110,
   "url": "https://waitly.eu/da/foreninger/2300-kobenhavn-s/2092-ab-gronlandsgarden",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
   "s": "open",
-  "vq": "»Ekstern venteliste« · 162 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 163 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "acc": "alle",
   "acc_why": null,
   "note": "",
   "kind": "admin",
   "facts": {
-   "L": 162,
+   "L": 163,
    "h": 72
   },
   "pages": [
@@ -5769,7 +5769,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 162,
+    "total": 163,
     "public": true
    }
   ],
@@ -5780,7 +5780,7 @@
  "111": {
   "id": 111,
   "url": "https://waitly.eu/da/foreninger/2300-koebenhavn-s/a-b-groennebo-andelsboligforening-sundbyvester",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -5848,7 +5848,7 @@
  "112": {
   "id": 112,
   "url": "https://waitly.eu/da/foreninger/2300-koebenhavn-s/a-b-halland",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -5916,7 +5916,7 @@
  "113": {
   "id": 113,
   "url": "https://waitly.eu/da/foreninger/2300-koebenhavn-s/a-b-hessensgade-21-m-fl",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -5978,7 +5978,7 @@
  "114": {
   "id": 114,
   "url": "https://waitly.eu/da/foreninger/2300-kobenhavn-s/ab-hveensborg",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -6082,7 +6082,7 @@
  "116": {
   "id": 116,
   "url": "https://waitly.eu/da/foreninger/2450-koebenhavn-sv/a-b-glinkas-rubin",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -6178,12 +6178,12 @@
  "118": {
   "id": 118,
   "url": "https://waitly.eu/da/foreninger/2450-koebenhavn-sv/a-b-enggaarden",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
   "s": "open",
-  "vq": "»Ekstern venteliste« · 250 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 251 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "signup": "https://app.waitly.dk/signup/1b46fe24-5c93-4746-ba49-ca487315a6c7",
   "acc": "alle",
@@ -6191,7 +6191,7 @@
   "note": "",
   "kind": "waitly",
   "facts": {
-   "L": 250,
+   "L": 251,
    "h": 173,
    "desc": "A/B Enggården er en klassisk andelsboligforening beliggende i et attraktivt område i København SV. Ejendommen består af en velholdt murstensbygning med altaner, der giver beboerne mulighed for at nyde udelivet i private rammer. Bygningen har et tidstypisk arkitektonisk udtryk med store vinduer, der sikrer masser af naturligt lys i boligerne. Foreningen har grønne fællesarealer, cykelparkering og en rolig beliggenhed med nem adgang til offentlig transport, indkøbsmuligheder og rekreative områder. Området er ideelt for både familier og singler, der ønsker en bolig tæt på byen, men stadig i et roligt og hyggeligt kvarter.",
    "website": "https://abenggaarden.probo.dk"
@@ -6236,7 +6236,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 250,
+    "total": 251,
     "public": true
    }
   ],
@@ -6310,19 +6310,19 @@
  "121": {
   "id": 121,
   "url": "https://waitly.eu/da/foreninger/1674-koebenhavn-v/a-b-tusindfryd",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
   "s": "open",
-  "vq": "»Ekstern venteliste« · 446 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 447 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "acc": "alle",
   "acc_why": null,
   "note": "",
   "kind": "admin",
   "facts": {
-   "L": 446,
+   "L": 447,
    "h": 30,
    "desc": "A/B Tusindfryd ligger på&nbsp;Enghavevej og Sundevedsgade, i hjertet af Vesterbro. Her får du både hyggeligt lokalmiljø, og pulserende byliv. Området byder på et væld af skønne cafeer, fine specialbutikker, lækre restauranter og masser af indkøbsmuligheder - lige udenfor døren. herfra har du blot 200 meter til metroen på Enghave Plads. Lejlighederne i AB Tusindfryd er generelt i 3 størrelser med følgende andelsværdi og boligafgift:&nbsp;(opdateret den 30-03-2021): Andelsbolig på 35-44 kvm. Andelsværdi mellem kr. 623.000-784.000. Boligafgift pr. mdr. mellem kr. 1.966-2.475. Andelsbolig på 50-56 kvm. Andelsværdi mellem kr. 891.000-997.000. Boligafgift pr. mdr. mellem kr. 2.800-3.150. Andelsbolig på 71-89 kvm. Andelsværdi mellem kr. 1.265.000-1.585.000. Boligafgift pr. mdr. mellem kr. 3.990-5"
   },
@@ -6345,7 +6345,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 446,
+    "total": 447,
     "public": true
    }
   ],
@@ -6406,7 +6406,7 @@
  "123": {
   "id": 123,
   "url": "https://waitly.eu/da/foreninger/1500-koebenhavn-v/andelsboligforeningen-humlegaarden",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "indstilling-procedure",
   "page_vq": "Opskrivning på venteliste sker jf. vedtægter kun ved indstilling fra nuværende andelshavere.",
@@ -6579,7 +6579,7 @@
  "127": {
   "id": 127,
   "url": "https://waitly.eu/da/foreninger/1500-koebenhavn-v/andelsboligforeningen-enghaven",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -6643,7 +6643,7 @@
    {
     "name": "Intern Venteliste",
     "kind": "beboere",
-    "total": 326,
+    "total": 325,
     "public": false
    },
    {
@@ -6691,19 +6691,19 @@
  "129": {
   "id": 129,
   "url": "https://waitly.eu/da/foreninger/1610-koebenhavn-v/gammel-kongevej",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
   "s": "open",
-  "vq": "»37 A - Ekstern venteliste« · 872 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»37 A - Ekstern venteliste« · 873 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (37 A - Ekstern venteliste)",
   "acc": "alle",
   "acc_why": null,
   "note": "",
   "kind": "admin",
   "facts": {
-   "L": 872,
+   "L": 873,
    "h": 50,
    "desc": "Andelsboligforeningen ligger på Gammel Kongevej, en af Københavns mest attraktive adresser. Det er et skønt område med masser af muligheder og god plads til både børnefamilier eller unge par. Området byder på grønne oaser, hyggelige cafeer og lækre restauranter. Foreningen blev stiftet i 1988 og rummer 50 lejligheder og ligger i en fin ældre ejendom. Der er et gennemsnitligt salg på 5 boliger om året."
   },
@@ -6732,7 +6732,7 @@
    {
     "name": "37 A - Ekstern venteliste",
     "kind": "alle",
-    "total": 872,
+    "total": 873,
     "public": true
    }
   ],
@@ -6743,7 +6743,7 @@
  "130": {
   "id": 130,
   "url": "https://waitly.eu/da/foreninger/1650-koebenhavn-v/a-b-isto",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -6843,7 +6843,7 @@
  "132": {
   "id": 132,
   "url": "https://waitly.eu/da/foreninger/1726-kobenhavn-v/ab-arkonagade-6-8",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -6907,7 +6907,7 @@
  "133": {
   "id": 133,
   "url": "https://waitly.eu/da/foreninger/1754-koebenhavn-v/a-b-baghuset",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -7009,7 +7009,7 @@
  "135": {
   "id": 135,
   "url": "https://waitly.eu/da/foreninger/1656-kobenhavn-v/1908-ab-gasvaerksvej-12-m-fl",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -7055,7 +7055,7 @@
  "136": {
   "id": 136,
   "url": "https://waitly.eu/da/foreninger/1700-koebenhavn-v/a-b-halmtorvet-36-42",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -7126,7 +7126,7 @@
  "137": {
   "id": 137,
   "url": "https://waitly.eu/da/foreninger/1650-koebenhavn-v/a-b-istegade-140-mysundegade-26-30",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -7274,12 +7274,12 @@
  "141": {
   "id": 141,
   "url": "https://waitly.eu/da/foreninger/2100-koebenhavn-oe/a-b-taasingegaard",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
   "s": "open",
-  "vq": "»Ekstern venteliste« · 565 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 566 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "signup": "https://app.waitly.dk/signup/567fd210-e2f3-49a2-8a99-6b5e3b527662",
   "acc": "alle",
@@ -7287,7 +7287,7 @@
   "note": "",
   "kind": "waitly",
   "facts": {
-   "L": 565,
+   "L": 566,
    "h": 84,
    "desc": "Om området Andelsboligforeningen Tåsingegård ligger på Ydre Østerbro, tæt på både Poul Henningsens Plads og Vibenshus Runddel metrostationer. Området byder på mange butikker, cafeer og restauranter. Foreningen ligger ud til det klimatilpassede byrum Tåsinge Plads, i gåafstand til Fælledparken og Kildevældsparken og blot fem minutters cykeltur til Svanemøllen Strand. Om foreningen Foreningen består af 84 lejligheder beliggende i en 100 år gammel, men meget velholdt, bygning. Flere af lejlighederne har ny altan ud mod gaden og/eller ud mod det store grønne gårdmiljø, der også indeholder en ny stor legeplads."
   },
@@ -7331,7 +7331,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 565,
+    "total": 566,
     "public": true
    }
   ],
@@ -7341,12 +7341,12 @@
  "142": {
   "id": 142,
   "url": "https://waitly.eu/da/foreninger/2100-koebenhavn-oe/a-b-oebrocentret",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
   "s": "open",
-  "vq": "»Ekstern venteliste« · 398 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 397 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "signup": "https://app.waitly.dk/signup/5df967e4-ce6f-44db-ba60-d2a4401ccbf8",
   "acc": "alle",
@@ -7354,7 +7354,7 @@
   "note": "",
   "kind": "waitly",
   "facts": {
-   "L": 398,
+   "L": 397,
    "h": 201,
    "desc": "A/B Øbrocentret blev etableret ved den stiftende generalforsamling d. 6. februar 2007 og råder over 207 boliger. I ejendommen findes flere typer lejligheder mellem 25 - 128 m2. Der er pt. 200 andelshavere, 7 lejere samt 11 erhvervslejemål. A/B Øbrocentret består af 4 bygninger: ØSTHUSET ligger langs Østerbrogade - med erhvervslejemål i stueetagen og beboelse på 1. - 4. sal. Adresserne er Østerbrogade 111 og 117, 2100 København Ø. VESTHUSET med erhvervslejemål i stueetagen og beboelsen på 1. - 7. sal. Adresserne er Østerbrogade 113 og 115 samt Langesund 8 og 10, 2100 København Ø. Der er en fælles taghave. Generel information om den interne venteliste: Som andelshaver skal du skrive dig op på den interne venteliste, for at kunne købe en anden andel internt i foreningen. Når du køber en andel via den interne liste, så skal du fraflytte og sælge den andel du bor i, da det ikke er tilladt at eje flere andele i foreningen. Hvis du er interesseret i at købe din nabolejlighed, med henblik på sammenlægning, så skal du skrive dig op på sammenlægningsventelisten. Når din nabolejlighed bliver udbudt til salg, så notere du blot at du interesseret med henblik på sammenlægning. Du kan finde mere info om sammenlægning på Probo. Når du køber via den interne venteliste, så bruger du din plads ventelisten og skal skrive dig op på ny, for at kunne byde igen. Når du takker ja til en andel og får den tilbudt, så bruger du din plads på ventelisten, også selvom du senere i processen afslår, fx pga. manglende bankgodkendelse. Du kan selv indstille dine kriterier på Waitly, i forhold til m2, antal værelser og etage. På Waitly er det også muligt, selv at sætte sig aktiv eller passiv. Der er ikke en begrænsning på hvor mange lejligheder du kan afslå, når du er opskrevet. Det koster pt. kr. 250 pr. år at stå på listen. Man betaler ventelistegebyret ved opskrivningen, og næste opkrævning sker én gang om året. Hvis du fraflytter foreningen, så er det ikke muligt at bibeholde sin plads på den interne venteliste. Du kan i stedet enten indstilles af en andelshaver, for at blive opskrevet på indstillingsventelisten/relationsventelisten, eller opskrives på den eksterne venteliste. Ancienniteten kan ikke overflyttes fra den interne til en anden venteliste. Det er meget forskelligt hvor mange lejligheder der kommer til salg om året, og derfor kan hverken bestyrelsen eller ØENS give et bud på hvor længe du skal vente. Generel information om indstillingsventeliste/relationsventeliste: Du kan selv indstille dine kriterier på Waitly, i forhold til m2, antal værelser og etage. På Waitly er det også muligt selv at sætte sig aktiv eller passiv. Der er ikke en begrænsning på hvor mange lejligheder du kan afslå, når du er opskrevet. Når du takker ja til en andel og får den tilbudt, så bruger du din plads på ventelisten, også selvom du senere i processen afslår, fx pga. manglende bankgodkendelse. Du beholder din plads på indstillingsventelisten/relationsventelisten, også selv om den der har in",
    "website": "https://obrocentret.dk/"
@@ -7399,7 +7399,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 398,
+    "total": 397,
     "public": true
    }
   ],
@@ -7509,12 +7509,12 @@
  "145": {
   "id": 145,
   "url": "https://waitly.eu/da/foreninger/2100-koebenhavn-oe/a-b-victor-bendix",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
   "s": "open",
-  "vq": "»Ekstern venteliste« · 266 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 265 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "signup": "https://app.waitly.dk/signup/53c2cb9b-0076-4b0e-b865-8c9b116fb093",
   "acc": "alle",
@@ -7522,7 +7522,7 @@
   "note": "",
   "kind": "waitly",
   "facts": {
-   "L": 266,
+   "L": 265,
    "desc": "AB Victor Bendix er en lille hyggelig forening beliggende på det ydre Østerbro. Vi har 30 lejligheder, hvoraf de 6 stadig er lejere. De lejligheder bliver solgt til andel i takt med at de fraflyttes. Vi har 5 typer lejligheder, men de fleste er på 76 kvadratmeter og med 3 værelser. Der er dejlige syd-vest vendte altaner mod gården til alle lejligheder.",
    "website": "https://abvictorbendix.probo.dk/"
   },
@@ -7566,7 +7566,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 266,
+    "total": 265,
     "public": true
    }
   ],
@@ -7575,14 +7575,14 @@
  },
  "146": {
   "s": "open",
-  "vq": "»Ekstern venteliste« · 236 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 237 opskrivninger · »Tilmeld dig listen«",
   "url": "https://waitly.eu/da/foreninger/2100-kobenhavn/2030-ab-haraldsgarden",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "acc": "alle",
   "note": "",
   "id": 146,
   "facts": {
-   "L": 236,
+   "L": 237,
    "h": 73,
    "desc": "Andelsforeningen Haraldsgården er en attraktiv og veldrevet ejendom beliggende i et roligt og centralt område på Ragnagade 28-30 og Haraldsgade 78-88, 2100 Østerbro. Ejendommen er fra 1915 og ligger i en karré bestående af flere andelsforeninger, med et fælles aflåst gårdlaug. I midten af gården ligger et stort fællesareal med borde og bænke.&nbsp;&nbsp; Foreningen omfatter&nbsp; 73 andelsboliger , fordelt på&nbsp; 5 etager &nbsp;– fra stueetagen til 4. sal. Der er ingen elevator. Boligerne varierer i størrelse og indretning, med lejligheder fra&nbsp; 2 til 4/5 værelser &nbsp;og et areal på mellem&nbsp; 42 m² og ca. 133 m² . Der er derfor både plads til singler, par og familier. Der sker typisk omkring&nbsp;6 salg om året , og interessen for boligerne i Haraldsgården er stor. Den månedlige"
   },
@@ -7601,19 +7601,19 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 236,
+    "total": 237,
     "public": true
    }
   ],
   "signup": "https://app.waitly.dk/signup/03aa36a3-e829-4662-9056-1754b1df1d01",
   "home": "https://abharaldsgaarden.probo.dk/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "147": {
   "id": 147,
   "url": "https://waitly.eu/da/foreninger/2100-koebenhavn-oe/a-b-borgervangen",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -7670,7 +7670,7 @@
    {
     "name": "Relations venteliste",
     "kind": "relation",
-    "total": 38,
+    "total": 37,
     "public": false
    },
    {
@@ -7686,7 +7686,7 @@
  "148": {
   "id": 148,
   "url": "https://waitly.eu/da/foreninger/2100-koebenhavn-oe/a-b-classensgade-43-45",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -7747,12 +7747,12 @@
  "149": {
   "id": 149,
   "url": "https://waitly.eu/da/foreninger/2100-koebenhavn-oe/a-b-middelfartsgaarden",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
   "s": "open",
-  "vq": "»Ekstern venteliste« · 1286 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 1290 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "signup": "https://app.waitly.dk/signup/6133a319-944a-4246-88f9-9882822ea379",
   "acc": "alle",
@@ -7763,7 +7763,7 @@
    "h": 114,
    "fee": "250,-",
    "wait": "2-3 år",
-   "L": 1286,
+   "L": 1290,
    "desc": "Ejendommen består af 117 boliger, og andelsforeningen har et gennemsnitligt salg på 12 boliger om året. Foreningen består af: Ringkøbinggade 1-5, Vardegade 22-24, Holstebrogade 7-9 og Middelfartgade 6-10. Der er både 1-,2-, og 3-værelses lejligheder, og dertil kommer et par sammenlagte lejligheder i forskellige størrelser. Derudover har foreningen en stor dejlig gård. Og legeplads til børnene. Der er enkelte lejelejligheder i foreningen, som sættes til salg når de fraflyttes af lejer. Om området",
    "website": "https://www.middelfartsgaarden.dk/"
   },
@@ -7810,7 +7810,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 1286,
+    "total": 1290,
     "public": true
    }
   ],
@@ -7820,7 +7820,7 @@
  "150": {
   "id": 150,
   "url": "https://waitly.eu/da/foreninger/2500-valby/a-b-dahlia-hus",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -7947,7 +7947,7 @@
  "153": {
   "id": 153,
   "url": "https://waitly.eu/da/foreninger/2500-valby/a-b-remisen",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -8041,7 +8041,7 @@
  "155": {
   "id": 155,
   "url": "https://waitly.eu/da/foreninger/2500-valby/1938-andelsboligforeningen-iris-hus-tarnet",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -8093,7 +8093,7 @@
  "156": {
   "id": 156,
   "url": "https://waitly.eu/da/foreninger/2500-valby/a-b-iris-hus-karreen",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -8155,7 +8155,7 @@
  "157": {
   "id": 157,
   "url": "https://waitly.eu/da/foreninger/2500-valby/a-b-tvegaarden",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -8249,7 +8249,7 @@
  "159": {
   "id": 159,
   "url": "https://waitly.eu/da/foreninger/2500-valby/2039-ab-bronshave",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -8348,7 +8348,7 @@
  "161": {
   "id": 161,
   "url": "https://waitly.eu/da/foreninger/2720-vanloese/a-b-kastanien",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -8394,7 +8394,7 @@
    {
     "name": "Intern venteliste",
     "kind": "beboere",
-    "total": 5,
+    "total": 6,
     "public": false
    },
    {
@@ -8410,7 +8410,7 @@
  "162": {
   "id": 162,
   "url": "https://waitly.eu/da/foreninger/2720-vanloese/andelsboligforeningen-vanloesegaard",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -8467,12 +8467,12 @@
  "163": {
   "id": 163,
   "url": "https://waitly.eu/da/foreninger/2720-vanloese/a-b-bakkegaarden",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
   "s": "open",
-  "vq": "»Ekstern venteliste« · 226 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 225 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "signup": "https://app.waitly.dk/signup/6b92d3f9-9963-4e6c-b6f9-bc2620a2c78b",
   "acc": "alle",
@@ -8480,7 +8480,7 @@
   "note": "",
   "kind": "waitly",
   "facts": {
-   "L": 226,
+   "L": 225,
    "h": 113,
    "desc": "Se foreningens hjemmeside.",
    "website": "https://abbakkegaarden.probo.dk/"
@@ -8531,7 +8531,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 226,
+    "total": 225,
     "public": true
    }
   ],
@@ -8603,7 +8603,7 @@
  "165": {
   "id": 165,
   "url": "https://waitly.eu/da/foreninger/2720-vanlose/ab-a-f-beyersvej-17",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -8647,7 +8647,7 @@
  "166": {
   "id": 166,
   "url": "https://waitly.eu/da/foreninger/2720-vanloese/a-b-gennemloebet-1-11",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -8708,7 +8708,7 @@
  "167": {
   "id": 167,
   "url": "https://waitly.eu/da/foreninger/2700-broenshoej/a-b-broenshoej-torv",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -8863,7 +8863,7 @@
  "170": {
   "id": 170,
   "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/andelsboligforeningen-alleparken-v",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -8910,7 +8910,7 @@
  "171": {
   "id": 171,
   "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-bentzonsvej-16",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -8985,7 +8985,7 @@
  "172": {
   "id": 172,
   "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-bentzonsvej-38-til-44",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -9101,7 +9101,7 @@
  "174": {
   "id": 174,
   "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-howitzvej-63-til-65",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -9149,7 +9149,7 @@
  "175": {
   "id": 175,
   "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/andelsboligforeningen-landmark",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -9314,7 +9314,7 @@
  "179": {
   "id": 179,
   "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/andelsboligforeningen-bomhoffs-have",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -9394,7 +9394,7 @@
  "181": {
   "id": 181,
   "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/2016-ab-den-kongelige-familie",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -9455,7 +9455,7 @@
  "182": {
   "id": 182,
   "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-dronning-olgas-vej-55-og-55a",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -9534,7 +9534,7 @@
  "184": {
   "id": 184,
   "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-falkonerhjoernet",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -9614,7 +9614,7 @@
  "186": {
   "id": 186,
   "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-folkvarsvej-11-13-frederiksberg",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -9662,7 +9662,7 @@
  "187": {
   "id": 187,
   "url": "https://waitly.eu/da/foreninger/1904-frederiksberg/a-b-forhaabningsholms-alle-35-39",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -9757,7 +9757,7 @@
  "189": {
   "id": 189,
   "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-frederik",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -9846,7 +9846,7 @@
  "191": {
   "id": 191,
   "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/gl-kongevej-179-allegade-28a-b",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -9893,7 +9893,7 @@
  "192": {
   "id": 192,
   "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-godthaabsvej-24",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -10073,7 +10073,7 @@
  "196": {
   "id": 196,
   "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-holger-danske-frederiksberg",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -10171,7 +10171,7 @@
  "198": {
   "id": 198,
   "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/andelsboligforeningen-j-m-thielesvej-11-til-17",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -10368,7 +10368,7 @@
  "202": {
   "id": 202,
   "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-langelandsvej-15",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -10647,7 +10647,7 @@
  "206": {
   "id": 206,
   "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-lyoevej-sprogoevej",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -10703,7 +10703,7 @@
  "207": {
   "id": 207,
   "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-marienborg",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -10771,7 +10771,7 @@
  "208": {
   "id": 208,
   "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-marienborg",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -10838,7 +10838,7 @@
  "209": {
   "id": 209,
   "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-mariendalsvej-58-til-60",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -10950,7 +10950,7 @@
  "212": {
   "id": 212,
   "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-nifa",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -11066,7 +11066,7 @@
  "214": {
   "id": 214,
   "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/andelsboligforeningen-noras-lyst",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -11301,7 +11301,7 @@
  "220": {
   "id": 220,
   "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/andelsboligforeningen-prinsesse-maries-alle-12",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -11413,7 +11413,7 @@
  "223": {
   "id": 223,
   "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-schneeklothsgaarden",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -11461,7 +11461,7 @@
  "224": {
   "id": 224,
   "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/1940-ab-soho",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -11594,7 +11594,7 @@
  "227": {
   "id": 227,
   "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-stjernebo",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -11733,7 +11733,7 @@
  "230": {
   "id": 230,
   "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-tove",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -11781,7 +11781,7 @@
  "231": {
   "id": 231,
   "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-ved-fuglebakken",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -11843,7 +11843,7 @@
  "232": {
   "id": 232,
   "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/a-b-vesterbrogade-176-kochsvej-44-46",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -11994,7 +11994,7 @@
  "235": {
   "id": 235,
   "url": "https://waitly.eu/da/foreninger/1819-frederiksberg-c/ab-vaernedamsvej-5-5b",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -12199,7 +12199,7 @@
  "240": {
   "id": 240,
   "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/andelsboligforeningen-bulowsvej-48-a-til-b",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -13248,7 +13248,7 @@
  "276": {
   "id": 276,
   "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-allegade-15-17",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -13346,7 +13346,7 @@
  "278": {
   "id": 278,
   "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/andelsboligforeningen-alleparken-v",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -14638,7 +14638,7 @@
  "318": {
   "id": 318,
   "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/andelsboligforeningen-bulowsvej-48-a-til-b",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -15391,7 +15391,7 @@
  "346": {
   "id": 346,
   "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-falken",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -15872,7 +15872,7 @@
  "361": {
   "id": 361,
   "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-finsensvej-frederiksberg",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -17398,7 +17398,7 @@
  "411": {
   "id": 411,
   "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/ab-gammel-kongevej-167",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -18601,7 +18601,7 @@
  "453": {
   "id": 453,
   "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/halls-alle-1-og-1a",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -18745,7 +18745,7 @@
  "457": {
   "id": 457,
   "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/andelsboligforeningen-havehuset-h-c-oersteds-vej-29a-og-b",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -19271,7 +19271,7 @@
  "474": {
   "id": 474,
   "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-holger-danskes-vej-4-til-10",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -21307,7 +21307,7 @@
  "539": {
   "id": 539,
   "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-lollandsvej-35-39-frederiksberg",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -22133,7 +22133,7 @@
  "567": {
   "id": 567,
   "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-moltkeshave-8",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -23473,7 +23473,7 @@
  "614": {
   "id": 614,
   "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-nyelandsvej-38",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -24031,7 +24031,7 @@
  "633": {
   "id": 633,
   "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/andelsboligforeningen-ab-platanvej-32",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -24192,7 +24192,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "638": {
@@ -25025,7 +25025,7 @@
  "669": {
   "id": 669,
   "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/andelsboligforeningen-sagasvej-12-16-frederiksberg",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -26325,7 +26325,7 @@
  "713": {
   "id": 713,
   "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/andelsboligforeningen-steenstrups-alle-13",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -26784,7 +26784,7 @@
  "727": {
   "id": 727,
   "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/andelsboligforeningen-svanhaab",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -28398,12 +28398,12 @@
  "781": {
   "id": 781,
   "url": "https://waitly.eu/da/foreninger/2100-kobenhavn-o/2032-ab-bellmansgade-7-37",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
   "s": "open",
-  "vq": "»Relationsventeliste« · 150 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Relationsventeliste« · 148 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Relationsventeliste)",
   "signup": "https://app.waitly.dk/signup/63298eef-1d21-4522-95f5-991b2045f3e8",
   "acc": "relation",
@@ -28414,7 +28414,7 @@
    "h": 237,
    "desc": "A/B Bellmansgade er en andelsboligforening på Østerbro, tæt ved Svanemøllen station og Svanemøllestranden. Med perfekt placering tæt på både vand og by. I området finder du et utal af hyggelige cafeer, lækre restauranter og dejlige grønne pladser. De fleste boliger er på 3 værelser og har 81 kvm. eller 84 kvm. Der gælder følgende regler for den eksterne liste: ○ Man kan kun blive opskrevet på ventelisten på anbefaling af en andelshaver. ○ Er man en af de første 15 på ventelisten, kan man kun se nej 3 gange. Derefter bliver man smidt ud af listen. Svarer man ikke tæller dette også som et nej ○ Hvis man er et par, der skal købe lejligheden sammen skal begge navne være opskrevet ved tilmeldingen (dog kan der kun angives en e-mail adresse ved tilmeldingen). ○ Det er IKKE muligt at stå som passiv, når man er opskrevet på ventelisten. ○ Man kan IKKE ønske bestemte lejligheder, hverken størrelse, etage eller husnr. – dette gælder dog ikke for 1 værelses lejlighederne. ○ Lejligheder på mere end 3 værelser sælges kun internt i ejendommen. Om boligudbyderen Om området",
    "website": "https://bellmansgade.dk/",
-   "L": 150
+   "L": 148
   },
   "pages": [
    {
@@ -28450,7 +28450,7 @@
    {
     "name": "Relationsventeliste",
     "kind": "relation",
-    "total": 150,
+    "total": 148,
     "public": true
    }
   ],
@@ -28460,7 +28460,7 @@
  "782": {
   "id": 782,
   "url": "https://waitly.eu/da/foreninger/2100-koebenhavn-oe/andelsboligforeningen-blegdammen",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -28499,7 +28499,7 @@
  "783": {
   "id": 783,
   "url": "https://waitly.eu/da/foreninger/1000-koebenhavn-k/andelsboligforeningen-amaliegade-26-til-36",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -28579,7 +28579,7 @@
  "785": {
   "id": 785,
   "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/andelsboligforeningen-bjerring-hus",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -28627,7 +28627,7 @@
  "786": {
   "id": 786,
   "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/andelsboligforeningen-blaagaards-plads-8-10",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -28684,7 +28684,7 @@
  "787": {
   "id": 787,
   "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/andelsboligforening-borupgaard",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -28987,7 +28987,7 @@
  "794": {
   "id": 794,
   "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/andelsboligforeningen-hans-tavsensgaard",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -29026,7 +29026,7 @@
  "795": {
   "id": 795,
   "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/andelsboligforeningen-haraldshus",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -29074,7 +29074,7 @@
  "796": {
   "id": 796,
   "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/andelsboligforeningen-haraldsteds",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -29129,7 +29129,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "798": {
@@ -29178,7 +29178,7 @@
  "799": {
   "id": 799,
   "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/andelsboligforeningen-holtehus",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -29299,7 +29299,7 @@
  "802": {
   "id": 802,
   "url": "https://waitly.eu/da/foreninger/2200-kobenhavn-n/2024-ab-jagtvej-59-a-c",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -29345,7 +29345,7 @@
  "803": {
   "id": 803,
   "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/andelsboligforeningen-jaeger",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -29536,7 +29536,7 @@
  "807": {
   "id": 807,
   "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/a-b-nannasgaard",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -29603,7 +29603,7 @@
  "808": {
   "id": 808,
   "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/andelsboligforeningen-noerrefaber",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -29782,7 +29782,7 @@
  "812": {
   "id": 812,
   "url": "https://waitly.eu/da/foreninger/2200-kobenhavn-n/1910-ab-peter-faber",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -29891,7 +29891,7 @@
  "814": {
   "id": 814,
   "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/andelsboligforeningen-peter-fabers-gade-5-19",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "closed",
   "page_rule": "lukket-tekst",
   "page_vq": "Ekstern venteliste (lukket for optag)",
@@ -30024,7 +30024,7 @@
  "817": {
   "id": 817,
   "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/andelsboligforeningen-stefanshuus",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -30072,7 +30072,7 @@
  "818": {
   "id": 818,
   "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/andelsboligforeningen-tagahus",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -30111,7 +30111,7 @@
  "819": {
   "id": 819,
   "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/a-b-thor-mimer",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -30181,7 +30181,7 @@
  "820": {
   "id": 820,
   "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/a-b-thorsborg",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -30229,7 +30229,7 @@
  "821": {
   "id": 821,
   "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/andelsboligforeningen-thorsgade-3-til-13",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -30341,7 +30341,7 @@
  "824": {
   "id": 824,
   "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/a-b-toemrerbo",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -30421,7 +30421,7 @@
  "825": {
   "id": 825,
   "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/andelsboligforeningen-valhalla",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -30460,7 +30460,7 @@
  "826": {
   "id": 826,
   "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/andelsboligforeningen-virkliheden",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -30515,13 +30515,13 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "828": {
   "id": 828,
   "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/andelsboligforeningen-wesselsgade-15a-og-15b",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -30568,19 +30568,19 @@
  "829": {
   "id": 829,
   "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/a-b-wiliansgaard",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
   "s": "open",
-  "vq": "»Ekstern venteliste« · 407 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 408 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "acc": "alle",
   "acc_why": null,
   "note": "",
   "kind": "admin",
   "facts": {
-   "L": 407,
+   "L": 408,
    "h": 28,
    "desc": "Andelsboligforeningen består af 31 lejligheder, hvoraf 28 er andelsboliger og 3 er lejeboliger. Der er 20 lejligheder beliggende på Griffenfeldsgade 3, 3 hjørnelejligheder på Nørrebrogade 53B og 8 lejligheder på Nørrebrogade 53A. Herudover råder vi over 2 erhvervslejemål og en parkeringskælder. Obs: Foreningen er røgfri, hvilket betyder at der ikke må ryges i lejlighederne. Foreningen består af lejligheder i størrelserne 93 m2, 99 m2, 104 m2 og 213 m2. Det er muligt at leje P-Plads i kælderen, også for eksterne."
   },
@@ -30603,7 +30603,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 407,
+    "total": 408,
     "public": true
    }
   ],
@@ -30682,7 +30682,7 @@
  "831": {
   "id": 831,
   "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/a-b-aabo",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -30727,7 +30727,7 @@
    {
     "name": "Intern venteliste",
     "kind": "beboere",
-    "total": 26,
+    "total": 27,
     "public": false
    },
    {
@@ -30750,7 +30750,7 @@
  "832": {
   "id": 832,
   "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/andelsboligforeningen-aagade-136",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -30873,7 +30873,7 @@
  "835": {
   "id": 835,
   "url": "https://waitly.eu/da/foreninger/2100-koebenhavn-oe/andelsboligforeningen-den-toerre-side",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -30938,7 +30938,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "837": {
@@ -30961,13 +30961,13 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "838": {
   "id": 838,
   "url": "https://waitly.eu/da/foreninger/2100-koebenhavn-oe/a-b-hesselminde",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -31029,7 +31029,7 @@
  "839": {
   "id": 839,
   "url": "https://waitly.eu/da/foreninger/2100-koebenhavn-oe/andelsboligforeningen-hesseloegaard-oesterbro",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -31117,7 +31117,7 @@
  "841": {
   "id": 841,
   "url": "https://waitly.eu/da/foreninger/2100-koebenhavn-oe/a-b-holsteinsgade-30-lipkesgade-30",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -31175,7 +31175,7 @@
  "842": {
   "id": 842,
   "url": "https://waitly.eu/da/foreninger/2100-koebenhavn-oe/andelsboligforeningen-holsteinsgade-5",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -31266,7 +31266,7 @@
  "844": {
   "id": 844,
   "url": "https://waitly.eu/da/foreninger/2100-koebenhavn-oe/a-b-korsoergaarden",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -31345,7 +31345,7 @@
  "846": {
   "id": 846,
   "url": "https://waitly.eu/da/foreninger/2100-koebenhavn-oe/andelsboligforeningen-lincoln",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -31425,7 +31425,7 @@
  "848": {
   "id": 848,
   "url": "https://waitly.eu/da/foreninger/2100-koebenhavn-oe/a-b-nordre-frihavnsgade-12",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -31618,7 +31618,7 @@
  "852": {
   "id": 852,
   "url": "https://waitly.eu/da/foreninger/2100-kobenhavn-o/ab-ringkobinggarden",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -31676,7 +31676,7 @@
  "853": {
   "id": 853,
   "url": "https://waitly.eu/da/foreninger/2100-koebenhavn-oe/andelsboligforeningen-ryesgade-114",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -31724,19 +31724,19 @@
  "854": {
   "id": 854,
   "url": "https://waitly.eu/da/foreninger/2100-kobenhavn/2040-ab-ryparken",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
   "s": "open",
-  "vq": "»Ekstern interesseliste« · 354 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern interesseliste« · 353 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern interesseliste)",
   "acc": "alle",
   "acc_why": null,
   "note": "",
   "kind": "waitly",
   "facts": {
-   "L": 354,
+   "L": 353,
    "h": 402,
    "desc": "Fotos: Møgelhøj Arkitekter/Fotograf Kim Orneborg. !!OBS!! Frit salg går forud for den eksterne interesseliste i denne forening! Andelsboligforeningen Ryparken er en forening beliggende på ydre Østerbro. Foreningen består af 11 boligblokke opført i årene 1933 - 1934 og råder over 402 andele og tre erhvervslejemål. Blokkene er tegnet af forskellige arkitekter, og har derfor mange forskellige indretninger og findes i forskellige størrelse rådene fra 55 m2 til 67 m2 med en enkelt sammenlagt lejlighed på 112 m2."
   },
@@ -31774,7 +31774,7 @@
    {
     "name": "Ekstern interesseliste",
     "kind": "alle",
-    "total": 354,
+    "total": 353,
     "public": true
    }
   ],
@@ -31785,7 +31785,7 @@
  "855": {
   "id": 855,
   "url": "https://waitly.eu/da/foreninger/2100-koebenhavn-oe/a-b-silkeborggade-4-gl-kalkbraenderivej-20",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -31833,7 +31833,7 @@
  "856": {
   "id": 856,
   "url": "https://waitly.eu/da/foreninger/2100-koebenhavn-oe/a-b-strand",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -31907,7 +31907,7 @@
  "857": {
   "id": 857,
   "url": "https://waitly.eu/da/foreninger/2100-koebenhavn-oe/andelsboligforeningen-strandbo-1",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -31955,7 +31955,7 @@
  "858": {
   "id": 858,
   "url": "https://waitly.eu/da/foreninger/2100-kobenhavn-o/2017-ab-viben",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -32129,7 +32129,7 @@
  "862": {
   "id": 862,
   "url": "https://waitly.eu/da/foreninger/2100-koebenhavn-oe/andelsboligforeningen-thyra-koebenhavn",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -32167,7 +32167,7 @@
  "863": {
   "id": 863,
   "url": "https://waitly.eu/da/foreninger/2100-koebenhavn-oe/a-b-trekanten",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -32227,7 +32227,7 @@
  "864": {
   "id": 864,
   "url": "https://waitly.eu/da/foreninger/2100-kobenhavn-o/2033-ab-venneminde",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -32268,7 +32268,7 @@
    {
     "name": "Børneventeliste",
     "kind": "relation",
-    "total": 44,
+    "total": 43,
     "public": false
    },
    {
@@ -32285,7 +32285,7 @@
  "865": {
   "id": 865,
   "url": "https://waitly.eu/da/foreninger/2100-koebenhavn-oe/andelsboligforeningen-venneminde",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -32340,7 +32340,7 @@
  "867": {
   "id": 867,
   "url": "https://waitly.eu/da/foreninger/2100-koebenhavn-oe/a-b-vibensgaard",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -32516,7 +32516,7 @@
  "871": {
   "id": 871,
   "url": "https://waitly.eu/da/foreninger/1428-koebenhavn-k/a-b-brandes-minde",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -32662,7 +32662,7 @@
  "876": {
   "id": 876,
   "url": "https://waitly.eu/da/foreninger/1366-koebenhavn-k/a-b-gyldenloeve",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
@@ -32724,7 +32724,7 @@
  "877": {
   "id": 877,
   "url": "https://waitly.eu/da/foreninger/1000-koebenhavn-k/andelsboligforeningen-halvtolv",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -32920,7 +32920,7 @@
  "883": {
   "id": 883,
   "url": "https://waitly.eu/da/foreninger/1000-koebenhavn-k/n-s-noerre-soegade-25a-c",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -33107,12 +33107,12 @@
  "889": {
   "id": 889,
   "url": "https://waitly.eu/da/foreninger/1416-koebenhavn-k/a-b-sankt-annae-gade-33-35",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "open",
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
   "s": "open",
-  "vq": "»Relations venteliste« · 30 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Relations venteliste« · 29 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Relations venteliste)",
   "signup": "https://app.waitly.dk/signup/081f0fb0-13be-44d4-86be-ee7d5fd4506a",
   "acc": "relation",
@@ -33123,7 +33123,7 @@
    "h": 24,
    "desc": "A/B Sankt Annæ Gade 33-35 er en lille hyggelig forening centralt på Christianshavn. Foreningen ligger i smukke bygninger med udsigt til Vor Frelsers Kirke. Lejlighederne er på mellem 2 - 6 værelser og går op til 4 sal. Man kan kun blive opskrevet i vores andelsforening hvis en andelhavere i foreningen indstillinger én. Andelshavere i foreningen kan kun have to indstillet på listen. Så hvis man ikke kender nogen i foreningen skal man ikke anmode om opskrivning på ventelisten. Om boligudbyderen Om området",
    "website": "https://st-ag.probo.dk",
-   "L": 30
+   "L": 29
   },
   "pages": [
    {
@@ -33159,7 +33159,7 @@
    {
     "name": "Relations venteliste",
     "kind": "relation",
-    "total": 30,
+    "total": 29,
     "public": true
    }
   ],
@@ -33611,7 +33611,7 @@
  "1011": {
   "id": 1011,
   "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/andelsboligforeningen-svanhaab",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "page_status": "nv",
   "page_rule": "ingen statustekst",
   "page_vq": null,
@@ -33717,7 +33717,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6152": {
@@ -33740,7 +33740,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6150": {
@@ -33764,7 +33764,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6151": {
@@ -33788,7 +33788,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6153": {
@@ -33812,7 +33812,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6155": {
@@ -33836,7 +33836,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6156": {
@@ -33860,7 +33860,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6157": {
@@ -33884,7 +33884,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6158": {
@@ -33908,7 +33908,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6160": {
@@ -33932,7 +33932,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6159": {
@@ -33956,7 +33956,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6162": {
@@ -33980,7 +33980,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6164": {
@@ -34004,7 +34004,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6167": {
@@ -34027,7 +34027,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6169": {
@@ -34050,7 +34050,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6170": {
@@ -34073,7 +34073,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6171": {
@@ -34095,7 +34095,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6172": {
@@ -34118,7 +34118,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5949": {
@@ -34173,7 +34173,7 @@
   ],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5092": {
@@ -34222,19 +34222,19 @@
   ],
   "signup": "https://app.waitly.dk/signup/8a427efa-5f2c-4d77-a9ce-94deec83dab6",
   "home": "https://vesterbrogade141.probo.dk/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "7123": {
   "s": "open",
-  "vq": "»Ekstern venteslite« · 37 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteslite« · 38 opskrivninger · »Tilmeld dig listen«",
   "url": "https://waitly.eu/da/foreninger/1624-kobenhavn-v/2123-ab-brorson",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteslite)",
   "acc": "alle",
   "note": "",
   "id": 7123,
   "facts": {
-   "L": 37,
+   "L": 38,
    "h": 5,
    "desc": "A/B Brorson er en mindre andelsboligforening i en velholdt ejendom opført i 1885 på Brorsonsgade, placeret mellem Vesterbrogade og Frederiksberg Allé med kort gåafstand til både metrostationerne ved Frederiksberg Allé og Enghave Plads."
   },
@@ -34253,13 +34253,13 @@
    {
     "name": "Ekstern venteslite",
     "kind": "alle",
-    "total": 37,
+    "total": 38,
     "public": true
    }
   ],
   "signup": "https://app.waitly.dk/signup/85390dd4-160a-46bb-841a-cd840c0510d0",
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6909": {
@@ -34290,7 +34290,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/647f02e3-70fa-4b69-bd1d-b9a70fc7e6a0",
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5819": {
@@ -34326,7 +34326,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/a9980a56-388a-48d3-b616-66501a161913",
   "home": "https://abrev12.probo.dk/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5141": {
@@ -34363,7 +34363,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/94dbc209-1c7a-4058-9f7b-2448ff524444",
   "home": "https://ablillecolbjoernsensgade6-10.probo.dk/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5137": {
@@ -34400,7 +34400,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/98209ddf-d04d-400d-aec2-49e080039032",
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5049": {
@@ -34437,7 +34437,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/b0ee0666-5748-404b-905c-232f73742e92",
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "7138": {
@@ -34467,7 +34467,7 @@
   ],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5131": {
@@ -34509,7 +34509,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/0037d851-0bd7-485b-b122-7f8f93feff1d",
   "home": "https://mysundegade15-17.probo.dk/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "7023": {
@@ -34546,7 +34546,7 @@
   ],
   "signup": null,
   "home": "https://broager.probo.dk/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5786": {
@@ -34583,7 +34583,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/51ea34b1-7738-48bd-87a2-2adfc99386e5",
   "home": "https://ablillecolbjoern.probo.dk/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6008": {
@@ -34619,7 +34619,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/05bbbc27-092e-4eb3-a970-d7a02aaafea0",
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "7154": {
@@ -34648,19 +34648,19 @@
   ],
   "signup": "https://app.waitly.dk/signup/ae8cd22e-5bb0-404e-a21a-6dee544f9afc",
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6966": {
   "s": "open",
-  "vq": "»Relationsventeliste« · 110 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Relationsventeliste« · 109 opskrivninger · »Tilmeld dig listen«",
   "url": "https://waitly.eu/da/foreninger/1720-kobenhavn-v/1966-ab-refleks",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Relationsventeliste)",
   "acc": "relation",
   "note": "",
   "id": 6966,
   "facts": {
-   "L": 110,
+   "L": 109,
    "desc": "A/B Refleks på Sønder Boulevard i København V A/B Refleks ligger på Sønder Boulevard i København V, et af Vesterbros mest karakteristiske og grønne byrum. Området er kendt for sin brede boulevard, de mange træer, de rekreative opholdszoner og en afslappet atmosfære, som gør kvarteret attraktivt for beboere i alle aldre. Beliggenheden giver kort afstand til byliv, indkøb og transportmuligheder samtidig med, at man bor i et område, hvor der er bedre plads, mere lys og et markant grønt præg midt i byen. Indkøb og hverdagsliv Sønder Boulevard ligger tæt på flere dagligvarebutikker, specialforretninger, caféer og populære spisesteder. Området har et aktivt lokalt handelsliv, der gør det nemt at klare daglige indkøb og samtidig nyde de små butikker og caféer, der præger Vesterbro. Der er både su"
   },
   "pages": [],
@@ -34678,13 +34678,13 @@
    {
     "name": "Relationsventeliste",
     "kind": "relation",
-    "total": 110,
+    "total": 109,
     "public": true
    }
   ],
   "signup": "https://app.waitly.dk/signup/541ed7fd-91c5-4265-88e1-0d2a5eba9e4b",
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5193": {
@@ -34726,7 +34726,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/d9169c2e-1058-4075-924f-c7ed51795968",
   "home": "https://bisp.probo.dk/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5222": {
@@ -34763,7 +34763,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/9332d067-c5e2-4b00-bc43-81b598a4c8cb",
   "home": "https://carlsborg.probo.dk/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5036": {
@@ -34800,7 +34800,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/d2a0b889-36cd-42c7-a85f-1228631d39a8",
   "home": "http://abkb.dk/DK.aspx",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5927": {
@@ -34835,7 +34835,7 @@
   ],
   "signup": null,
   "home": "https://abcarlsborg.probo.dk/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5221": {
@@ -34872,7 +34872,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/2796047f-51c7-4742-998b-038baed95e92",
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5057": {
@@ -34909,7 +34909,7 @@
   ],
   "signup": null,
   "home": "https://abdannevirke.dk/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "7051": {
@@ -34932,7 +34932,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5424": {
@@ -34973,7 +34973,7 @@
   ],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5122": {
@@ -35004,7 +35004,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/9f5eb398-71b2-41ce-baaf-778a1fe15227",
   "home": "https://ab-trepka.probo.dk/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5226": {
@@ -35047,7 +35047,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/f36c315c-1c31-4c34-ae7b-cea830aff11f",
   "home": "https://vennebo.probo.dk/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6175": {
@@ -35069,7 +35069,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6178": {
@@ -35092,7 +35092,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6179": {
@@ -35115,7 +35115,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6188": {
@@ -35138,19 +35138,19 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5218": {
   "s": "open",
-  "vq": "»Ekstern venteliste« · 341 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 343 opskrivninger · »Tilmeld dig listen«",
   "url": "https://waitly.eu/da/foreninger/2100-koebenhavn-oe/vibenshus-boligforening",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "acc": "alle",
   "note": "",
   "id": 5218,
   "facts": {
-   "L": 341,
+   "L": 343,
    "h": 50,
    "desc": "Vibenshus Boligforening er en veldrevet forening i en ejendom som blev bygget under 1.verdenskrig og foreningen blev grundlagt den 2.februar 1917. . Vi er en forening som ligger vægt på godt naboskab og sikrer at ejendommen står fin og vedligeholdt. De fleste beboere i ejendommen kender hinanden og der hilses og tales pænt. Vi deler gård med 6 andre foreninger og om sommeren er der masser af liv i gården og på de store altaner. Der bliver solgt i snit 5-7 lejligheder hvert år. Nogle år er der flere salg end andre. 1-2 lejligheder om året sælges til den eksterne liste."
   },
@@ -35175,13 +35175,13 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 341,
+    "total": 343,
     "public": true
    }
   ],
   "signup": "https://app.waitly.dk/signup/c1bb5ac7-0cb4-4afa-bb3f-bed06c05114e",
   "home": "https://vibenshus-boligforening.dk/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "7151": {
@@ -35218,7 +35218,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/f6d1e0e2-3168-4377-9637-826de26809bb",
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6201": {
@@ -35241,7 +35241,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "7099": {
@@ -35284,7 +35284,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/f8e4ac9c-d9b5-45cb-8f28-54a1f7db19e8",
   "home": "https://www.ab-telemarken.dk/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "7116": {
@@ -35327,7 +35327,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/0204c274-a6bb-4260-b45c-c358b0ba0733",
   "home": "https://ab-sofienhoj.dk/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "7150": {
@@ -35358,7 +35358,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/f37f4879-0857-4b54-9c48-61e60b980277",
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5919": {
@@ -35394,7 +35394,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/dc016c0a-4557-4272-a1d3-8453c3772984",
   "home": "https://abungarnsgade.probo.dk",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5946": {
@@ -35430,7 +35430,7 @@
   ],
   "signup": null,
   "home": "https://woltershus.mono.net/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6936": {
@@ -35473,7 +35473,7 @@
   ],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5190": {
@@ -35522,7 +35522,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/11281048-dee8-4afb-b19a-f213fcfb8dda",
   "home": "https://bergthora.dk/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6217": {
@@ -35545,7 +35545,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5883": {
@@ -35588,7 +35588,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/0c728138-399d-4835-94cd-262313ae80cf",
   "home": "https://abholmbladsgade.probo.dk/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5284": {
@@ -35625,7 +35625,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/bfdf0a48-05d7-443a-81b3-f624f31a32cf",
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5790": {
@@ -35662,7 +35662,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/54dbf8ce-a1cd-4617-9a33-5179861d9aa9",
   "home": "https://kongohaven.probo.dk/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5333": {
@@ -35699,7 +35699,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/bae71fbc-70ba-4a00-9543-ee0b1f667cbe",
   "home": "https://ab-kurland.dk/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5499": {
@@ -35736,7 +35736,7 @@
   ],
   "signup": null,
   "home": "https://lybaekhus.dk/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5846": {
@@ -35778,7 +35778,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/f75020e2-bc1a-4273-8365-3ed175b823d8",
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5276": {
@@ -35815,7 +35815,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/4b5293bf-f0f0-4741-a4f4-94be8d960e1b",
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5623": {
@@ -35846,7 +35846,7 @@
   ],
   "signup": null,
   "home": "https://sonderport.dk/index.php/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5172": {
@@ -35889,7 +35889,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/aa56fd09-38f6-495d-b149-496813399d78",
   "home": "https://soendrestrandborg.dk",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5216": {
@@ -35926,7 +35926,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/bab8a32b-3501-491b-8d1f-123c0102096e",
   "home": "https://sognefjorden.probo.dk/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5165": {
@@ -35957,7 +35957,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/66910924-2479-4141-8308-04ea0afd6f5f",
   "home": "https://absundbyoester.probo.dk/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5864": {
@@ -35992,7 +35992,7 @@
     "public": false
    },
    {
-    "name": "Børn, børnebørn, søskende, forældre eller bedsteforældre",
+    "name": "Børn og børnebørn",
     "kind": "relation",
     "total": 49,
     "public": false
@@ -36012,7 +36012,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/f456f538-6bf5-4951-bbb0-1e5a45862103",
   "home": "https://absyven.dk/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5140": {
@@ -36049,7 +36049,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/7d8ffbf1-ab68-4da4-a621-15a40d122dcf",
   "home": "https://vap14-20.probo.dk/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6219": {
@@ -36072,7 +36072,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6220": {
@@ -36095,7 +36095,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6222": {
@@ -36118,7 +36118,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6223": {
@@ -36141,7 +36141,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6225": {
@@ -36164,7 +36164,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6226": {
@@ -36187,7 +36187,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6227": {
@@ -36210,7 +36210,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6229": {
@@ -36233,7 +36233,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6233": {
@@ -36256,7 +36256,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6235": {
@@ -36279,7 +36279,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5347": {
@@ -36310,7 +36310,7 @@
   ],
   "signup": null,
   "home": "https://ableif.probo.dk/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6218": {
@@ -36333,7 +36333,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6239": {
@@ -36356,7 +36356,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6243": {
@@ -36379,7 +36379,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6216": {
@@ -36402,19 +36402,19 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "7011": {
   "s": "open",
-  "vq": "»Ekstern venteliste« · 655 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 654 opskrivninger · »Tilmeld dig listen«",
   "url": "https://waitly.eu/da/foreninger/2400-kobenhavn-nv/2011-ab-oldermandsgarden-af-1996",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "acc": "alle",
   "note": "",
   "id": 7011,
   "facts": {
-   "L": 655,
+   "L": 654,
    "h": 114
   },
   "pages": [],
@@ -36432,13 +36432,13 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 655,
+    "total": 654,
     "public": true
    }
   ],
   "signup": "https://app.waitly.dk/signup/9748dfc6-1507-43a7-9bd2-0d074269ca9a",
   "home": "https://aboldermandsgaarden.probo.dk/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "7063": {
@@ -36480,7 +36480,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/5954dde3-5fe2-44ee-a594-a2d945a8d35d",
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5945": {
@@ -36516,7 +36516,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/8649c8bd-e534-4ca3-8aae-1eded7a08a62",
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6934": {
@@ -36558,7 +36558,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/3dc7c3ee-d11f-4b71-a498-6b5e3ead653b",
   "home": "https://skoleholdergaarden.dk/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5495": {
@@ -36611,7 +36611,7 @@
   ],
   "signup": null,
   "home": "https://bispehusene.probo.dk",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5754": {
@@ -36648,7 +36648,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/90e62ef0-e765-4aef-9360-5c56e249b29e",
   "home": "https://emaljehavenii.probo.dk/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5689": {
@@ -36685,7 +36685,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/d0e069c1-0c46-4f04-aac9-28ea245415e3",
   "home": "https://emdrupsoepark.andelsboligweb.dk/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5791": {
@@ -36722,7 +36722,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/005f792e-31d4-476a-8499-de381f2d2da6",
   "home": "https://abenighedenenspark5.probo.dk/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5356": {
@@ -36759,7 +36759,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/152abae3-9503-4850-8172-3d8701b98d44",
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5404": {
@@ -36790,7 +36790,7 @@
   ],
   "signup": null,
   "home": "https://frimestergaarden.probo.dk/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5015": {
@@ -36827,7 +36827,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/aabb5385-c05e-4858-bb92-f9be4fa73226",
   "home": "http://groendalsvaenge.dk/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5013": {
@@ -36864,19 +36864,19 @@
   ],
   "signup": "https://app.waitly.dk/signup/0d855115-cb76-4e98-bd4c-1f9a38c13b99",
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5127": {
   "s": "open",
-  "vq": "»Ekstern venteliste« · 512 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 514 opskrivninger · »Tilmeld dig listen«",
   "url": "https://waitly.eu/da/foreninger/2400-koebenhavn-nv/a-b-tagensbo-i-og-ii",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "acc": "alle",
   "note": "",
   "id": 5127,
   "facts": {
-   "L": 512,
+   "L": 514,
    "h": 109,
    "desc": "Foreningen består af 109 boliger på mellem 1 - 4 værelser."
   },
@@ -36895,13 +36895,13 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 512,
+    "total": 514,
     "public": true
    }
   ],
   "signup": "https://app.waitly.dk/signup/8d951cdb-27ac-49c9-b4df-ca37af75fd4d",
   "home": "https://tagensbo.probo.dk",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5874": {
@@ -36937,7 +36937,7 @@
   ],
   "signup": null,
   "home": "https://theklahus.dk/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5843": {
@@ -36968,7 +36968,7 @@
    {
     "name": "Relations venteliste",
     "kind": "relation",
-    "total": 26,
+    "total": 27,
     "public": false
    },
    {
@@ -36980,7 +36980,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/65a2b78d-5e0a-48da-af77-f711bda3f56a",
   "home": "https://theklahusii.probo.dk/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5338": {
@@ -37023,7 +37023,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/c3365906-0fd0-4e86-93c8-5273852c416f",
   "home": "http://uglegaarden.go2net.dk/DK/Foreningen.aspx",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6247": {
@@ -37046,7 +37046,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5438": {
@@ -37077,13 +37077,13 @@
    {
     "name": "Relations venteliste",
     "kind": "relation",
-    "total": 204,
+    "total": 203,
     "public": false
    }
   ],
   "signup": null,
   "home": "https://abmoenten.probo.dk/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6250": {
@@ -37106,7 +37106,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5138": {
@@ -37137,19 +37137,19 @@
   ],
   "signup": null,
   "home": "http://vibevaenget.dk/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "7115": {
   "s": "open",
-  "vq": "»Ekstern venteliste« · 329 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 330 opskrivninger · »Tilmeld dig listen«",
   "url": "https://waitly.eu/da/foreninger/2450-kobenhavn-sv/2115-ab-sondertrandhus",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "acc": "alle",
   "note": "",
   "id": 7115,
   "facts": {
-   "L": 329,
+   "L": 330,
    "h": 116,
    "desc": "Om foreningen A/B Sønderstrandhus har adresse på Mozarts Plads 3, 2450 København SV, og administreres af Boligadministratorerne A/S. Bygningen er opført i 1932 af den Bauhaus-inspirerede arkitekt Elliot Hjuler, der tegnede stort set alle de store boligkomplekser i det kvarter, der uofficielt kaldes Musikbyen, fordi gaderne i 1930'erne blev opkaldt efter komponister som Mozart, Wagner, Beethoven og Gluck. Sønderstrandhus strækker sig over flere af disse gader - Mozartsvej, Beethovensvej, Wagnersvej og Glucksvej - og har en markant, monumental facade ud mod selve pladsen. Hjuler bevægede sig gennem flere af tidens stilarter, fra Bedre Byggeskik og nyklassicisme til funktionalisme, og stod også bag andre Københavnske boligejendomme som Sejrøhus. Foreningen tæller 116 boliger, heraf 111 andels"
   },
@@ -37174,13 +37174,13 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 329,
+    "total": 330,
     "public": true
    }
   ],
   "signup": "https://app.waitly.dk/signup/004e306a-db9c-4831-be2c-53fe15565478",
   "home": "http://soenderstrandhus.probo.dk",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5618": {
@@ -37204,7 +37204,7 @@
    {
     "name": "Intern venteliste",
     "kind": "beboere",
-    "total": 52,
+    "total": 51,
     "public": false
    },
    {
@@ -37216,7 +37216,7 @@
   ],
   "signup": null,
   "home": "https://abbavnehoj.probo.dk/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6251": {
@@ -37239,7 +37239,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5620": {
@@ -37282,7 +37282,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/724b23db-e091-4867-b360-9863057719b7",
   "home": "https://stubnet.probo.dk/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5959": {
@@ -37312,13 +37312,13 @@
    {
     "name": "Relations venteliste",
     "kind": "relation",
-    "total": 59,
+    "total": 60,
     "public": false
    }
   ],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6946": {
@@ -37349,7 +37349,7 @@
   ],
   "signup": null,
   "home": "https://homannlaw.dk/raadgivningsomraader/ejendomsadministration/a/b-vingaarden-molbechsvej-1-mfl",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "7120": {
@@ -37386,7 +37386,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/6306d4dd-e69b-4438-944a-f0b5ac358115",
   "home": "https://www.abtvejegaarden.dk/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5483": {
@@ -37417,7 +37417,7 @@
    {
     "name": "Børneventeliste",
     "kind": "relation",
-    "total": 11,
+    "total": 10,
     "public": false
    },
    {
@@ -37429,7 +37429,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/9ab07499-7340-4021-93d6-178806b76ddf",
   "home": "https://langecarl.dk/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5362": {
@@ -37460,7 +37460,7 @@
   ],
   "signup": null,
   "home": "http://www.ab-lyshoej.dk/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5207": {
@@ -37497,7 +37497,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/1f423c07-205a-4b9d-b730-5a350f4fd1a9",
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5359": {
@@ -37534,7 +37534,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/a57f5ed8-ec73-45e4-8c53-4715dfa65f80",
   "home": "https://abvestahus.probo.dk",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6839": {
@@ -37558,7 +37558,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5792": {
@@ -37595,19 +37595,19 @@
   ],
   "signup": "https://app.waitly.dk/signup/0c109123-f89c-4eee-a2b2-9963efa00a03",
   "home": "https://vigerslevhave.probo.dk/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5128": {
   "s": "open",
-  "vq": "»Ekstern liste« · 144 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern liste« · 146 opskrivninger · »Tilmeld dig listen«",
   "url": "https://waitly.eu/da/foreninger/2500-valby/a-b-vilhelm",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern liste)",
   "acc": "alle",
   "note": "",
   "id": 5128,
   "facts": {
-   "L": 144,
+   "L": 146,
    "h": 126,
    "desc": "Foreningen har intern liste for andelshavere og andelshavers børn, venteliste for folk med relationer til andelshavere og ekstern venteliste. Kontakt administrator for at tilmelde dig intern eller relationsventelisten. Ekstern venteliste kan tilmeldes direkte via Waitly."
   },
@@ -37626,19 +37626,19 @@
    {
     "name": "Relations venteliste",
     "kind": "relation",
-    "total": 195,
+    "total": 197,
     "public": false
    },
    {
     "name": "Ekstern liste",
     "kind": "alle",
-    "total": 144,
+    "total": 146,
     "public": true
    }
   ],
   "signup": "https://app.waitly.dk/signup/bef26d77-eb6f-4196-923d-fe5c8a1dba1f",
   "home": "https://vilhelm.probo.dk",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5171": {
@@ -37679,7 +37679,7 @@
   ],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6258": {
@@ -37702,7 +37702,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6260": {
@@ -37725,7 +37725,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5859": {
@@ -37785,7 +37785,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/7abbe13b-32c8-4e7b-abb6-8d6010d98b1b",
   "home": "https://www.abast.dk/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5766": {
@@ -37822,7 +37822,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/c32b01ab-04ad-431f-855f-a30626db9e8d",
   "home": "https://ab-hf.probo.dk",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5737": {
@@ -37859,7 +37859,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/5f831547-29b6-4b88-8d54-599dbe13d87a",
   "home": "https://kabbelejevej24-28.probo.dk/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5088": {
@@ -37896,7 +37896,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/d698eeca-2aee-494d-a166-e9c70ca69c30",
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6262": {
@@ -37919,7 +37919,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5950": {
@@ -37955,7 +37955,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/f3f7e220-3e53-45ad-a6c9-832c68b1bc90",
   "home": "https://bv.probo.dk/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5102": {
@@ -37986,7 +37986,7 @@
   ],
   "signup": null,
   "home": "https://www.damsohusene.dk/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "5777": {
@@ -38029,7 +38029,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/e55e2e81-933a-4061-86c2-7483de304bc8",
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6264": {
@@ -38052,7 +38052,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6265": {
@@ -38075,7 +38075,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6266": {
@@ -38098,7 +38098,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "6269": {
@@ -38121,7 +38121,7 @@
   "lists": [],
   "signup": null,
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "7073": {
@@ -38163,7 +38163,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/b218b894-f29b-4c87-beac-789943cf8c73",
   "home": null,
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  },
  "7102": {
@@ -38206,7 +38206,7 @@
   ],
   "signup": "https://app.waitly.dk/signup/07f445c9-a498-4f5c-91a6-05a2f02addb9",
   "home": "https://www.ab-hyltevang.dk/",
-  "vdate": "2026-12-20",
+  "vdate": "2026-12-21",
   "on_waitly": true
  }
 }
