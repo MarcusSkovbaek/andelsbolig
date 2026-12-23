@@ -46,7 +46,9 @@ stående, og GitHub sender besked om den fejlede kørsel. Er ændringen rigtig, 
 Er data over 3 dage gamle, viser siden en advarsel øverst.
 
 **Rettelser af kildedata:** `data/rettelser.json` fjerner dubletter og poster, der ikke er andelsboligforeninger i området,
-og retter forkerte felter og links til hjemmesider – hver med begrundelse. En rettelse gælder kun, når både id og navn passer.
+retter forkerte felter og udelukker links, der viste sig at være forkerte – hver med begrundelse.
+`data/hjemmesider.json` indeholder de kontrollerede links til foreningernes egne sider med det citat, der viser navn og adresse.
+Et link, der senere findes automatisk, vises som *ikke bekræftet*, indtil det er kontrolleret. Rettelser og links gælder kun, når både id og navn passer.
 
 **Placering:** `data/adresser.json.gz` er et lokalt register med 91.976 husnumre (OpenStreetMap, ODbL). Det laves igen med
 `scripts/make_adresser.py`. Rækkefølge: husnummer i registeret → Waitlys koordinat → gadens midte → tidligere koordinat.

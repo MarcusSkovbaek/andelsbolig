@@ -175,6 +175,31 @@ class RettelserTest(unittest.TestCase):
                 self.assertIn(x["samme_som"], kept)
 
 
+class HjemmesideTest(unittest.TestCase):
+    """Mange foreninger i landet har samme navn: et link er kun bekræftet, når det er kontrolleret eller står på Waitly."""
+    SG = {"id": 13, "n": "A/B Slotsgården"}  # Allégade 25C – abslotsgaarden.dk er en forening i Helsingør
+
+    def test_forkert_side_kommer_ikke_tilbage(self):
+        import validate
+        for u in ("https://abslotsgaarden.dk", "http://www.abslotsgaarden.dk/venteliste/"):
+            self.assertEqual(validate.homepage(self.SG, None, u, set()), (None, False))
+            self.assertEqual(validate.homepage(self.SG, u, None, set()), (None, False))
+
+    def test_bekraeftet_eller_ej(self):
+        import validate
+        ny = {"id": 999999, "n": "A/B Findes Ikke"}
+        self.assertEqual(validate.homepage(ny, None, "https://ny.dk", set()), ("https://ny.dk", False))
+        self.assertEqual(validate.homepage(ny, "https://w.dk", "https://ny.dk", set()), ("https://w.dk", True))
+        self.assertEqual(validate.homepage({"id": 28, "n": "A/B Bryggergården"}, None, "https://bryggergaarden.andelsboligweb.dk", set()),
+                         ("https://bryggergaarden.probo.dk", True))
+
+    def test_kontrollerede_links(self):
+        L = waitly.common.load_json("hjemmesider.json")
+        self.assertEqual(len({x["id"] for x in L}), len(L))
+        self.assertEqual(len({x["home"].rstrip("/") for x in L}), len(L))  # to foreninger deler aldrig side
+        self.assertEqual([x["id"] for x in L if not x.get("citat") and not x.get("ubekraeftet")], [])
+
+
 class AdresseTest(unittest.TestCase):
     def test_metrostationer(self):
         import build

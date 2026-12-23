@@ -21,7 +21,7 @@ on:
         default: false
   push:
     branches: [main]
-    paths: ["pipeline/**", "web/template.html", "data/overrides.json", "data/rettelser.json", "data/adresser.json.gz", "tests/**", "run.py", ".github/workflows/**"]
+    paths: ["pipeline/**", "web/template.html", "data/overrides.json", "data/rettelser.json", "data/hjemmesider.json", "data/adresser.json.gz", "tests/**", "run.py", ".github/workflows/**"]
 
 permissions:
   contents: write

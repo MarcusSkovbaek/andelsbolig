@@ -73,13 +73,23 @@ def usable(url: str | None, dead: set[str]) -> bool:
     return bool(url) and not on_host(url, DIRECTORY + NEVER_SOURCE) and url.rstrip("/") not in dead
 
 
-def homepage(rec: dict, cands: list, dead: set[str]) -> str | None:
-    """Link til foreningens egen side: manuelt kontrolleret (rettelser.json) → Waitlys oplysning → fundet side."""
-    fix = next((x for x in common.load_corrections().get("hjemmesider", []) if (x["id"], x["n"]) == (rec["id"], rec["n"])), None)
-    if fix and fix["home"]:
-        return fix["home"]
-    bad = {(fix or {}).get("ikke", "").rstrip("/")} | dead if fix else dead
-    return next((u for u in map(web_url, cands) if usable(u, bad)), None)
+def homepage(rec: dict, waitly: str | None, found: str | None, dead: set[str]) -> tuple[str | None, bool]:
+    """Link til foreningens egen side, og om det er bekræftet: kontrolleret (hjemmesider.json) → Waitlys oplysning →
+    fundet side. Mange foreninger i landet har samme navn, så en fundet side er ubekræftet, til den er kontrolleret."""
+    ok = next((x for x in load_json("hjemmesider.json", []) or [] if (x["id"], x["n"]) == (rec["id"], rec["n"])), None)
+    if ok:
+        return ok["home"], not ok.get("ubekraeftet")
+    no = wrong_sites(rec)
+    for u, sure in ((web_url(waitly), True), (web_url(found), False)):
+        if usable(u, dead) and host_of(u) not in no:
+            return u, sure
+    return None, False
+
+
+def wrong_sites(rec: dict) -> set[str]:
+    """Sider, der er kontrolleret og tilhører en anden forening eller er nedlagt (rettelser.json → hjemmesider)."""
+    return {host_of(x["ikke"]) for x in common.load_corrections().get("hjemmesider", [])
+            if (x["id"], x["n"]) == (rec["id"], rec["n"]) and x.get("ikke")}
 
 
 def web_url(u: str | None) -> str | None:
@@ -108,7 +118,8 @@ def run(args=None) -> dict:
     queue: list[dict] = []
     for rec in recs:
         rid = int(rec["id"])
-        rds = reads.get(rid, [])
+        no = wrong_sites(rec)  # en anden forenings side må heller ikke levere antal boliger, gebyr mv.
+        rds = [rd for rd in reads.get(rid, []) if host_of(rd.get("url") or "") not in no]
         o_list = ovr.get(rid, [])
         rejected = {o["url"].rstrip("/") for o in o_list if o.get("action") == "reject_url"}
         accepted = {o["url"].rstrip("/"): o for o in o_list if o.get("action") == "accept_url"}
@@ -194,7 +205,7 @@ def run(args=None) -> dict:
         else:
             best.update(s="nv", vq=None, url=None, vdate=None, acc="alle", rule="ikke fundet på Waitly")
             facts.pop("L", None)
-        best["home"] = homepage(rec, [best.get("home"), own_home], dead)
+        best["home"], best["home_ok"] = homepage(rec, best.get("home"), own_home, dead)
         best["facts"] = facts
         # manuelle statusafgørelser
         for o in o_list:

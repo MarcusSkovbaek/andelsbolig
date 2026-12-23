@@ -250,6 +250,7 @@ def run(args=None) -> list[dict]:
         r["s"] = s
         r["acc"] = v.get("acc") or "alle"
         r["home"] = v.get("home") or None  # foreningens egen hjemmeside (kun som link, aldrig statuskilde)
+        r["home_uv"] = bool(r["home"]) and not v.get("home_ok")  # ingen har bekræftet, at siden er den rigtige forening
         r["home_adm"] = on_host(r["home"], ADMIN_SITE)  # siden ligger hos administratoren
         r["lists"] = v.get("lists") or []
         r["vurl"], r["vq"], r["vdate"] = None, None, None

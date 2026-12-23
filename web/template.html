@@ -246,7 +246,7 @@ function signup(x){
   if(!x.u)return null;
   if(x.u.includes("waitly.dk/signup"))return {url:x.u,txt:x.acc==="alle"?"Skriv dig op (Waitly)":"Skriv dig op (Waitly) – se hvem der kan"};
   if(x.u.includes("waitly.eu"))return {url:x.u,txt:"Se foreningen på Waitly"};
-  return {url:x.u,txt:x.home_adm?"Foreningens side hos administratoren":"Foreningens egen hjemmeside"};
+  return {url:x.u,txt:(x.home_adm?"Foreningens side hos administratoren":"Foreningens egen hjemmeside")+(x.home_uv?" (ikke bekræftet)":"")};
 }
 function listsHtml(x){
   if(!x.lists||!x.lists.length)return "";
@@ -280,7 +280,7 @@ function card(x){
   if(x.st)rows.push(["Foreningen stiftet",x.st]);
   if(x.wait)rows.push(["Ventetid",esc(x.wait)]);
   rows.push(["Gebyr",x.fee?esc(x.fee)+(x.fee_w?" <span class='calc' style='color:var(--mute)'>(Waitly)</span>":" <span class='calc'>(ubekræftet, tjek hos foreningen)</span>"):"ikke oplyst"],["Pris",priceHtml(x)],["Status tjekket",esc(x.src||(x.vdate?"aflæst "+dkDate(x.vdate):"ikke oplyst"))]);
-  if(x.home)rows.push([x.home_adm?"Side hos administratoren":"Foreningens hjemmeside",`<a href="${esc(x.home)}" target="_blank" rel="noopener">${esc(short(x.home))}</a>`]);
+  if(x.home)rows.push([x.home_adm?"Side hos administratoren":"Foreningens hjemmeside",`<a href="${esc(x.home)}" target="_blank" rel="noopener">${esc(short(x.home))}</a>${x.home_uv?" (ikke bekræftet, tjek at det er den rigtige forening)":""}`]);
   if(x.vurl)rows.push(["Kilde",`<a href="${esc(x.vurl)}" target="_blank" rel="noopener">${esc(short(x.vurl))}</a>${x.vq?`<br><i style="color:var(--mute)">“${esc(x.vq)}”</i>`:""}${x.vdate?`<br><span class="calc" style="color:var(--mute)">aflæst ${dkDate(x.vdate)}</span>`:""}`]);
   return `<article class="card" data-i="${x.i}">
   <div class="imgs"><div class="frame"><span class="lbl">Satellit</span><div class="ph sat">Satellitbillede indlæses …</div></div>

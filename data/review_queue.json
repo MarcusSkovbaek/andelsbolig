@@ -2085,24 +2085,6 @@
     "page_status": "open",
     "page_vq": "Knap: “Tilmeld dig listen”",
     "s": "open"
-   },
-   {
-    "url": "https://homannlaw.dk/raadgivningsomraader/ejendomsadministration/a/b-halmtorvet-36-42",
-    "affil": false,
-    "affil_rule": "postnr",
-    "affil_reason": "Sidens postnummer [1160] passer ikke til bydelen Vesterbro",
-    "page_status": "open",
-    "page_vq": "Knap: “A/B Halmtorvet 36-42 Ekstern venteliste”",
-    "s": "nv"
-   },
-   {
-    "url": "https://homannlaw.dk/index.php?id=206",
-    "affil": false,
-    "affil_rule": "postnr",
-    "affil_reason": "Sidens postnummer [1160] passer ikke til bydelen Vesterbro",
-    "page_status": "open",
-    "page_vq": "Knap: “A/B Halmtorvet 36-42 Ekstern venteliste”",
-    "s": "nv"
    }
   ]
  },
@@ -2830,15 +2812,6 @@
     "page_status": "open",
     "page_vq": "Knap: “Tilmeld dig listen”",
     "s": "open"
-   },
-   {
-    "url": "https://abmarienborg.probo.dk/member/login/",
-    "affil": true,
-    "affil_rule": "C",
-    "affil_reason": "Foreningens eget domæne/administratorside (abmarienborg.probo.dk)",
-    "page_status": "nv",
-    "page_vq": null,
-    "s": "nv"
    }
   ]
  },
@@ -3299,17 +3272,7 @@
   "vq": "»Ekstern venteliste« · 409 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "acc": "alle",
-  "pages": [
-   {
-    "url": "https://probo.dk/login/",
-    "affil": false,
-    "affil_rule": "ingen",
-    "affil_reason": "Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
-    "page_status": "nv",
-    "page_vq": null,
-    "s": "nv"
-   }
-  ]
+  "pages": []
  },
  {
   "id": 831,
@@ -3584,7 +3547,7 @@
  {
   "id": 863,
   "n": "A/B Trekanten",
-  "ad": "Randersgade 34, 2100 København Ø",
+  "ad": "Kildevældsgade 78, 2100 København Ø",
   "a": "Østerbro",
   "why": [
    "status closed"
@@ -3598,8 +3561,8 @@
    {
     "url": "https://waitly.eu/da/foreninger/2100-koebenhavn-oe/a-b-trekanten",
     "affil": true,
-    "affil_rule": "B",
-    "affil_reason": "Waitly-navnet svarer præcist til foreningens navn",
+    "affil_rule": "A",
+    "affil_reason": "Gade og husnummer passer (kildevaeldsgade 78)",
     "page_status": "nv",
     "page_vq": null,
     "s": "nv"
