@@ -17,8 +17,9 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from classify import NEVER_SOURCE, affiliation, classify, combine, host_of, street_numbers  # noqa: E402
-from common import TODAY, dpath, load_json, load_records, save_json  # noqa: E402
+import common  # noqa: E402
+from classify import DIRECTORY, NEVER_SOURCE, affiliation, classify, combine, host_of, on_host, street_numbers  # noqa: E402
+from common import dpath, load_json, load_records, save_json  # noqa: E402
 from waitly import best_entry, waitly_status  # noqa: E402
 
 
@@ -49,18 +50,16 @@ def _num(s) -> int | None:
 def facts_from(rd: dict) -> dict:
     """Faktuelle felter fra en tilknyttet side (afskrift → felter)."""
     f: dict = {}
-    for li in rd.get("lists") or []:
-        n = (li.get("name") or "").lower()
-        if ("ekstern" in n or "offentlig" in n) and li.get("count") is not None:
-            f["L"] = int(li["count"])
+    if rd.get("kind") == "waitly":  # Waitly læses struktureret i trinnet waitly (data/waitly.json)
+        return f
+    # Oplysninger om ventelisten (antal på listen, ventetid) tages ALDRIG fra foreningens egen side:
+    # de må kun komme fra Waitly, og tal som "18 år" er oftest en aldersgrænse, ikke en ventetid.
     if rd.get("homes"):
         h = _num(rd["homes"])
         if h and h < 2000:
             f["h"] = h
     if rd.get("fee"):
-        f["fee"] = rd["fee"].strip()[:60]
-    if rd.get("wait") and re.search(r"år|måned", rd["wait"], re.I) and not re.search(r"salg|årlig|om året", rd["wait"], re.I):
-        f["wait"] = rd["wait"].strip()[:80]
+        f["fee"] = rd["fee"].strip()
     if rd.get("sold") is not None:
         f["sold"] = rd.get("sold")
     if rd.get("desc"):
@@ -70,9 +69,33 @@ def facts_from(rd: dict) -> dict:
     return f
 
 
+def usable(url: str | None, dead: set[str]) -> bool:
+    return bool(url) and not on_host(url, DIRECTORY + NEVER_SOURCE) and url.rstrip("/") not in dead
+
+
+def homepage(rec: dict, cands: list, dead: set[str]) -> str | None:
+    """Link til foreningens egen side: manuelt kontrolleret (rettelser.json) → Waitlys oplysning → fundet side."""
+    fix = next((x for x in common.load_corrections().get("hjemmesider", []) if (x["id"], x["n"]) == (rec["id"], rec["n"])), None)
+    if fix and fix["home"]:
+        return fix["home"]
+    bad = {(fix or {}).get("ikke", "").rstrip("/")} | dead if fix else dead
+    return next((u for u in map(web_url, cands) if usable(u, bad)), None)
+
+
+def web_url(u: str | None) -> str | None:
+    """Kun rigtige http(s)-adresser; "www.forening.dk" får https:// foran."""
+    u = (u or "").strip()
+    if u and not re.match(r"[a-z][a-z0-9+.-]*:", u, re.I):
+        u = "https://" + u.lstrip("/")
+    return u if re.match(r"https?://", u, re.I) and "." in host_of(u) and " " not in u else None
+
+
 def run(args=None) -> dict:
     recs = load_records()
     reads = load_reads()
+    # sider, der er nedlagt: 404/410, eller ProBo-sider, der sender videre til den fælles login-side
+    dead = {(r.get("url") or "").rstrip("/") for rs in reads.values() for r in rs
+            if re.match(r"HTTP (404|410)", r.get("error") or "") or re.match(r"https://probo\.dk/login", r.get("final_url") or "")}
     W = {e["url"]: e for e in load_json("waitly.json", []) or []}
     WM = load_json("waitly_match.json", {}) or {}
     WL = WM.get("links", {})
@@ -146,7 +169,7 @@ def run(args=None) -> dict:
         best.pop("affil", None)
         # ---- STATUS: KUN fra Waitly (egne sider og administratorsider bruges kun som link til hjemmesiden)
         own_home = next((d["url"] for d in decs if d["affil"]["ok"] and d.get("kind") in ("own", "admin")
-                         and "waitly" not in (d["url"] or "")), None)
+                         and "waitly" not in (d["url"] or "") and usable(d["url"], dead)), None)
         ents = [W[l["url"]] for l in WL.get(str(rid), []) if l["url"] in W]
         be = best_entry(ents)
         best.update(conflict=False, note="", waitly=[e["url"] for e in ents], lists=[], signup=None, home=None)
@@ -155,19 +178,23 @@ def run(args=None) -> dict:
                         rule="flere Waitly-sider for foreningen viser forskellig status")
         elif be:
             st = waitly_status(be)
-            best.update(s=st["s"], vq=st["vq"], url=be["url"], vdate=st["vdate"], rule=st["rule"], acc=st["acc"],
+            best.update(s=st["s"], vq=st["vq"], url=be["url"], vdate=st["vdate"], rule=st["rule"], acc=st["acc"], acc_why=st.get("acc_why"),
                         signup=st["signup"], lists=st["lists"], on_waitly=True)
             pubs = [li for li in st["lists"] if li["public"]] or [li for li in st["lists"] if li["kind"] == "alle"]
             facts["L"] = pubs[0]["total"] if pubs else None
+            facts["wait"] = be.get("wait")
+            facts["founded"] = be.get("founded")
+            facts["fee_waitly"] = be.get("fee")
+            facts["price"] = be.get("price")
             if be.get("units"):
-                facts["h"] = be["units"]
-            if be.get("desc") and not facts.get("desc"):
+                facts["h_waitly"] = be["units"]
+            if be.get("desc"):
                 facts["desc"] = be["desc"]
             best["home"] = be.get("website")
         else:
             best.update(s="nv", vq=None, url=None, vdate=None, acc="alle", rule="ikke fundet på Waitly")
             facts.pop("L", None)
-        best["home"] = best.get("home") or own_home
+        best["home"] = homepage(rec, [best.get("home"), own_home], dead)
         best["facts"] = facts
         # manuelle statusafgørelser
         for o in o_list:

@@ -19,6 +19,11 @@
     "url": "https://waitly.eu/da/foreninger/1000-koebenhavn-k/n-s-noerre-soegade-25a-c",
     "p": 3,
     "why": "samme gade og husnummer (noerresoegade 15) og fælles ord i navnet"
+   },
+   {
+    "url": "https://waitly.eu/da/foreninger/koebenhavn-k/noerre-soegade-15-17",
+    "p": 4,
+    "why": "samme navn og samme gade/husnummer (noerresoegade)"
    }
   ],
   "876": [
@@ -147,25 +152,11 @@
     "why": "manuelt godkendt"
    }
   ],
-  "278": [
-   {
-    "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/andelsboligforeningen-alleparken-v",
-    "p": 4,
-    "why": "samme navn og samme gade/husnummer (vesterbrogade)"
-   }
-  ],
   "179": [
    {
     "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/andelsboligforeningen-bomhoffs-have",
     "p": 3,
     "why": "samme navn i samme bydel (Waitly viser en anden adresse, fx en anden opgang eller bestyrelsens adresse)"
-   }
-  ],
-  "318": [
-   {
-    "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/andelsboligforeningen-bulowsvej-48-a-til-b",
-    "p": 4,
-    "why": "samme navn og samme gade/husnummer (bulowsvej)"
    }
   ],
   "240": [
@@ -229,13 +220,6 @@
     "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/andelsboligforeningen-svanhaab",
     "p": 5,
     "why": "manuelt godkendt"
-   }
-  ],
-  "1011": [
-   {
-    "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/andelsboligforeningen-svanhaab",
-    "p": 3,
-    "why": "samme navn i samme bydel"
    }
   ],
   "453": [
@@ -641,7 +625,7 @@
    {
     "url": "https://waitly.eu/da/foreninger/2100-koebenhavn-oe/a-b-silkeborggade-4-gl-kalkbraenderivej-20",
     "p": 4,
-    "why": "samme navn og samme gade/husnummer (glkalkbraenderivej)"
+    "why": "samme navn og samme gade/husnummer (gammelkalkbraenderivej)"
    }
   ],
   "856": [
@@ -1288,6 +1272,55 @@
     "why": "samme navn og samme gade/husnummer (afbeyersvej)"
    }
   ],
+  "823": [
+   {
+    "url": "https://waitly.eu/da/foreninger/hovedstaden/a-b-tibirkegaarden",
+    "p": 3,
+    "why": "samme navn i samme bydel"
+   }
+  ],
+  "32": [
+   {
+    "url": "https://waitly.eu/da/foreninger/koebenhavn-k-1304/a-b-fru-hansens-andelsboligforening",
+    "p": 4,
+    "why": "samme navn og samme gade/husnummer (kronprinsessegade)"
+   }
+  ],
+  "33": [
+   {
+    "url": "https://waitly.eu/da/foreninger/koebenhavn-k/a-b-na-tur",
+    "p": 4,
+    "why": "samme navn og samme gade/husnummer (turesensgade)"
+   }
+  ],
+  "65": [
+   {
+    "url": "https://waitly.eu/da/foreninger/koebenhavn-nv/a-b-blaesenborg-2",
+    "p": 4,
+    "why": "samme navn og samme gade/husnummer (frederikssundsvej)"
+   }
+  ],
+  "119": [
+   {
+    "url": "https://waitly.eu/da/foreninger/unlocated/a-b-det-blaa-stempel",
+    "p": 4,
+    "why": "samme navn og samme gade/husnummer (istedgade)"
+   }
+  ],
+  "120": [
+   {
+    "url": "https://waitly.eu/da/foreninger/unlocated/a-b-dybboelsgaard",
+    "p": 4,
+    "why": "samme navn og samme gade/husnummer (dybboelsgade)"
+   }
+  ],
+  "134": [
+   {
+    "url": "https://waitly.eu/da/foreninger/vesterbro/a-b-colbjoernsensgade-31-33",
+    "p": 4,
+    "why": "samme navn og samme gade/husnummer (colbjoernsensgade)"
+   }
+  ],
   "6148": [
    {
     "url": "https://waitly.eu/da/foreninger/1000-koebenhavn-k/peblingegaarden",
@@ -1540,6 +1573,13 @@
     "why": "ny forening fundet på Waitly"
    }
   ],
+  "5051": [
+   {
+    "url": "https://waitly.eu/da/foreninger/1754/a-b-hedebygaard",
+    "p": 5,
+    "why": "ny forening fundet på Waitly"
+   }
+  ],
   "5927": [
    {
     "url": "https://waitly.eu/da/foreninger/1760-kobenhavn-v/ab-carlsborg",
@@ -1557,13 +1597,6 @@
   "5057": [
    {
     "url": "https://waitly.eu/da/foreninger/1764-koebenhavn-v/a-b-dannevirke",
-    "p": 5,
-    "why": "ny forening fundet på Waitly"
-   }
-  ],
-  "7051": [
-   {
-    "url": "https://waitly.eu/da/foreninger/2100-kobenhavn-o/2051-ef-osterpark",
     "p": 5,
     "why": "ny forening fundet på Waitly"
    }
@@ -2246,29 +2279,36 @@
     "p": 5,
     "why": "ny forening fundet på Waitly"
    }
+  ],
+  "5575": [
+   {
+    "url": "https://waitly.eu/da/foreninger/2740-skovlunde/skovlunde-byhave",
+    "p": 5,
+    "why": "ny forening fundet på Waitly"
+   }
+  ],
+  "5506": [
+   {
+    "url": "https://waitly.eu/da/foreninger/danmark/a-b-puggaardsgade-15",
+    "p": 5,
+    "why": "ny forening fundet på Waitly"
+   }
+  ],
+  "5687": [
+   {
+    "url": "https://waitly.eu/da/foreninger/koebenhavn-v/a-b-niels-brocks-gade-6",
+    "p": 5,
+    "why": "ny forening fundet på Waitly"
+   }
+  ],
+  "5436": [
+   {
+    "url": "https://waitly.eu/da/foreninger/koebenhavn/a-b-sorte-hest",
+    "p": 5,
+    "why": "ny forening fundet på Waitly"
+   }
   ]
  },
- "review": [
-  {
-   "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/andelsboligforeningen-bulowsvej-48-a-til-b",
-   "name": "Andelsboligforeningen Bülowsvej 48 A til B",
-   "addr": [
-    "Vesterbrogade 164, 1800 Frederiksberg C"
-   ],
-   "why": "flere foreninger passer lige godt (alle tilknyttes)",
-   "cands": [
-    {
-     "id": 318,
-     "p": 4,
-     "why": "samme navn og samme gade/husnummer (bulowsvej)"
-    },
-    {
-     "id": 240,
-     "p": 4,
-     "why": "samme navn og samme gade/husnummer (bulowsvej)"
-    }
-   ]
-  }
- ],
+ "review": [],
  "failed": []
 }

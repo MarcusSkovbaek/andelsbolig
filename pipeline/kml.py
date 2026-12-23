@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 """Genererer web/andelsforeninger.kml (Google Earth). Kun standardbibliotek."""
-import json
 import os
 import re
 import sys
@@ -14,9 +13,9 @@ from build_web import load_recs, make_meta  # noqa: E402
 STATUS = [("open", "Åben for tilmelding", "#2e7d4f"),
           ("closed", "Lukket for tilmelding", "#b3392f"),
           ("nv", "Ikke oplyst", "#8a8a8a")]
-ACC = {"alle": "Alle kan skrive sig op", "indstilling": "Kræver indstilling fra andelshaver",
+ACC = {"alle": "Alle kan skrive sig op", "relation": "Kun familie/relation til en andelshaver", "indstilling": "Kræver indstilling fra andelshaver",
        "beboere": "Kun for beboere"}
-ST = {"Vanløse": (55.6873, 12.4914), "Flintholm": (55.6858, 12.4995), "Lindevang": (55.6836, 12.5131), "Fasanvej": (55.6815, 12.5229), "Frederiksberg": (55.6812, 12.5317), "Forum": (55.6818, 12.5524), "Nørreport": (55.6835, 12.5713), "Kongens Nytorv": (55.6797, 12.5857), "Christianshavn": (55.6722, 12.5916), "Amagerbro": (55.6633, 12.6025), "Lergravsparken": (55.6621, 12.6165), "Øresund": (55.6612, 12.629), "Amager Strand": (55.6564, 12.6326), "Femøren": (55.6449, 12.6383), "Kastrup": (55.6356, 12.6469), "Lufthavnen": (55.6303, 12.6493), "Islands Brygge": (55.6633, 12.5852), "DR Byen": (55.656, 12.589), "Sundby": (55.6452, 12.5858), "Bella Center": (55.638, 12.583), "Ørestad": (55.629, 12.5794), "Vestamager": (55.6191, 12.5757), "Rådhuspladsen": (55.676, 12.569), "København H": (55.6726, 12.5642), "Frederiksberg Allé": (55.674, 12.547), "Aksel Møllers Have": (55.6862, 12.534), "Nuuks Plads": (55.689, 12.543), "Nørrebros Runddel": (55.6945, 12.539), "Nørrebro": (55.7005, 12.5375), "Skjolds Plads": (55.703, 12.549), "Vibenshus Runddel": (55.7065, 12.564), "Poul Henningsens Plads": (55.709, 12.577), "Trianglen": (55.699, 12.577), "Østerport": (55.693, 12.586), "Marmorkirken": (55.6855, 12.5895), "Gammel Strand": (55.678, 12.579), "Nordhavn": (55.7055, 12.59), "Orientkaj": (55.712, 12.596), "Enghave Plads": (55.668, 12.545), "Havneholmen": (55.662, 12.559), "Enghave Brygge": (55.656, 12.555), "Sluseholmen": (55.646, 12.545), "Mozarts Plads": (55.648, 12.533), "København Syd": (55.655, 12.515)}
+ST = {"Vanløse": (55.68715, 12.4925), "Flintholm": (55.68587, 12.49949), "Lindevang": (55.68345, 12.51319), "Fasanvej": (55.68159, 12.52357), "Frederiksberg": (55.68117, 12.53222), "Forum": (55.68181, 12.55254), "Nørreport": (55.68386, 12.57108), "Kongens Nytorv": (55.67963, 12.58508), "Christianshavn": (55.6721, 12.59138), "Amagerbro": (55.6634, 12.60289), "Lergravsparken": (55.66224, 12.61705), "Øresund": (55.66144, 12.62872), "Amager Strand": (55.65614, 12.63186), "Femøren": (55.64519, 12.63834), "Kastrup": (55.63572, 12.64695), "Lufthavnen": (55.63091, 12.64922), "Islands Brygge": (55.66341, 12.58521), "DR Byen": (55.65577, 12.58902), "Sundby": (55.64525, 12.58572), "Bella Center": (55.63807, 12.58293), "Ørestad": (55.62901, 12.57935), "Vestamager": (55.61937, 12.57558), "Rådhuspladsen": (55.67644, 12.5682), "København H": (55.6714, 12.56388), "Frederiksberg Allé": (55.67351, 12.54061), "Aksel Møllers Have": (55.68605, 12.53295), "Nuuks Plads": (55.68848, 12.54253), "Nørrebros Runddel": (55.69353, 12.54893), "Nørrebro": (55.70005, 12.53797), "Skjolds Plads": (55.7035, 12.54877), "Vibenshus Runddel": (55.7064, 12.56478), "Poul Henningsens Plads": (55.70948, 12.57614), "Trianglen": (55.69925, 12.57555), "Østerport": (55.69288, 12.58592), "Marmorkirken": (55.68513, 12.58903), "Gammel Strand": (55.67759, 12.57893), "Nordhavn": (55.70743, 12.59157), "Orientkaj": (55.71184, 12.59518), "Enghave Plads": (55.66723, 12.54679), "Havneholmen": (55.66099, 12.55931), "Enghave Brygge": (55.65407, 12.55651), "Sluseholmen": (55.64583, 12.54441), "Mozarts Plads": (55.64897, 12.53434), "København Syd": (55.65299, 12.51597)}
 LINES = {
     "M1": ("#00825A", ["Vanløse", "Flintholm", "Lindevang", "Fasanvej", "Frederiksberg", "Forum", "Nørreport", "Kongens Nytorv", "Christianshavn", "Islands Brygge", "DR Byen", "Sundby", "Bella Center", "Ørestad", "Vestamager"]),
     "M2": ("#F2B705", ["Vanløse", "Flintholm", "Lindevang", "Fasanvej", "Frederiksberg", "Forum", "Nørreport", "Kongens Nytorv", "Christianshavn", "Amagerbro", "Lergravsparken", "Øresund", "Amager Strand", "Femøren", "Kastrup", "Lufthavnen"]),
@@ -44,7 +43,7 @@ def desc_html(r):
     e = escape
     st = dict((k, n) for k, n, _ in STATUS).get(r.get("s"), "Ikke oplyst")
     parts = ["<b>Status:</b> " + e(st),
-             "<b>Adgang:</b> " + e(ACC.get(r.get("acc"), ACC["alle"])),
+             "<b>Hvem kan skrive sig op:</b> " + e(ACC[r["acc"]] if r.get("s") == "open" else "lukket" if r.get("s") == "closed" else "ikke oplyst"),
              "<b>Adresse:</b> %s (%s)" % (e(r.get("ad") or ""), e(r.get("a") or ""))]
     if r.get("ms"):
         dm = r.get("md")
@@ -64,7 +63,7 @@ def desc_html(r):
     parts.append("<b>Aflæst:</b> " + (vd or e(r.get("src") or "ikke oplyst")))
     if r.get("u"):
         u = escape(r["u"], {'"': "&quot;"})
-        parts.append('<b>Tilmelding/venteliste:</b> <a href="%s">%s</a>' % (u, e(r["u"])))
+        parts.append(('<b>Tilmelding:</b>' if r.get("s") == "open" else '<b>Mere om foreningen:</b>') + ' <a href="%s">%s</a>' % (u, e(r["u"])))
     return "<br/>".join(parts)
 
 

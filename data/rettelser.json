@@ -1,0 +1,461 @@
+{
+ "_doc": "Manuelle rettelser af kildedata (gennemgang 23.12.2026). Gælder kun, når både id og navn passer. fjern: dubletter (samme_som = den, der beholdes) og poster, der ikke er andelsboligforeninger i København/Frederiksberg. ret: forkerte felter. hjemmesider: kontrollerede links til foreningens egen side (home) eller forkerte/døde links, der ikke må bruges (home: null, ikke: adressen).",
+ "fjern": [
+  {
+   "id": 208,
+   "n": "A/B Mariendalsvej 29A-37B",
+   "samme_som": 207,
+   "grund": "Dublet af A/B Marienborg: Waitly skriver »ligger på Mariendalsvej 29-37«; 66/65 boliger."
+  },
+  {
+   "id": 318,
+   "n": "A/B Bülowsvej 48 A til B",
+   "samme_som": 240,
+   "grund": "Dublet af Abf Bülowsvej 48 A-B (20 boliger begge steder); adressen Vesterbrogade 164 er administratorens."
+  },
+  {
+   "id": 278,
+   "n": "A/B Alleparken V",
+   "samme_som": 170,
+   "grund": "Dublet af ABF Alleparken 5 (52 boliger begge steder); adressen Vesterbrogade 167 er administratorens."
+  },
+  {
+   "id": 1011,
+   "n": "A/B Svanhåb",
+   "samme_som": 727,
+   "grund": "Dublet af A/B Svanhåb (Forhåbningsholms Allé) (30 boliger begge steder); adressen Vesterbrogade 153 er administratorens."
+  },
+  {
+   "id": 1009,
+   "n": "A/B Sindshvilesvej 18",
+   "samme_som": 263,
+   "grund": "Dublet: »Sindshvilesvej 18« er stavefejl for Sindshvilevej 18 = A/B Adilsvej 4 / Sindshvilevej 18."
+  },
+  {
+   "id": 1008,
+   "n": "A/B PILE Alle 17 A-17 C",
+   "samme_som": 628,
+   "grund": "Dublet: Pile Allé 17 A-C dækker Pile Allé 17B (23/21 boliger)."
+  },
+  {
+   "id": 6266,
+   "n": "Andelsboligforeningen Hyltevang",
+   "samme_som": 7102,
+   "grund": "Dublet af A/B Hyltevang (samme navn, Bobakken 1); profilside uden ventelister."
+  },
+  {
+   "id": 339,
+   "n": "E/F Matr. nr. 51 B Frederiksberg",
+   "samme_som": null,
+   "grund": "Ejerforening (E/F), ikke en andelsboligforening."
+  },
+  {
+   "id": 7051,
+   "n": "E/F Østerpark",
+   "samme_som": null,
+   "grund": "Ejerforening (E/F); Waitly: »ventelister til parkeringspladser, og IKKE boliger«."
+  },
+  {
+   "id": 6171,
+   "n": "Gladsaxe Almennyttige Andelsboligforening",
+   "samme_som": null,
+   "grund": "Gladsaxe Almennyttige Andelsboligforening ligger i Gladsaxe; adressen i København er kontoret."
+  }
+ ],
+ "ret": [
+  {
+   "id": 1007,
+   "n": "A/B Øresundsvej 22-24 / Kirkegårdsvej 1-5",
+   "felter": {
+    "a": "Amager",
+    "zip": 2300,
+    "ad": "Øresundsvej 22, 2300 København S"
+   },
+   "grund": "Andelsbasen har lagt foreningen under Frederiksberg, men Øresundsvej 22 ligger på Amager (2300)."
+  },
+  {
+   "id": 169,
+   "n": "A/B Veksøhuse",
+   "felter": {
+    "ad": "Veksøvej 15, 2700 Brønshøj",
+    "zip": 2700
+   },
+   "grund": "Kilden havde navnet i adressefeltet; adressen er Veksøvej 15 og 18."
+  },
+  {
+   "id": 176,
+   "n": "A/B Admiralparken I",
+   "felter": {
+    "admin_addr": true
+   },
+   "grund": "Dirch Passers Allé 76 er administratorens adresse (samme for tre foreninger)."
+  }
+ ],
+ "hjemmesider": [
+  {
+   "id": 43,
+   "n": "A/B Grønnegården",
+   "home": "https://abgg.probo.dk",
+   "grund": "Kontrolleret 23.12.2026: siden viser foreningens navn eller gade og husnummer."
+  },
+  {
+   "id": 62,
+   "n": "A/B Carla",
+   "home": "https://www.abcarla.dk/",
+   "grund": "Kontrolleret 23.12.2026: siden viser foreningens navn eller gade og husnummer."
+  },
+  {
+   "id": 68,
+   "n": "A/B Frøken Munck",
+   "home": "https://frkmunck.dk",
+   "grund": "Kontrolleret 23.12.2026: siden viser foreningens navn eller gade og husnummer."
+  },
+  {
+   "id": 69,
+   "n": "A/B Hyrdevangen",
+   "home": "https://www.hyrdevangen.dk/",
+   "grund": "Kontrolleret 23.12.2026: siden viser foreningens navn eller gade og husnummer."
+  },
+  {
+   "id": 93,
+   "n": "A/B Sundbyvester (Irlandsvej)",
+   "home": null,
+   "ikke": "https://ab-sundbyvester.probo.dk",
+   "grund": "ab-sundbyvester.probo.dk er foreningen på Gyldenlakvej (id 92)."
+  },
+  {
+   "id": 94,
+   "n": "A/B Søren Norby",
+   "home": "https://soerennorby.dk",
+   "grund": "Kontrolleret 23.12.2026: siden viser foreningens navn eller gade og husnummer."
+  },
+  {
+   "id": 128,
+   "n": "A/B Erik Ejegod",
+   "home": "https://aberik.probo.dk",
+   "grund": "Kontrolleret 23.12.2026: siden viser foreningens navn eller gade og husnummer."
+  },
+  {
+   "id": 131,
+   "n": "A/B Skjalm Hvide",
+   "home": "https://hvidested.dk",
+   "grund": "Kontrolleret 23.12.2026: siden viser foreningens navn eller gade og husnummer."
+  },
+  {
+   "id": 136,
+   "n": "A/B Halmtorvet 36-42",
+   "home": null,
+   "ikke": "https://homannlaw.dk/index.php?id=206",
+   "grund": "Siden findes ikke længere (HTTP 404)."
+  },
+  {
+   "id": 144,
+   "n": "A/B Søpassagen",
+   "home": "https://www.sopassagen.dk",
+   "grund": "Kontrolleret 23.12.2026: siden viser foreningens navn eller gade og husnummer."
+  },
+  {
+   "id": 173,
+   "n": "ABF Frederiksberg Alle 19B / Have-Selskabetsvej 1",
+   "home": "https://www.abfred.dk",
+   "grund": "Kontrolleret 23.12.2026: siden viser foreningens navn eller gade og husnummer."
+  },
+  {
+   "id": 183,
+   "n": "A/B Falkoner Allé 6-8 / Grundtvigsvej 39",
+   "home": "https://abfag.probo.dk",
+   "grund": "Kontrolleret 23.12.2026: siden viser foreningens navn eller gade og husnummer."
+  },
+  {
+   "id": 226,
+   "n": "A/B Steen Blichers Hus",
+   "home": "https://steenhus.probo.dk",
+   "grund": "Kontrolleret 23.12.2026: siden viser foreningens navn eller gade og husnummer."
+  },
+  {
+   "id": 228,
+   "n": "A/B Sønder Marksgården",
+   "home": "https://sondermarksgaarden.probo.dk",
+   "grund": "Kontrolleret 23.12.2026: siden viser foreningens navn eller gade og husnummer."
+  },
+  {
+   "id": 240,
+   "n": "Abf Bülowsvej 48 A-B",
+   "home": "https://bulowsvej.probo.dk",
+   "grund": "Kontrolleret 23.12.2026: siden viser foreningens navn eller gade og husnummer."
+  },
+  {
+   "id": 252,
+   "n": "ABF Mariendalsvej 23 A-B",
+   "home": "https://mariendalsvej23a-b.probo.dk",
+   "grund": "Kontrolleret 23.12.2026: siden viser foreningens navn eller gade og husnummer."
+  },
+  {
+   "id": 265,
+   "n": "A/B Adilsvej 8/Roarsvej 26",
+   "home": null,
+   "ikke": "https://akselmoellershave.probo.dk",
+   "grund": "Siden tilhører Gårdlauget Karre 21."
+  },
+  {
+   "id": 277,
+   "n": "A/B Alleparken Blok B og C",
+   "home": "https://alleparken.dk",
+   "grund": "Kontrolleret 23.12.2026: siden viser foreningens navn eller gade og husnummer."
+  },
+  {
+   "id": 292,
+   "n": "A/B Bakkegårds Alle 1-3/ Vesterbrogade 183",
+   "home": "https://ab-bakkegaard.dk",
+   "grund": "Kontrolleret 23.12.2026: siden viser foreningens navn eller gade og husnummer."
+  },
+  {
+   "id": 297,
+   "n": "A/B Bendz- & Skelgården",
+   "home": "https://bendzogskelgaarden.dk",
+   "grund": "Kontrolleret 23.12.2026: siden viser foreningens navn eller gade og husnummer."
+  },
+  {
+   "id": 315,
+   "n": "A/B Bogøvej 8 & Holger Danskes Vej 73-75",
+   "home": "https://boho.probo.dk",
+   "grund": "Kontrolleret 23.12.2026: siden viser foreningens navn eller gade og husnummer."
+  },
+  {
+   "id": 322,
+   "n": "A/B Carl Plougsvej 10 & Forchhammersvej 11",
+   "home": "https://carlforch.wordpress.com",
+   "grund": "Kontrolleret 23.12.2026: siden viser foreningens navn eller gade og husnummer."
+  },
+  {
+   "id": 345,
+   "n": "A/B Falkebo",
+   "home": null,
+   "ikke": "https://falkebo.dk",
+   "grund": "falkebo.dk er en hundepension."
+  },
+  {
+   "id": 346,
+   "n": "A/B Falken",
+   "home": null,
+   "ikke": "https://falken.probo.dk",
+   "grund": "falken.probo.dk er A/B Falken på Nørrebro (id 792)."
+  },
+  {
+   "id": 352,
+   "n": "A/B Falkoner Alle 49/Sindshvilevej",
+   "home": "https://sindshvilevej1.probo.dk",
+   "grund": "Kontrolleret 23.12.2026: siden viser foreningens navn eller gade og husnummer."
+  },
+  {
+   "id": 357,
+   "n": "A/B Falkoner Alle/Folkvarsvej",
+   "home": "https://abfalkonerfolkvarsvej.probo.dk",
+   "grund": "Kontrolleret 23.12.2026: siden viser foreningens navn eller gade og husnummer."
+  },
+  {
+   "id": 359,
+   "n": "A/B Falstersvej 7-Guldborgvej 16-18",
+   "home": "https://falstersguldborgvej.probo.dk",
+   "grund": "Kontrolleret 23.12.2026: siden viser foreningens navn eller gade og husnummer."
+  },
+  {
+   "id": 370,
+   "n": "A/B Forchhammersvej 15 m.fl.",
+   "home": "https://fhst.probo.dk",
+   "grund": "Kontrolleret 23.12.2026: siden viser foreningens navn eller gade og husnummer."
+  },
+  {
+   "id": 407,
+   "n": "A/B Gammel Kongevej 135 A og B",
+   "home": "https://glkongevej135ab.probo.dk",
+   "grund": "Kontrolleret 23.12.2026: siden viser foreningens navn eller gade og husnummer."
+  },
+  {
+   "id": 409,
+   "n": "A/B Gammel Kongevej 162 A-D",
+   "home": "https://gammelkongevej162.probo.dk",
+   "grund": "Kontrolleret 23.12.2026: siden viser foreningens navn eller gade og husnummer."
+  },
+  {
+   "id": 415,
+   "n": "A/B Gl. Kongevej 128 A & B",
+   "home": null,
+   "ikke": "https://www.vinstedet.dk",
+   "grund": "vinstedet.dk er en vinforretning på adressen."
+  },
+  {
+   "id": 419,
+   "n": "A/B Gl. Kongevej 172 A-C",
+   "home": "https://glkongevej172.probo.dk",
+   "grund": "Kontrolleret 23.12.2026: siden viser foreningens navn eller gade og husnummer."
+  },
+  {
+   "id": 431,
+   "n": "A/B Godthåbsvej 64 A-D",
+   "home": "https://www.64ad.dk",
+   "grund": "Kontrolleret 23.12.2026: siden viser foreningens navn eller gade og husnummer."
+  },
+  {
+   "id": 445,
+   "n": "A/B H.C. Ørsted Vej 11A og 11B",
+   "home": "https://hcorsted11.probo.dk",
+   "grund": "Kontrolleret 23.12.2026: siden viser foreningens navn eller gade og husnummer."
+  },
+  {
+   "id": 471,
+   "n": "A/B Hjørnet",
+   "home": null,
+   "ikke": "https://www.ab-hjoernet1.dk",
+   "grund": "Domænet findes ikke længere."
+  },
+  {
+   "id": 473,
+   "n": "A/B Holger Danskes Vej 3 A-B",
+   "home": "https://holgerdanskesvej3ab.probo.dk",
+   "grund": "Kontrolleret 23.12.2026: siden viser foreningens navn eller gade og husnummer."
+  },
+  {
+   "id": 500,
+   "n": "A/B Kamma Rahbeks Minde",
+   "home": null,
+   "ikke": "https://www.kammarahbeksminde.dk/",
+   "grund": "Siden er nede (PHP-fejl)."
+  },
+  {
+   "id": 527,
+   "n": "A/B Langelandsvej 19",
+   "home": "https://langelandsvej19langelandsplads1.probo.dk",
+   "grund": "Kontrolleret 23.12.2026: siden viser foreningens navn eller gade og husnummer."
+  },
+  {
+   "id": 558,
+   "n": "A/B Marienhåb",
+   "home": null,
+   "ikke": "https://abmarienhaab.dk",
+   "grund": "Domænet findes ikke længere."
+  },
+  {
+   "id": 584,
+   "n": "A/B Ndr. Fasanvej 103",
+   "home": "https://nfv103.andelsboligweb.dk",
+   "grund": "Kontrolleret 23.12.2026: siden viser foreningens navn eller gade og husnummer."
+  },
+  {
+   "id": 595,
+   "n": "A/B Nordre Fasanvej 140",
+   "home": "https://ndr-fasanvej140.probo.dk",
+   "grund": "Kontrolleret 23.12.2026: siden viser foreningens navn eller gade og husnummer."
+  },
+  {
+   "id": 596,
+   "n": "A/B Nordre Fasanvej 150-152",
+   "home": "https://abnordfasan150.probo.dk",
+   "grund": "Kontrolleret 23.12.2026: siden viser foreningens navn eller gade og husnummer."
+  },
+  {
+   "id": 661,
+   "n": "A/B Rolighedsvej 22 / N.J. Fjords Alle 1-3",
+   "home": "https://rolighedsvej22.dk",
+   "grund": "Kontrolleret 23.12.2026: siden viser foreningens navn eller gade og husnummer."
+  },
+  {
+   "id": 672,
+   "n": "A/B Sankt Knuds Vej 50 / Danasvej 29",
+   "home": "https://sanktknudsvejdanasvej.probo.dk",
+   "grund": "Kontrolleret 23.12.2026: siden viser foreningens navn eller gade og husnummer."
+  },
+  {
+   "id": 679,
+   "n": "A/B Sct. Markus Alle 5",
+   "home": "https://sanktmarkusalle5.probo.dk",
+   "grund": "Kontrolleret 23.12.2026: siden viser foreningens navn eller gade og husnummer."
+  },
+  {
+   "id": 699,
+   "n": "A/B Smallegade 38 B-D",
+   "home": "https://smallegade38bcd.probo.dk",
+   "grund": "Kontrolleret 23.12.2026: siden viser foreningens navn eller gade og husnummer."
+  },
+  {
+   "id": 713,
+   "n": "A/B Steenstrups Allé 13 m.fl.",
+   "home": "https://absteenstrupsalle.probo.dk",
+   "grund": "Kontrolleret 23.12.2026: siden viser foreningens navn eller gade og husnummer."
+  },
+  {
+   "id": 738,
+   "n": "A/B Thulens Hjørne af 1980",
+   "home": "https://thulens.dk",
+   "grund": "Kontrolleret 23.12.2026: siden viser foreningens navn eller gade og husnummer."
+  },
+  {
+   "id": 747,
+   "n": "A/B Villa Magnolia",
+   "home": null,
+   "ikke": "https://villamagnolia.dk",
+   "grund": "villamagnolia.dk er et døgntilbud for børn og unge."
+  },
+  {
+   "id": 829,
+   "n": "A/B Wilians Gård",
+   "home": null,
+   "ikke": "https://wiliansgaard.probo.dk/",
+   "grund": "ProBo: »Foreningen er ikke længere aktiv« (siden sender til den fælles login-side)."
+  },
+  {
+   "id": 846,
+   "n": "A/B Lincoln",
+   "home": "https://lincolnab.probo.dk",
+   "grund": "Kontrolleret 23.12.2026: siden viser foreningens navn eller gade og husnummer."
+  },
+  {
+   "id": 861,
+   "n": "A/B Svanemøllebo",
+   "home": "http://svanemoellebo.dk",
+   "grund": "Kontrolleret 23.12.2026: siden viser foreningens navn eller gade og husnummer."
+  },
+  {
+   "id": 5092,
+   "n": "A/B Vesterbrogade 141/Vesterfælledvej 1A-C",
+   "home": null,
+   "ikke": "https://vesterbrogade141.probo.dk/",
+   "grund": "ProBo: »Foreningen er ikke længere aktiv« (siden sender til den fælles login-side)."
+  },
+  {
+   "id": 5128,
+   "n": "A/B Vilhelm",
+   "home": null,
+   "ikke": "https://vilhelm.probo.dk",
+   "grund": "ProBo: »Foreningen er ikke længere aktiv« (siden sender til den fælles login-side)."
+  },
+  {
+   "id": 5165,
+   "n": "A/B Sundbyøster",
+   "home": null,
+   "ikke": "https://absundbyoester.probo.dk/",
+   "grund": "ProBo: »Foreningen er ikke længere aktiv« (siden sender til den fælles login-side)."
+  },
+  {
+   "id": 5338,
+   "n": "A/B Uglegården",
+   "home": null,
+   "ikke": "http://uglegaarden.go2net.dk/DK/Foreningen.aspx",
+   "grund": "Siden er nede (databasefejl)."
+  },
+  {
+   "id": 5790,
+   "n": "A/B Kongohaven",
+   "home": null,
+   "ikke": "https://kongohaven.probo.dk/",
+   "grund": "ProBo: »Foreningen er ikke længere aktiv« (siden sender til den fælles login-side)."
+  },
+  {
+   "id": 6946,
+   "n": "A/B Vingården",
+   "home": null,
+   "ikke": "https://homannlaw.dk/raadgivningsomraader/ejendomsadministration/a/b-vingaarden-molbechsvej-1-mfl",
+   "grund": "Siden findes ikke længere (HTTP 404)."
+  }
+ ]
+}

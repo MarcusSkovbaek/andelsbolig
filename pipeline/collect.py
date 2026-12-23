@@ -134,6 +134,8 @@ def run(args) -> None:
             if limit and page > 2:
                 break
         print(f"{area}: {len(rows) - n_before} rækker ({page - 1} sider)")
+        if len(rows) == n_before:
+            raise SystemExit(f"collect: ingen foreninger fra området {area}; de forrige data beholdes")
 
     # SPEC: alle foreninger på Frederiksberg (1800–2000); i de øvrige områder kun dem,
     # Andelsbasen har ventelisteoplysninger om (label ≠ "Ingen oplysninger").

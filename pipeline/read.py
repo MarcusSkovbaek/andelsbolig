@@ -284,8 +284,11 @@ def sub_page_links(soup, base: str, kind: str = "own") -> list[str]:
     base_path = urllib.parse.urlparse(base).path.rstrip("/")
     out: list[str] = []
     for a in soup.find_all("a", href=True):
-        href = urllib.parse.urljoin(base, a["href"].strip())
-        p = urllib.parse.urlparse(href)
+        try:
+            href = urllib.parse.urljoin(base, a["href"].strip())
+            p = urllib.parse.urlparse(href)
+        except ValueError:  # ugyldigt link på siden, fx "http://[indsæt link]"
+            continue
         if p.scheme not in ("http", "https") or p.netloc.lower() != host:
             continue
         clean = urllib.parse.urlunparse((p.scheme, p.netloc, p.path, "", p.query, ""))
@@ -374,7 +377,10 @@ def run(args) -> None:
         futs = {ex.submit(read_association, c): i for i, c in enumerate(cands)}
         done = 0
         for f in __import__("concurrent.futures").futures.as_completed(futs):
-            results[futs[f]] = f.result()
+            try:
+                results[futs[f]] = f.result()
+            except Exception as e:  # én forenings side må ikke vælte de andre
+                print(f"  ! {cands[futs[f]].get('id')}: {type(e).__name__}: {e}"[:200])
             done += 1
             if done % 50 == 0:
                 print(f"  {done}/{len(cands)} foreninger læst", flush=True)

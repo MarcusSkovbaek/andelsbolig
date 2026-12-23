@@ -7,6 +7,7 @@ import gzip
 import os
 import sys
 import unittest
+from unittest import mock
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "pipeline"))
@@ -73,6 +74,127 @@ class Status(unittest.TestCase):
                            ("Indstillingsliste", "indstilling"), ("Anbefalet venteliste", "indstilling"),
                            ("Intern børneventeliste", "relation"), ("Venteliste", "alle")]:
             self.assertEqual(waitly.list_kind(name), kind, name)
+
+    def test_listetype_naar_navnet_har_bindestreg(self):
+        # "Intern venteliste - små lejligheder" er intern; "A/B X - …" er bare foreningens navn foran
+        for name, kind in [("Intern venteliste - små lejligheder", "beboere"), ("Ekstern venteliste - 2 værelser", "alle"),
+                           ("A/B Grøndalsvænge - Venteliste for interne", "beboere"), ("A/B X - Relationsliste - store boliger", "relation")]:
+            self.assertEqual(waitly.list_kind(name), kind, name)
+
+    def test_krav_i_teksten_er_strengere_end_listenavnet(self):
+        for text, acc in [
+            ("Fin forening. OBS. Dette er en relationsliste, dvs. at du skal have en relation til en i foreningen for at blive skrevet på ventelisten.", "relation"),
+            ("Du skal i stedet indstilles af en andelshaver, for at blive opskrevet på den eksterne venteliste.", "indstilling"),
+            ("Man kan kun blive opskrevet på ventelisten på anbefaling af en andelshaver.", "indstilling"),
+            ("Foreningens eksterne venteliste er for alle boligsøgende.", None),
+            ("Venteliste for relationer og ekstern venteliste. Kontakt bestyrelsen.", None)]:
+            r = waitly.text_requirement(text)
+            self.assertEqual(r and r["acc"], acc, text)
+        e = {"url": BASE + "x/y", "button": True, "signup_url": "https://app.waitly.dk/signup/x",
+             "lists": [{"name": "Ekstern venteliste", "total": 5, "public": True}],
+             "req": {"acc": "relation", "quote": "Dette er en relationsliste"}}
+        st = waitly.waitly_status(e)
+        self.assertEqual((st["s"], st["acc"], st["acc_why"]), ("open", "relation", "Dette er en relationsliste"))
+
+    def test_gebyr_og_pris(self):
+        self.assertEqual(waitly.text_fee("Det koster 250 kr./år, gældende fra opskrivningsdatoen."), "250 kr./år")
+        self.assertEqual(waitly.text_fee("Det koster pt. kr. 250 pr. år at stå på listen."), "250 kr./år")
+        self.assertIsNone(waitly.text_fee("En andel koster mellem ca. 1,9 – 3.000.000 kr. Det er gratis at stå på listen."))
+        self.assertEqual(waitly.price_text({"price": {"onetime": {"min": 750300, "max": 3240000}, "recurring": {"min": 2430, "max": 12313}}}),
+                         "0,75–3,24 mio. kr. · 2.430–12.313 kr./md.")
+        self.assertIsNone(waitly.price_text({"price": {"onetime": {"min": None, "max": None}, "recurring": None}}))
+
+
+class OmraadeTest(unittest.TestCase):
+    def test_sider_uden_postnummer_i_adressen_kommer_med(self):
+        xml = "".join(f"<loc>https://waitly.eu/da/foreninger/{x}</loc>" for x in (
+            "2100-koebenhavn-oe/a", "koebenhavn-k/a-b-na-tur", "unlocated/a-b-x", "1754/a-b-hedebygaard", "8000-aarhus-c/b", "2650-hvidovre/c"))
+        self.assertEqual([u.split("/foreninger/")[1] for u in waitly.sitemap_paths(xml)],
+                         ["1754/a-b-hedebygaard", "2100-koebenhavn-oe/a", "koebenhavn-k/a-b-na-tur", "unlocated/a-b-x"])
+
+    def test_omraadet_afgoeres_af_adressen(self):
+        self.assertTrue(waitly.in_area({"addresses": [{"text": "Nansensgade 20, 1366 København K"}]}))
+        self.assertFalse(waitly.in_area({"addresses": [{"text": "Mølleparken 13, 6650 Brørup"}]}))
+        self.assertFalse(waitly.in_area({"addresses": []}))
+        self.assertTrue(waitly.in_area({"area_zip": 2450, "addresses": []}))
+        # forkert placeret på Waitly: adressen afgør det, men en enkelt kontoradresse i København er ikke nok
+        self.assertTrue(waitly.in_area({"area_zip": 2740, "addresses": [{"text": "Sønder Boulevard 1, 1720 København V"}]}))
+        self.assertFalse(waitly.in_area({"area_zip": 2650, "addresses": [{"zip": "1620", "text": "x"}, {"zip": "2650", "text": "y"}, {"zip": "2650", "text": "z"}]}))
+
+
+class DatakontrolTest(unittest.TestCase):
+    """Den ubemandede kørsel må aldrig stille og roligt gøre alle foreninger til "Ikke oplyst"."""
+
+    def setUp(self):
+        self.prev = [{"url": f"{BASE}2100/x{i}", "type": "customer", "button": True, "signup_url": "https://app.waitly.dk/signup/x",
+                      "lists": [{"name": "Ekstern venteliste", "total": 1, "public": True}], "addresses": [{"text": "x"}],
+                      "fetched": waitly.common.TODAY + "T01:00:00"} for i in range(100)]
+
+    def stop(self, entries, failed=()):
+        with mock.patch.dict(os.environ, {"ANDEL_ACCEPT": ""}):
+            with self.assertRaises(waitly.DataGuard):
+                waitly.check(entries, self.prev, list(failed))
+
+    def test_normal_koersel_godkendes(self):
+        waitly.check(self.prev[2:], self.prev, [{"url": "x", "error": "HTTP 500"}])
+
+    def test_nyt_sideformat_stopper(self):
+        self.stop([dict(e, lists=[]) for e in self.prev])      # listerne kan ikke længere læses
+        self.stop([dict(e, button=False) for e in self.prev])  # knappen kan ikke længere læses
+        self.stop(self.prev[:60])                              # for få sider
+        self.stop(self.prev, [{"url": str(i), "error": "ingen strukturerede data"} for i in range(30)])
+
+    def test_manuel_godkendelse(self):
+        with mock.patch.dict(os.environ, {"ANDEL_ACCEPT": "1"}):
+            waitly.check(self.prev[:60], self.prev, [])
+
+    def test_enkelt_fejl_bruger_seneste_gode_aflaesning(self):
+        old = self.prev[0]
+        with mock.patch.object(waitly.common, "fetch", return_value={"status": 500, "error": "HTTP 500"}):
+            self.assertEqual(waitly.read_page(old["url"], old), (old, "HTTP 500"))
+            self.assertIsNone(waitly.read_page(old["url"], dict(old, fetched="2020-01-01T00:00:00"))[0])
+        with mock.patch.object(waitly.common, "fetch", return_value={"status": 404, "error": "HTTP 404"}):
+            self.assertEqual(waitly.read_page(old["url"], old)[0]["lists"], old["lists"])  # ét 404 kan være en fejl
+            self.assertIsNone(waitly.read_page(old["url"], dict(old, gone_since="2020-01-01"))[0])  # nedlagt side
+
+
+class RettelserTest(unittest.TestCase):
+    def test_kun_naar_id_og_navn_passer(self):
+        cor = {"fjern": [{"id": 1, "n": "E/F X"}], "ret": [{"id": 2, "n": "A/B Y", "felter": {"zip": 2300}}]}
+        recs = [{"id": 1, "n": "E/F X"}, {"id": 2, "n": "A/B Y", "zip": 2000}, {"id": 1, "n": "A/B Ny"}]
+        self.assertEqual(waitly.common.apply_corrections(recs, cor), [{"id": 2, "n": "A/B Y", "zip": 2300}, {"id": 1, "n": "A/B Ny"}])
+
+    def test_rettelser_rammer_eksisterende_poster(self):
+        c = waitly.common.load_json
+        names = {(r["id"], r["n"]) for r in (c("foreninger.json", []) + c("foreninger_waitly.json", []))}
+        kept = {r["id"] for r in waitly.common.load_records()}
+        for x in waitly.common.load_corrections()["fjern"]:
+            if x["id"] < 1000:
+                self.assertIn((x["id"], x["n"]), names)
+            if x["samme_som"]:
+                self.assertIn(x["samme_som"], kept)
+
+
+class AdresseTest(unittest.TestCase):
+    def test_metrostationer(self):
+        import build
+        import kml
+        st = {n: (a, b) for n, a, b in build.stations()}
+        self.assertEqual(st, {n: tuple(c) for n, c in kml.ST.items()})  # kort og KML bruger samme koordinater
+        # kontrolleret mod OpenStreetMap 23.12.2026 (lå før 632 m forkert)
+        self.assertLess(build.hav(*st["Nørrebros Runddel"], 55.69353, 12.54893), 30)
+
+    def test_forkortelser_er_samme_gade(self):
+        from classify import street_numbers
+        for a, b in [("Ndr. Fasanvej 3", "Nordre Fasanvej 3"), ("Gl. Kongevej 10", "Gammel Kongevej 10"), ("Sct. Annæ Gade 5", "Sankt Annæ Gade 5")]:
+            self.assertEqual(street_numbers(a), street_numbers(b))
+
+    def test_register(self):
+        import adresser
+        c, exact = adresser.find("Ndr. Fasanvej 3", 2000, "Frederiksberg")
+        self.assertTrue(exact)
+        self.assertTrue(55.67 < c[0] < 55.70 and 12.51 < c[1] < 12.54)
+        self.assertIsNone(adresser.find("Findesikkevej 1", 2000, "Frederiksberg"))
 
     def test_flere_waitly_sider_med_forskellig_status_er_uklart(self):
         a = {"url": "a", "button": True, "signup_url": "s", "type": "customer",

@@ -57,11 +57,29 @@ def save_json(path: str, obj, indent: int | None = 1) -> None:
     os.replace(tmp, path)
 
 
+def load_corrections() -> dict:
+    return load_json("rettelser.json", {}) or {}
+
+
+def load_base() -> list[dict]:
+    """foreninger.json med de manuelle rettelser (data/rettelser.json): dubletter og ikke-andelsboligforeninger
+    fjernes, og fejl i kildedata rettes. En rettelse gælder kun, når både id og navn passer, fordi id'er
+    ≥ 1000 (nye fra Andelsbasen) kan rykke."""
+    return apply_corrections(load_json("foreninger.json") or load_json("recs_seed.json") or [])
+
+
+def apply_corrections(recs: list[dict], cor: dict | None = None) -> list[dict]:
+    cor = load_corrections() if cor is None else cor
+    drop = {(x["id"], x["n"]) for x in cor.get("fjern", [])}
+    fix = {(x["id"], x["n"]): x["felter"] for x in cor.get("ret", [])}
+    return [dict(r, **fix.get((r["id"], r["n"]), {})) for r in recs if (r["id"], r["n"]) not in drop]
+
+
 def load_records() -> list[dict]:
     """Foreningerne: Andelsbasen/prototype (foreninger.json) + nye fundet på Waitly (foreninger_waitly.json)."""
-    base = load_json("foreninger.json") or load_json("recs_seed.json") or []
+    base = load_base()
     ids = {r["id"] for r in base}
-    return base + [r for r in (load_json("foreninger_waitly.json", []) or []) if r["id"] not in ids]
+    return base + apply_corrections([r for r in (load_json("foreninger_waitly.json", []) or []) if r["id"] not in ids])
 
 
 # ---------------------------------------------------------------- normalisering
@@ -133,10 +151,11 @@ def _sess():
 
 
 def _wait(host: str) -> None:
-    host = host.split(":")[0]
+    host = host.split(":")[0].lower()
+    host = host[4:] if host.startswith("www.") else host  # www- og ikke-www-udgaven er samme domæne
     with _lock("rate:" + host):
         t = _last.get(host, 0)
-        iv = HOST_INTERVAL.get(host[4:] if host.startswith("www.") else host, MIN_INTERVAL)
+        iv = HOST_INTERVAL.get(host, MIN_INTERVAL)
         dt = time.time() - t
         if dt < iv:
             time.sleep(iv - dt)
@@ -194,6 +213,14 @@ def cache_file(url: str) -> str:
     return os.path.join(CACHE, hashlib.sha1(url.encode()).hexdigest() + ".json")
 
 
+def _read_cache(cf: str) -> dict | None:
+    try:
+        with open(cf, encoding="utf-8") as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return None
+
+
 def fetch(url: str, max_age_days: float | None = 30, timeout: int = 30) -> dict:
     """Hent URL med cache. Returnerer {url, final_url, status, fetched, html, error}.
 
@@ -203,9 +230,8 @@ def fetch(url: str, max_age_days: float | None = 30, timeout: int = 30) -> dict:
     if os.environ.get("ANDEL_REFRESH"):
         max_age_days = None
     max_h = os.environ.get("ANDEL_MAX_AGE_HOURS")
-    if max_age_days is not None and os.path.exists(cf):
-        with open(cf, encoding="utf-8") as f:
-            c = json.load(f)
+    c = _read_cache(cf) if max_age_days is not None else None
+    if c:
         try:
             if max_h:  # opdateringstilstand: alder i timer (fx 10 t ved opdatering 2× dagligt)
                 fresh = (_dt.datetime.now() - _dt.datetime.fromisoformat(c["fetched"][:19])).total_seconds() <= float(max_h) * 3600
@@ -252,21 +278,17 @@ def fetch(url: str, max_age_days: float | None = 30, timeout: int = 30) -> dict:
     transient = (out["status"] is None and not (out["error"] or "").startswith(("robots.txt tillader", "blokeret", "omdirigeret"))) \
         or out["status"] == 429 or (out["status"] or 0) >= 500
     if transient:
-        old = None
-        if os.path.exists(cf):
-            try:
-                with open(cf, encoding="utf-8") as f:
-                    old = json.load(f)
-            except Exception:
-                old = None
+        old = _read_cache(cf)
         if old and old.get("status") == 200 and not old.get("error"):
             old["stale"] = f"seneste hentning fejlede midlertidigt ({out['error'] or out['status']}); gemt kopi fra {old['fetched'][:10]} bruges"
             return old
         return out
     if (out["status"] is not None and out["status"] < 500) or (out["error"] or "").startswith(("robots", "blokeret", "omdirigeret")):
         os.makedirs(CACHE, exist_ok=True)
-        with open(cf, "w", encoding="utf-8") as f:
+        tmp = f"{cf}.{os.getpid()}.{threading.get_ident()}.tmp"  # atomisk: en halv fil kan aldrig læses
+        with open(tmp, "w", encoding="utf-8") as f:
             json.dump(out, f, ensure_ascii=False)
+        os.replace(tmp, cf)
     return out
 
 

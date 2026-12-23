@@ -30,6 +30,16 @@ MONTHS = ["januar", "februar", "marts", "april", "maj", "juni", "juli", "august"
 ADMIN_HOSTS = ("probo.dk", "byogbolig.com", "flatr.dk", "dabea.dk", "housing.vg.dk",
                "aeaforeninger.dk", "cobblestone.dk", "deas.dk", "boligexperten.dk", "oadv.dk")
 NEVER_SOURCE = ("andelsbasen.dk", "ventelistevalg.dk")
+# kataloger og virksomhedsregistre: aldrig foreningens hjemmeside
+DIRECTORY = ("paqle.dk", "andelsnoglen.dk", "virmo.dk", "vores-frederiksberg.dk", "cylex.dk", "ownr.dk", "krak.dk", "proff.dk", "facebook.com")
+# foreningens side hos en administrator eller et ventelistesystem: linkes, men kaldes ikke "egen hjemmeside"
+ADMIN_SITE = ("byogbolig.com", "flatr.dk", "dabea.dk", "homannlaw.dk")
+
+
+def on_host(url: str | None, hosts) -> bool:
+    h = host_of(url or "")
+    return any(h == x or h.endswith("." + x) for x in hosts)
+
 
 # ------------------------------------------------------------------ tekstmønstre
 _LIST = r"(?:venteliste\w*|(?:den\s+)?(?:eksterne\s+|interne\s+)?liste[n]?|opskrivning\w*|tilmelding\w*)"
@@ -112,8 +122,15 @@ _STREET_NUM = re.compile(
 _NOISE_WORDS = {"a b", "ab", "abf", "a", "b", "andelsboligforeningen", "andelsboligforening", "af", "st", "th", "tv", "mf", "sal", "nr", "og"}
 
 
+# ikke andelsboligforeninger
+NOT_ANDEL_RX = re.compile(r"^(?:E/F|EF\b|Ejerforening|EJD\b|Grundejerforening|G[åa]rdlaug)|garageudlejning|g[åa]rdlauget", re.I)
+
+_STREET_ABBR = {"ndr": "nordre", "sdr": "soender", "gl": "gammel", "sct": "sankt", "skt": "sankt", "chr": "christian", "dr": "doktor",
+                "kgs": "kongens"}
+
+
 def _street_key(s: str) -> str:
-    s = norm_name(s)
+    s = " ".join(_STREET_ABBR.get(w, w) for w in norm_name(s).split())
     s = re.sub(r"\b(a b|abf|ab|af)\b", " ", s)
     s = re.sub(r"\balle\b", "alle", s)
     s = s.replace(" ", "")
@@ -160,7 +177,10 @@ def zips_in(text: str) -> list[int]:
 
 
 def host_of(url: str) -> str:
-    h = (urllib.parse.urlparse(url or "").hostname or "").lower().rstrip(".")
+    try:
+        h = (urllib.parse.urlparse(url or "").hostname or "").lower().rstrip(".")
+    except ValueError:  # ugyldig adresse
+        return ""
     return h[4:] if h.startswith("www.") else h
 
 

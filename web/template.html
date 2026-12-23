@@ -132,11 +132,10 @@ body.nofl{overflow:hidden}
 <div class="fg"><h3>Afstand til metro</h3><div class="chips" id="f-m"></div></div>
 <div class="fg"><h3>Altan (kun hvor det er oplyst)</h3><div class="chips" id="f-b"></div></div>
 <div class="fg"><h3>Faciliteter (kun hvor det er oplyst)</h3><div class="chips" id="f-f"></div></div>
-<div class="fg"><h3>Forventet ventetid (oplyst af foreningen)</h3><div class="chips" id="f-w"></div></div>
-<div class="fg"><h3>Byggeår</h3><div class="chips" id="f-y"></div></div>
-<div class="fg"><h3>Antal på den eksterne venteliste</h3><div class="chips" id="f-l"></div></div>
+<div class="fg"><h3>Byggeår (kun hvor det er oplyst)</h3><div class="chips" id="f-y"></div></div>
+<div class="fg"><h3>Antal på ventelisten (kun hvor Waitly oplyser det)</h3><div class="chips" id="f-l"></div></div>
 <div class="fg"><h3>Foreningens størrelse</h3><div class="chips" id="f-h"></div></div>
-<div class="fg"><h3>Gennemsnitlig boligstørrelse</h3><div class="chips" id="f-z"></div></div>
+<div class="fg"><h3>Gennemsnitlig boligstørrelse (kun hvor den er oplyst)</h3><div class="chips" id="f-z"></div></div>
 <div class="fg"><h3>Andet</h3><div class="chips" id="f-o"></div></div>
 <button class="reset" id="reset">Nulstil alle filtre</button>
 </div></div>
@@ -147,11 +146,12 @@ body.nofl{overflow:hidden}
 <p><b>Status kommer kun fra Waitly.</b> Alle Waitly-sider for andelsboligforeninger i København og på Frederiksberg aflæses, og hver side knyttes til foreningen efter navn og adresse (husnummeret skal passe). Waitly-siden er linket under “Kilde” på hvert kort. <b>Åben for tilmelding</b>: Waitly viser knappen “Tilmeld dig listen”, og mindst én venteliste er åben for tilmelding. “Hvem kan skrive sig op” viser, hvem den åbne liste er for (fx kun familie/relation til en andelshaver). <b>Lukket for tilmelding</b>: Waitly viser foreningens ventelister, men ingen af dem er åben for tilmelding. <b>Ikke oplyst</b>: foreningen er ikke på Waitly, har ingen ventelister dér, eller Waitly er uklar. Se da foreningens egen hjemmeside, som er linket på kortet, hvis den kendes. Foreningernes egne sider, Ventelistevalg og Andelsbasen bruges aldrig som kilde til status.</p>
 <p><b>Aflæsningsdato:</b> <span id="vdate2"></span>.</p>
 <p><b>Sidst opdateret:</b> <span id="updated">ikke oplyst</span>. Data opdateres automatisk to gange dagligt.</p>
-<p><b>Beregnet:</b> Metroafstand er fugleflugt fra stationens koordinater til foreningens placering og er markeret “beregnet”. Placeringen er omtrentlig, hvis koordinaterne ikke stammer fra DAWA (adresseopslag); browseren forsøger at forfine dem, når der er netforbindelse. Pris er bydelens median for udbudte andelsboliger (findandel.dk) ganget med boligstørrelsen, medmindre foreningen eller Waitly selv oplyser en pris, og er kun en pejling på bydelsniveau.</p>
-<p><b>Hvem kan skrive sig op</b> læses ud fra navnet på den åbne venteliste på Waitly: ekstern liste = alle; relations-, familie- og børnelister = kun familie/relation til en andelshaver; indstillings- og anbefalingslister = kræver indstilling; interne lister = kun beboere. Alle foreningens lister vises på kortet med “åben” eller “lukket” og antal opskrevne.</p>
+<p><b>Beregnet:</b> Metroafstand er fugleflugt fra stationens koordinater til foreningens placering og er markeret “beregnet”. Placeringen er husnummerets koordinat i OpenStreetMap; de få foreninger uden kendt adresse er markeret “placering omtrentlig”. Pris er bydelens median for udbudte andelsboliger (findandel.dk) ganget med boligstørrelsen, medmindre Waitly oplyser foreningens priser, og er kun en pejling på bydelsniveau.</p>
+<p><b>Hvem kan skrive sig op</b> læses ud fra navnet på den åbne venteliste på Waitly og fra foreningens tekst samme sted, hvis den stiller et strengere krav (citatet står på kortet): ekstern liste = alle; relations-, familie- og børnelister = kun familie/relation til en andelshaver; indstillings- og anbefalingslister = kræver indstilling; interne lister = kun beboere. Alle foreningens lister vises på kortet med “åben” eller “lukket” og antal opskrevne.</p>
+<p><b>Gebyr:</b> “(Waitly)” betyder, at beløbet står i foreningens tekst på Waitly. “Ubekræftet” er et tidligere indsamlet beløb, som skal tjekkes hos foreningen.</p>
 <p><b>Filtre:</b> Valg inden for samme gruppe kombineres med ELLER (fx Elevator <i>eller</i> Gård). Valg på tværs af grupper kombineres med OG: alle grupper skal være opfyldt.</p>
-<p><b>Venteliste og faciliteter:</b> “På listen” er antal opskrevne på den åbne liste ifølge Waitly (ellers den eksterne); interne lister og familielister går som regel forud. Altan, elevator, gård og husdyr er kun markeret, hvor det står i foreningens beskrivelse, så et filter viser kun foreninger, hvor det er oplyst. Solforholdsknappen åbner SunCalc med solens bane 21. juni kl. 17.</p>
-<p>Kilder: status fra Waitly-sider; beskrivelser og faciliteter også fra foreningernes egne hjemmesider · kort: Leaflet fra cdnjs, Esri, OpenStreetMap, CARTO, CyclOSM · adresseopslag: DAWA</p>
+<p><b>Venteliste og faciliteter:</b> “På listen” er antal opskrevne på den åbne liste ifølge Waitly ; interne lister og familielister går som regel forud. Altan, elevator, gård og husdyr er kun markeret, hvor det står i foreningens beskrivelse, så et filter viser kun foreninger, hvor det er oplyst. Solforholdsknappen åbner SunCalc med solens bane 21. juni kl. 17.</p>
+<p>Kilder: status fra Waitly-sider; beskrivelser og faciliteter også fra foreningernes egne hjemmesider · kort: Leaflet fra cdnjs, Esri, OpenStreetMap, CARTO, CyclOSM · adresser: © OpenStreetMap-bidragydere (ODbL)</p>
 </footer>
 
 <script>/*__VENDOR_JS__*/</script>
@@ -164,7 +164,7 @@ const CITY={"Frederiksberg":"2000 Frederiksberg","Frederiksberg C":"Frederiksber
 const PRICE={"Frederiksberg":36000,"Frederiksberg C":36000,"Vesterbro":36000,"Indre By":29200,"Nørrebro":29200,"Østerbro":29200,"Amager":23000,"Nordvest":23000,"Sydvest":23000,"Valby":23000,"Vanløse":23000,"Brønshøj":23000};
 const SL={open:["Åben for tilmelding","var(--open)","#2e7d4f"],closed:["Lukket for tilmelding","var(--closed)","#b3392f"],nv:["Ikke oplyst","var(--none)","#8a8a8a"]};
 const ACC={alle:"Alle kan skrive sig op",relation:"Kun familie/relation til en andelshaver",indstilling:"Kræver indstilling fra andelshaver",beboere:"Kun for beboere"};
-const ST=[["Vanløse",55.6873,12.4914],["Flintholm",55.6858,12.4995],["Lindevang",55.6836,12.5131],["Fasanvej",55.6815,12.5229],["Frederiksberg",55.6812,12.5317],["Forum",55.6818,12.5524],["Nørreport",55.6835,12.5713],["Kongens Nytorv",55.6797,12.5857],["Christianshavn",55.6722,12.5916],["Amagerbro",55.6633,12.6025],["Lergravsparken",55.6621,12.6165],["Øresund",55.6612,12.629],["Amager Strand",55.6564,12.6326],["Femøren",55.6449,12.6383],["Kastrup",55.6356,12.6469],["Lufthavnen",55.6303,12.6493],["Islands Brygge",55.6633,12.5852],["DR Byen",55.656,12.589],["Sundby",55.6452,12.5858],["Bella Center",55.638,12.583],["Ørestad",55.629,12.5794],["Vestamager",55.6191,12.5757],["Rådhuspladsen",55.676,12.569],["København H",55.6726,12.5642],["Frederiksberg Allé",55.674,12.547],["Aksel Møllers Have",55.6862,12.534],["Nuuks Plads",55.689,12.543],["Nørrebros Runddel",55.6945,12.539],["Nørrebro",55.7005,12.5375],["Skjolds Plads",55.703,12.549],["Vibenshus Runddel",55.7065,12.564],["Poul Henningsens Plads",55.709,12.577],["Trianglen",55.699,12.577],["Østerport",55.693,12.586],["Marmorkirken",55.6855,12.5895],["Gammel Strand",55.678,12.579],["Nordhavn",55.7055,12.59],["Orientkaj",55.712,12.596],["Enghave Plads",55.668,12.545],["Havneholmen",55.662,12.559],["Enghave Brygge",55.656,12.555],["Sluseholmen",55.646,12.545],["Mozarts Plads",55.648,12.533],["København Syd",55.655,12.515]];
+const ST=[["Vanløse",55.68715,12.4925],["Flintholm",55.68587,12.49949],["Lindevang",55.68345,12.51319],["Fasanvej",55.68159,12.52357],["Frederiksberg",55.68117,12.53222],["Forum",55.68181,12.55254],["Nørreport",55.68386,12.57108],["Kongens Nytorv",55.67963,12.58508],["Christianshavn",55.6721,12.59138],["Amagerbro",55.6634,12.60289],["Lergravsparken",55.66224,12.61705],["Øresund",55.66144,12.62872],["Amager Strand",55.65614,12.63186],["Femøren",55.64519,12.63834],["Kastrup",55.63572,12.64695],["Lufthavnen",55.63091,12.64922],["Islands Brygge",55.66341,12.58521],["DR Byen",55.65577,12.58902],["Sundby",55.64525,12.58572],["Bella Center",55.63807,12.58293],["Ørestad",55.62901,12.57935],["Vestamager",55.61937,12.57558],["Rådhuspladsen",55.67644,12.5682],["København H",55.6714,12.56388],["Frederiksberg Allé",55.67351,12.54061],["Aksel Møllers Have",55.68605,12.53295],["Nuuks Plads",55.68848,12.54253],["Nørrebros Runddel",55.69353,12.54893],["Nørrebro",55.70005,12.53797],["Skjolds Plads",55.7035,12.54877],["Vibenshus Runddel",55.7064,12.56478],["Poul Henningsens Plads",55.70948,12.57614],["Trianglen",55.69925,12.57555],["Østerport",55.69288,12.58592],["Marmorkirken",55.68513,12.58903],["Gammel Strand",55.67759,12.57893],["Nordhavn",55.70743,12.59157],["Orientkaj",55.71184,12.59518],["Enghave Plads",55.66723,12.54679],["Havneholmen",55.66099,12.55931],["Enghave Brygge",55.65407,12.55651],["Sluseholmen",55.64583,12.54441],["Mozarts Plads",55.64897,12.53434],["København Syd",55.65299,12.51597]];
 const STX=Object.fromEntries(ST.map(s=>[s[0],[s[1],s[2]]]));
 const LINES={M1:["#00825A",["Vanløse","Flintholm","Lindevang","Fasanvej","Frederiksberg","Forum","Nørreport","Kongens Nytorv","Christianshavn","Islands Brygge","DR Byen","Sundby","Bella Center","Ørestad","Vestamager"]],
 M2:["#F2B705",["Vanløse","Flintholm","Lindevang","Fasanvej","Frederiksberg","Forum","Nørreport","Kongens Nytorv","Christianshavn","Amagerbro","Lergravsparken","Øresund","Amager Strand","Femøren","Kastrup","Lufthavnen"]],
@@ -176,35 +176,38 @@ const fmt=n=>Number(n).toLocaleString("da-DK");
 const dist=m=>m==null?"":(m>=1000?(m/1000).toFixed(1).replace(".",",")+" km":m+" m");
 const hav=(a,b,c,d)=>{const t=x=>x*Math.PI/180,h=Math.sin(t(c-a)/2)**2+Math.cos(t(a))*Math.cos(t(c))*Math.sin(t(d-b)/2)**2;return Math.round(12742000*Math.asin(Math.sqrt(h)));};
 const nearest=(la,ln)=>{let b=null;for(const s of ST){const d=hav(la,ln,s[1],s[2]);if(!b||d<b[1])b=[s[0],d];}return b;};
-const feeNum=f=>{const m=String(f||"").match(/(\d+)/);return m?+m[1]:null;};
+const feeNum=f=>{if(/gratis/i.test(f||""))return 0;const m=(String(f||"").match(/\d+/g)||[]).map(Number).filter(n=>n>=20&&n<2000);return m.length?Math.max(...m):null;};
 
-const items=R.map((r,i)=>{const x=Object.assign({},r,{i});x.s=SL[x.s]?x.s:"nv";x.acc=ACC[x.acc]?x.acc:"alle";x.ad=x.ad||"";x.a=x.a||"";
+// søgning: "alle", "allé" og "allè" er ens, ligeså "aa"/"å" og forkortelser som "Ndr."
+const norm=s=>String(s||"").toLowerCase().replace(/[éèê]/g,"e").replace(/[üÿ]/g,"y").replace(/ö/g,"ø").replace(/ä/g,"æ").replace(/aa/g,"å").replace(/\b(ndr|gl|sct|skt|chr|dr)\.\s*/g,(m,k)=>({ndr:"nordre ",gl:"gammel ",sct:"sankt ",skt:"sankt ",chr:"christian ",dr:"doktor "})[k]).replace(/[.,\/()]+/g," ").replace(/\s+/g," ").trim();
+const items=R.map((r,i)=>{const x=Object.assign({},r,{i});x.s=SL[x.s]?x.s:"nv";x.acc=x.s==="open"&&ACC[x.acc]?x.acc:null;x.ad=x.ad||"";x.a=x.a||"";
   x.full=/\d{4}/.test(x.ad)?x.ad:(x.ad+(CITY[x.a]?", "+CITY[x.a]:"")).replace(/^, /,"");
   const c=Array.isArray(r.c)&&r.c.length===2?r.c:[55.678,12.56];
-  x.g={lat:c[0],lng:c[1],est:r.geo!=="dawa"};
+  x.g={lat:c[0],lng:c[1],est:!["adresse","waitly"].includes(r.geo)};
+  x.hay=norm([x.n,x.full,x.a,x.desc].filter(Boolean).join(" "));
   if(x.ms&&x.md!=null){x.dm=x.md;}else{const n=nearest(x.g.lat,x.g.lng);x.calc=n[0];x.dm=n[1];}return x;});
 const dkDate=d=>{const m=/^(\d{4})-(\d{2})-(\d{2})/.exec(d||"");return m?(+m[3])+"."+(+m[2])+"."+m[1]:"";};
 const metaDate=typeof META!=="undefined"&&META.date?dkDate(META.date):"";
 {const u=typeof META!=="undefined"&&META.updated?/^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})/.exec(META.updated):null;
+ if(u&&Date.now()-new Date(META.updated)>3*864e5)document.querySelector(".lead").insertAdjacentHTML("beforebegin",`<p class="note" id="gammel"><b>Data er ikke opdateret siden ${dkDate(META.updated)}.</b> Tjek status på Waitly, før du går ud fra den.</p>`);
  if(u)document.getElementById("updated").textContent=(+u[3])+"."+(+u[2])+"."+u[1]+" kl. "+u[4]+"."+u[5];}
 document.getElementById("vdate").textContent=metaDate||"(dato ikke oplyst)";document.getElementById("vdate2").textContent=metaDate?"Siderne er aflæst "+metaDate+" (nogle fra en gemt kopi)":"ikke oplyst";
 
 // ---------- filtre ----------
-const F0=1;const F={c:new Set(),s:new Set(["open","closed","nv"]),a:new Set(),m:0,b:new Set(),f:new Set(),w:new Set(),y:new Set(),l:0,h:new Set(),z:0,o:new Set()};
+const F0=1;const F={c:new Set(),s:new Set(),a:new Set(),m:0,b:new Set(),f:new Set(),y:new Set(),l:0,h:new Set(),z:0,o:new Set()};
 const OPTS={
  s:Object.keys(SL).map(k=>[k,`<span class="dot" style="background:${SL[k][1]}"></span>${SL[k][0]}`]),
  a:[...new Set(items.map(x=>x.a))].map(a=>[a,a]),
  m:[[0,"Alle"],[400,"≤ 400 m"],[600,"≤ 600 m"],[1000,"≤ 1 km"]],
- c:Object.entries(ACC).map(([k,v])=>[k,v]),
+ c:Object.entries(ACC).filter(([k])=>k!=="beboere"||items.some(x=>x.acc===k)),
  b:[["alt","Har altan"],["sunny","Altan mod syd/vest"],["both","Altan på begge sider"]],
  f:[["el","Elevator"],["gard","Gård/have"],["pets","Husdyr tilladt"]],
- w:[["w1","Under 3 år"],["w2","3–10 år"],["w3","Over 10 år"],["w0","Ikke oplyst"]],
  y:[["a","Før 1920"],["b","1920–1959"],["c","1960 og senere"]],
  l:[[0,"Alle"],[100,"Under 100"],[250,"Under 250"],[500,"Under 500"],[1000,"Under 1.000"]],
  h:[["s","Under 30 boliger"],["m","30–100"],["l","Over 100"]],
  z:[[0,"Alle"],[60,"Mindst 60 m²"],[75,"Mindst 75 m²"],[90,"Mindst 90 m²"]],
- o:[["wait","Ventetid oplyst"],["price","Pris oplyst af foreningen"],["fee","Gebyr højst 250 kr."],["desc","Har beskrivelse"],["link","Direkte tilmeldingslink"]]};
-const MULTI=new Set(["s","a","b","c","f","w","y","h","o"]);
+ o:[["price","Pris oplyst på Waitly"],["fee","Gebyr højst 250 kr."],["desc","Har beskrivelse"],["link","Direkte tilmeldingslink"],["home","Har egen hjemmeside"]]};
+const MULTI=new Set(["s","a","b","c","f","y","h","o"]);
 function chips(k){
   const el=document.getElementById("f-"+k);
   el.innerHTML=OPTS[k].map(([v,t])=>{const on=MULTI.has(k)?F[k].has(v):String(F[k])===String(v);
@@ -215,27 +218,26 @@ document.getElementById("panel").addEventListener("click",e=>{
   const b=e.target.closest(".chip");if(!b)return;const k=b.dataset.k;let v=b.dataset.v;
   if(["m","l","z"].includes(k))v=+v;
   if(MULTI.has(k)){F[k].has(v)?F[k].delete(v):F[k].add(v);}else F[k]=v;
-  chips(k);render();
+  chips(k);const nb=[...document.querySelectorAll(`#f-${k} .chip`)].find(c=>c.dataset.v===b.dataset.v);if(nb)nb.focus({preventScroll:true});render();
 });
-document.getElementById("reset").onclick=()=>{F.s=new Set(["open","closed","nv"]);["a","b","c","f","w","y","h","o"].forEach(k=>F[k].clear());F.m=0;F.l=0;F.z=0;document.getElementById("q").value="";allChips();render();};
+document.getElementById("reset").onclick=()=>{["s","a","b","c","f","y","h","o"].forEach(k=>F[k].clear());F.m=0;F.l=0;F.z=0;document.getElementById("q").value="";allChips();render();};
 const fbtn=document.getElementById("fbtn"),panel=document.getElementById("panel");
 fbtn.onclick=()=>{const on=panel.classList.toggle("show");fbtn.setAttribute("aria-expanded",on);};
-function nActive(){let n=0;if(F.s.size!==3)n++;["a","b","c","f","w","y","h","o"].forEach(k=>{if(F[k].size)n++;});n+=F.m?1:0;n+=F.l?1:0;n+=F.z?1:0;return n;}
+function nActive(){let n=0;["s","a","b","c","f","y","h","o"].forEach(k=>{if(F[k].size)n++;});n+=F.m?1:0;n+=F.l?1:0;n+=F.z?1:0;return n;}
 function pass(x,q){
-  if(!F.s.has(x.s))return false;
+  if(F.s.size&&!F.s.has(x.s))return false;
   if(F.c.size&&!F.c.has(x.acc))return false;
   if(F.a.size&&!F.a.has(x.a))return false;
   if(F.m&&!(x.dm!=null&&x.dm<=F.m))return false;
   const any=(k,fn)=>!F[k].size||[...F[k]].some(fn);
   if(!any("b",v=>v==="alt"?!!x.alt:v==="sunny"?!!(x.sun&&(x.sun[0]==="sv"||x.sun[0]==="v")):!!(x.sun&&x.sun[0]==="begge")))return false;
   if(!any("f",v=>v==="el"?!!x.el:v==="gard"?!!x.gard:(x.pets==="ja"||x.pets==="delvis")))return false;
-  if(!any("w",v=>v==="w0"?!x.wy:!!x.wy&&(v==="w1"?x.wy[1]<3:v==="w2"?(x.wy[1]>=3&&x.wy[1]<=10):x.wy[1]>10)))return false;
   if(!any("y",v=>!!x.yr&&(v==="a"?x.yr<1920:v==="b"?(x.yr>=1920&&x.yr<1960):x.yr>=1960)))return false;
   if(F.l&&!(x.L!=null&&x.L<F.l))return false;
   if(!any("h",v=>x.h!=null&&(v==="s"?x.h<30:v==="m"?(x.h>=30&&x.h<=100):x.h>100)))return false;
   if(F.z&&!(x.m2&&x.m2>=F.z))return false;
-  if(!any("o",v=>v==="wait"?!!x.wait:v==="price"?!!x.price:v==="fee"?(feeNum(x.fee)!=null&&feeNum(x.fee)<=250):v==="desc"?!!x.desc:!!x.u))return false;
-  if(q&&!(x.n+" "+x.full+" "+x.desc+" "+x.a).toLowerCase().includes(q))return false;
+  if(!any("o",v=>v==="price"?!!x.price:v==="fee"?(feeNum(x.fee)!=null&&feeNum(x.fee)<=250):v==="desc"?!!x.desc:v==="home"?!!x.home:/waitly\.dk\/signup/.test(x.u||"")))return false;
+  if(q&&!q.split(" ").every(w=>x.hay.includes(w)))return false;
   return true;
 }
 
@@ -244,11 +246,11 @@ function signup(x){
   if(!x.u)return null;
   if(x.u.includes("waitly.dk/signup"))return {url:x.u,txt:x.acc==="alle"?"Skriv dig op (Waitly)":"Skriv dig op (Waitly) – se hvem der kan"};
   if(x.u.includes("waitly.eu"))return {url:x.u,txt:"Se foreningen på Waitly"};
-  return {url:x.u,txt:"Foreningens egen hjemmeside"};
+  return {url:x.u,txt:x.home_adm?"Foreningens side hos administratoren":"Foreningens egen hjemmeside"};
 }
 function listsHtml(x){
   if(!x.lists||!x.lists.length)return "";
-  return x.lists.map(l=>`<span style="white-space:nowrap">${l.public?'<b style="color:var(--open)">åben</b>':'<span style="color:var(--mute)">lukket</span>'} · ${esc(l.name)}${l.total!=null?` (${fmt(l.total)})`:""}</span>`).join("<br>");
+  return x.lists.map(l=>`<span style="white-space:nowrap">${x.s==="nv"?"":l.public?'<b style="color:var(--open)">åben</b> · ':'<span style="color:var(--mute)">lukket</span> · '}${esc(l.name)}${l.total!=null?` (${fmt(l.total)})`:""}</span>`).join("<br>");
 }
 function short(u){const t=u.replace(/^https?:\/\/(www\.)?/,"");return t.length>48?t.slice(0,47)+"…":t;}
 function metroHtml(x){return x.ms?`<b style="color:var(--open)">${esc(x.ms)}</b> · ${dist(x.md)}`:x.calc?`<b style="color:var(--unk)">${esc(x.calc)}</b> · ca. ${dist(x.dm)} <span class="calc">(beregnet)</span>`:"ikke oplyst";}
@@ -273,17 +275,19 @@ function card(x){
    ["På listen",x.L!=null?fmt(x.L)+" opskrevne":"ikke oplyst"]];
   if(x.lists&&x.lists.length)rows.push(["Ventelister på Waitly",listsHtml(x)]);
   if(x.sun)rows.push(["Altan og sol",esc(x.sun[1])]);
-  if(x.sold)rows.push(["Salg pr. år","ca. "+x.sold+(x.L?` · ca. ${fmt(Math.round(x.L/x.sold))} pr. salg`:"")]);
+  if(x.acc_why)rows.push(["Krav",`<i>“${esc(x.acc_why)}”</i> <span class="calc" style="color:var(--mute)">(Waitly)</span>`]);
+  if(x.sold)rows.push(["Salg pr. år","ca. "+x.sold]);
+  if(x.st)rows.push(["Foreningen stiftet",x.st]);
   if(x.wait)rows.push(["Ventetid",esc(x.wait)]);
-  rows.push(["Gebyr",esc(x.fee||"ikke oplyst")],["Pris",priceHtml(x)],["Status tjekket",esc(x.src||(x.vdate?"aflæst "+dkDate(x.vdate):"ikke oplyst"))]);
-  if(x.home)rows.push(["Foreningens hjemmeside",`<a href="${esc(x.home)}" target="_blank" rel="noopener">${esc(short(x.home))}</a>`]);
+  rows.push(["Gebyr",x.fee?esc(x.fee)+(x.fee_w?" <span class='calc' style='color:var(--mute)'>(Waitly)</span>":" <span class='calc'>(ubekræftet, tjek hos foreningen)</span>"):"ikke oplyst"],["Pris",priceHtml(x)],["Status tjekket",esc(x.src||(x.vdate?"aflæst "+dkDate(x.vdate):"ikke oplyst"))]);
+  if(x.home)rows.push([x.home_adm?"Side hos administratoren":"Foreningens hjemmeside",`<a href="${esc(x.home)}" target="_blank" rel="noopener">${esc(short(x.home))}</a>`]);
   if(x.vurl)rows.push(["Kilde",`<a href="${esc(x.vurl)}" target="_blank" rel="noopener">${esc(short(x.vurl))}</a>${x.vq?`<br><i style="color:var(--mute)">“${esc(x.vq)}”</i>`:""}${x.vdate?`<br><span class="calc" style="color:var(--mute)">aflæst ${dkDate(x.vdate)}</span>`:""}`]);
   return `<article class="card" data-i="${x.i}">
   <div class="imgs"><div class="frame"><span class="lbl">Satellit</span><div class="ph sat">Satellitbillede indlæses …</div></div>
   <div class="frame"><span class="lbl">Street View</span><div class="ph sv">Street View indlæses …</div></div></div>
   <div class="body">
-   <div class="feat"><span class="badge" style="background:${st[1]}">${st[0]}</span>${x.acc!=="alle"?`<span class="badge" style="background:var(--nom)">${ACC[x.acc]}</span>`:""}</div>
-   <div><p class="name">${esc(x.n)}</p><div class="addr">${esc(x.full)} · ${esc(x.a)}${x.geo&&x.geo!=="dawa"?" · placering omtrentlig":""}</div></div>
+   <div class="feat"><span class="badge" style="background:${st[1]}">${st[0]}</span>${x.acc&&x.acc!=="alle"?`<span class="badge" style="background:var(--nom)">${ACC[x.acc]}</span>`:""}</div>
+   <div><p class="name">${esc(x.n)}</p><div class="addr">${esc(x.full)} · ${esc(x.a)}${x.g.est?" · placering omtrentlig":""}</div></div>
    ${feats(x)}
    ${x.desc?`<p class="desc">${esc(x.desc)}</p>`:""}
    <dl>${rows.map(r=>`<dt>${r[0]}</dt><dd>${r[1]}</dd>`).join("")}</dl>
@@ -298,12 +302,13 @@ function card(x){
 let map=null,layer=null,cluster=null,markers={},visible=new Set();
 const V={color:"status",size:"same",cl:false,names:false};
 try{Object.assign(V,JSON.parse(localStorage.getItem("andel_view")||"{}"));}catch(e){}
+const okV=()=>{if(!SCALES[V.color])V.color="status";if(!["same","homes","list"].includes(V.size))V.size="same";V.cl=!!V.cl;V.names=!!V.names;};
 const saveV=()=>{try{localStorage.setItem("andel_view",JSON.stringify(V));}catch(e){}};
 const AREAS=[...new Set(items.map(x=>x.a))];
 const APAL=["#e6194b","#3cb44b","#4363d8","#f58231","#911eb4","#42d4f4","#f032e6","#9a6324","#469990","#800000","#808000","#000075"];
 const SCALES={
- status:{t:"Åben for tilmelding?",f:x=>SL[x.s][2],leg:()=>["open","closed","nv"].map(k=>[SL[k][2],SL[k][0]])},
- adgang:{t:"Hvem kan skrive sig op",f:x=>({alle:"#2e7d4f",relation:"#d18a00",indstilling:"#7b4fa8",beboere:"#b3392f"})[x.acc],leg:()=>[["#2e7d4f",ACC.alle],["#d18a00",ACC.relation],["#7b4fa8",ACC.indstilling],["#b3392f",ACC.beboere]]},
+ status:{t:"Åben for tilmelding?",f:x=>x.s==="open"&&x.acc!=="alle"?"#d18a00":SL[x.s][2],leg:()=>[[SL.open[2],"Åben for alle"],["#d18a00","Åben, men med krav"],[SL.closed[2],SL.closed[0]],[SL.nv[2],SL.nv[0]]]},
+ adgang:{t:"Hvem kan skrive sig op",f:x=>({alle:"#2e7d4f",relation:"#d18a00",indstilling:"#7b4fa8",beboere:"#b3392f"})[x.acc]||"#888",leg:()=>[["#2e7d4f",ACC.alle],["#d18a00",ACC.relation],["#7b4fa8",ACC.indstilling],...(items.some(x=>x.acc==="beboere")?[["#b3392f",ACC.beboere]]:[]),["#888","lukket eller ikke oplyst"]]},
  metro:{t:"Afstand til metro",f:x=>x.dm==null?"#888":x.dm<=400?"#1b7a3d":x.dm<=600?"#5cb85c":x.dm<=1000?"#f0a020":"#c0392b",leg:()=>[["#1b7a3d","≤ 400 m"],["#5cb85c","400–600 m"],["#f0a020","600 m–1 km"],["#c0392b","over 1 km"],["#888","ukendt"]]},
  liste:{t:"Antal på ventelisten",f:x=>x.L==null?"#888":x.L<100?"#1b7a3d":x.L<250?"#5cb85c":x.L<500?"#f0a020":x.L<1000?"#e8590c":"#b3392f",leg:()=>[["#1b7a3d","under 100"],["#5cb85c","100–249"],["#f0a020","250–499"],["#e8590c","500–999"],["#b3392f","1.000+"],["#888","ukendt"]]},
  bydel:{t:"Bydel",f:x=>APAL[AREAS.indexOf(x.a)%APAL.length],leg:()=>AREAS.map((a,i)=>[APAL[i%APAL.length],a])},
@@ -337,7 +342,7 @@ function grundkort(){
 }
 function initMap(){
   if(typeof L==="undefined"){document.getElementById("map").innerHTML='<div class="ph">Kortet kunne ikke indlæses.</div>';return;}
-  map=L.map("map",{scrollWheelZoom:false,tap:true,zoomSnap:.5}).setView([55.678,12.56],12);
+  map=L.map("map",{maxZoom:20,scrollWheelZoom:false,tap:true,zoomSnap:.5}).setView([55.678,12.56],12);
   const E="https://server.arcgisonline.com/ArcGIS/rest/services/",cd="https://{s}.basemaps.cartocdn.com/";
   const t=(u,o)=>L.tileLayer(u,Object.assign({maxZoom:19},o));
   const sat=t(E+"World_Imagery/MapServer/tile/{z}/{y}/{x}",{attribution:"© Esri, Maxar, Earthstar"});
@@ -403,7 +408,7 @@ function fitVisible(){const pts=items.filter(x=>visible.has(x.i)).map(x=>[x.g.la
 function popup(x){const s=signup(x),st=SL[x.s];
   return `<div class="pop"><b>${esc(x.n)}</b><br><span class="mut">${esc(x.full)}</span><br>
   <span style="color:${st[2]};font-weight:650">${st[0]}</span>${x.L!=null?` · ${fmt(x.L)} på listen`:""}<br>
-  Hvem kan skrive sig op: <span style="${x.acc!=="alle"?"color:#7b4fa8;font-weight:650":""}">${x.s==="nv"&&x.acc==="alle"?"ikke oplyst":ACC[x.acc]}</span><br>
+  ${x.acc?`Hvem kan skrive sig op: <span style="${x.acc!=="alle"?"color:#7b4fa8;font-weight:650":""}">${ACC[x.acc]}</span><br>`:""}
   Metro: ${x.ms?esc(x.ms)+" · "+dist(x.md)+" (beregnet)":x.calc?esc(x.calc)+" · ca. "+dist(x.dm)+" (beregnet)":"–"}<br>
   ${x.h?x.h+" boliger":""}${x.m2?" · "+x.m2+" m² i gns.":""}${x.yr?" · opført "+x.yr:""}${x.alt?" · altan":""}${x.el?" · elevator":""}${x.sun&&x.sun[0]!=="ukendt"?"<br>☀ "+esc(x.sun[1]):""}
   ${s?`<a class="btn primary" target="_blank" rel="noopener" href="${esc(s.url)}">${s.txt}</a>`:""}
@@ -424,38 +429,16 @@ function placeMarker(x){if(!map||!markers[x.i])return;markers[x.i].setLatLng([x.
 document.addEventListener("click",e=>{const a=e.target.closest("[data-go]");if(!a)return;e.preventDefault();goCard(+a.dataset.go);});
 function goCard(i){
   let c=document.querySelector(`.card[data-i="${i}"]`);
-  if(!c){const x=items[i];if(!shown.includes(x)){document.getElementById("reset").click();c=document.querySelector(`.card[data-i="${i}"]`);}if(!c){list.insertAdjacentHTML("afterbegin",card(x));c=list.querySelector(`.card[data-i="${i}"]`);io.observe(c);}}
+  if(!c){const x=items[i];if(!shown.includes(x)){document.getElementById("reset").click();c=document.querySelector(`.card[data-i="${i}"]`);}const at=shown.indexOf(x);while(!c&&at>=page){document.getElementById("more").click();c=document.querySelector(`.card[data-i="${i}"]`);}}
   if(!c)return;c.scrollIntoView({behavior:"smooth",block:"start"});c.classList.add("hl");setTimeout(()=>c.classList.remove("hl"),2500);
 }
 
-// ---------- adresseopslag (kun i almindelig browser) ----------
-let geo={};try{geo=JSON.parse(localStorage.getItem("andel_geo_v2")||"{}");}catch(e){}
-const inKbh=g=>g&&g.lat>55.6&&g.lat<55.76&&g.lng>12.4&&g.lng<12.7;
-const pend={};
-function geocode(a){
-  if(geo[a])return Promise.resolve(geo[a]);if(pend[a])return pend[a];
-  return pend[a]=(async()=>{let g=null;
-    try{const r=await fetch("https://api.dataforsyningen.dk/adgangsadresser?struktur=mini&per_side=1&q="+encodeURIComponent(a));if(r.ok){const j=await r.json();if(j.length&&j[0].y)g={lat:j[0].y,lng:j[0].x};}}catch(e){}
-    if(!inKbh(g)){g=null;try{const r=await fetch("https://photon.komoot.io/api/?limit=1&lat=55.68&lon=12.56&q="+encodeURIComponent(a));if(r.ok){const j=await r.json();const f=j.features&&j.features[0];if(f)g={lat:f.geometry.coordinates[1],lng:f.geometry.coordinates[0]};}}catch(e){}}
-    if(!inKbh(g))g=null;if(g){geo[a]=g;try{localStorage.setItem("andel_geo_v2",JSON.stringify(geo));}catch(e){}}return g;})();
-}
-async function refineAll(){
-  const prog=document.getElementById("prog");const q=items.filter(x=>x.geo!=="dawa");let done=0;const tot=q.length;
-  const upd=()=>{const pr=items.filter(x=>!x.g.est).length;prog.textContent=`Alle ${items.length} foreninger er på kortet · `+(done<tot?`finjusterer placeringer ${done}/${tot} …`:pr===items.length?"alle placeringer er præcise":`${pr} med præcis adresse, ${items.length-pr} med omtrentlig placering`);};
-  upd();
-  let fails=0;async function w(){while(q.length&&fails<15){const x=q.shift();const g=await geocode(x.full);if(!g)fails++;if(g){x.g={lat:g.lat,lng:g.lng,est:false};if(!x.ms){const n=nearest(g.lat,g.lng);x.calc=n[0];x.dm=n[1];}placeMarker(x);}done++;upd();}}
-  await Promise.all([w(),w(),w(),w(),w()]);
-  if(q.length){const pr=items.filter(x=>!x.g.est).length;prog.textContent=`Alle ${items.length} foreninger er på kortet · adresseopslag er ikke tilgængeligt her, så ${items.length-pr} placeringer er omtrentlige`;}
-}
-
 // ---------- billeder på kortene ----------
-async function loadImgs(c){
+function loadImgs(c){
   const x=items[+c.dataset.i],q=encodeURIComponent(x.full);
   const sat=c.querySelector(".sat");if(sat)sat.outerHTML=`<iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=${q}&t=k&z=19&output=embed" title="Satellit ${esc(x.n)}"></iframe>`;
-  const g=(await geocode(x.full))||x.g;const sv=c.querySelector(".sv");
+  const g=x.g;const sv=c.querySelector(".sv");
   if(sv)sv.outerHTML=`<iframe loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?layer=c&cbll=${g.lat},${g.lng}&cbp=11,0,0,0,0&output=svembed" title="Street View ${esc(x.n)}"></iframe>`;
-  const b=c.querySelector(".sva");if(b)b.href=`https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${g.lat},${g.lng}`;
-  const su=c.querySelector(".sun");if(su)su.href=sunUrl({g});
 }
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){io.unobserve(e.target);loadImgs(e.target);}}),{rootMargin:"300px"});
 
@@ -465,10 +448,10 @@ let shown=[],page=60;
 const more=()=>shown.length>page?`<button class="btn more" id="more" style="grid-column:1/-1">Vis flere (${shown.length-page} tilbage)</button>`:"";
 list.addEventListener("click",e=>{if(e.target.id!=="more")return;const b=e.target;const nxt=shown.slice(page,page+60);page+=60;b.insertAdjacentHTML("beforebegin",nxt.map(card).join(""));b.outerHTML=more();list.querySelectorAll(".card").forEach(c=>{if(!c.dataset.o){c.dataset.o=1;io.observe(c);}});});
 function render(){
-  const q=document.getElementById("q").value.trim().toLowerCase(),so=document.getElementById("sort").value;
+  const q=norm(document.getElementById("q").value),so=document.getElementById("sort").value;
   const v=items.filter(x=>pass(x,q));
-  const key={area:x=>x.i,metro:x=>x.dm??1e9,list:x=>x.L??1e9,homes:x=>-(x.h??0),year:x=>x.yr??9999,name:x=>x.n}[so];
-  v.sort((a,b)=>{const A=key(a),B=key(b);return A<B?-1:A>B?1:0;});
+  const key={area:x=>AREAS.indexOf(x.a)*1e5+x.i,metro:x=>x.dm??1e9,list:x=>x.L??1e9,homes:x=>-(x.h??0),year:x=>x.yr??9999,name:x=>x.n.replace(/^(a\/?bf?|andelsboligforeningen|andelsforeningen|boligforeningen|foreningen)\.?\s+/i,"")}[so];
+  v.sort((a,b)=>{const A=key(a),B=key(b);return typeof A==="string"?A.localeCompare(B,"da",{numeric:true}):A<B?-1:A>B?1:a.i-b.i;});
   visible=new Set(v.map(x=>x.i));
   rebuild();drawLegend();
   shown=v;page=60;
@@ -478,14 +461,14 @@ function render(){
   document.getElementById("count").textContent=`${v.length} af ${items.length} vist`;
 }
 const cnt=k=>items.filter(x=>x.s===k).length;
-document.getElementById("stats").innerHTML=Object.keys(SL).map(k=>`<span class="stat" data-st="${k}"><span class="dot" style="background:${SL[k][1]}"></span>${SL[k][0]}: ${cnt(k)}</span>`).join("")+`<span class="stat tot">I alt: ${items.length}</span>`;
+document.getElementById("stats").innerHTML=Object.keys(SL).map(k=>`<span class="stat" data-st="${k}"><span class="dot" style="background:${SL[k][1]}"></span>${SL[k][0]}: ${cnt(k)}${k==="open"?` (heraf ${items.filter(x=>x.acc==="alle").length} for alle)`:""}</span>`).join("")+`<span class="stat tot">I alt: ${items.length}</span>`;
 document.getElementById("q").addEventListener("input",render);
 document.getElementById("sort").addEventListener("change",render);
 window.__APP={items,visible:()=>shown,F,META:typeof META!=="undefined"?META:null};
-allChips();
+okV();allChips();
 try{initMap();}catch(e){console.error(e);}
 render();
-refineAll();
+{const e=items.filter(x=>x.g.est).length;document.getElementById("prog").textContent=`Alle ${items.length} foreninger er på kortet`+(e?` · ${items.length-e} med præcis adresse, ${e} med omtrentlig placering`:" med præcis adresse");}
 }
 </script>
 </body>

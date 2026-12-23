@@ -5,7 +5,7 @@ ventelistestatus, metroafstand, faciliteter, filtre, kort-liste og KML-eksport.
 
 - **Appen:** `web/index.html` – én statisk HTML-fil. Dobbeltklik for at åbne den i Safari, Chrome eller Edge.
   Leaflet 1.9.4 og markercluster 1.5.3 (fra cdnjs.cloudflare.com) er indlejret i filen, så liste,
-  filtre og prikker virker offline. Satellitbilleder, Street View og adresseopslag kræver net.
+  filtre og prikker virker offline. Satellitbilleder og Street View kræver net.
 - **Google Earth:** `web/andelsforeninger.kml` har én mappe pr. status og en mappe med metrolinjerne.
 - **Data:** `data/recs.json` er det færdige datasæt (skema: `agents/SKEMA_recs.md`).
 
@@ -20,19 +20,36 @@ Siden er én statisk HTML-fil og kan derfor ligge på enhver webserver uden back
   Engangsopsætning: læg projektet i et offentligt GitHub-repo og vælg *Settings → Pages → Source: GitHub Actions*.
   Der skal ingen hemmeligheder eller API-nøgler til.
 - **claude.ai-artefakt:** samme fil kan udgives som artefakt. Dér blokerer indholdspolitikken eksterne billeder
-  og opslag, så siden automatisk skifter til det indlejrede grundkort (se nedenfor), og adresseopslag springes over.
+  og opslag, så siden automatisk skifter til det indlejrede grundkort (se nedenfor).
 
 `python run.py --update` er den planlagte opdatering:
 
 - `waitly → validate → build`. Alle foreningssider på Waitly i København og Frederiksberg (sitemap,
-  postnr. 1000–2720) hentes igen, når den gemte kopi er over 10 timer gammel (`--max-age-hours`), højst 1 kald/s.
+  postnr. 1000–2720, og alle sider uden postnummer i webadressen) hentes igen, når den gemte kopi er over 2,5 timer
+  gammel (`--max-age-hours`), højst 1 kald/s. Området afgøres af foreningens adresse. Enkelte foreninger ligger på Waitly
+  under et forkert postnummer; derfor kontrolleres 60 af de øvrige danske sider på skift i hver kørsel (`data/waitly_udenfor.json`).
 - `collect + match + read` (Andelsbasen, kandidatsider og foreningernes egne sider – kun til at finde foreninger
-  og hjemmesider, aldrig status) køres med, når de er over 7 dage gamle, eller med `--full`.
+  og hjemmesider, aldrig status) køres med, når de er over 7 dage gamle, eller med `--full`. De kører efter
+  statusdelen, i egne processer og med en tidsgrænse på 90 minutter. Fejler de, eller skrumper resultatet, beholdes de
+  forrige data, og der prøves igen næste dag.
 - En **midlertidig fejl** (netværk/proxy, HTTP 429 eller 5xx, robots.txt midlertidigt utilgængelig) ændrer aldrig en
   status: findes en tidligere vellykket aflæsning, bruges den med sin egen hentedato, så citat og dato passer sammen.
 - Statusreglen er deterministisk, så der kræves ingen sprogmodel. Manuelle afgørelser om tilknytning i
   `data/overrides.json` bevares.
 - `data/update_state.json` gemmer tidspunkt og optælling før/efter. Siden viser "Sidst opdateret".
+
+**Datakontrol (kørslen er ubemandet):** `pipeline/waitly.py: check` stopper kørslen, før noget gemmes eller udgives, hvis
+over 10 % af Waitly-siderne ikke kan læses, eller hvis antallet af sider, sider med ventelister, åbne, lukkede eller
+adresser ændrer sig mere end 15 % på én gang (fx fordi Waitly har fået nyt sideformat). Den sidst udgivne side bliver
+stående, og GitHub sender besked om den fejlede kørsel. Er ændringen rigtig, så kør med `--accept` (feltet *accept* i
+*Run workflow*). Kan en enkelt side ikke læses, bruges dens seneste gode aflæsning med sin egen dato i højst 14 dage.
+Er data over 3 dage gamle, viser siden en advarsel øverst.
+
+**Rettelser af kildedata:** `data/rettelser.json` fjerner dubletter og poster, der ikke er andelsboligforeninger i området,
+og retter forkerte felter og links til hjemmesider – hver med begrundelse. En rettelse gælder kun, når både id og navn passer.
+
+**Placering:** `data/adresser.json.gz` er et lokalt register med 91.976 husnumre (OpenStreetMap, ODbL). Det laves igen med
+`scripts/make_adresser.py`. Rækkefølge: husnummer i registeret → Waitlys koordinat → gadens midte → tidligere koordinat.
 
 **Indlejret grundkort:** `web/vendor/basemap.json` (hav, søer, parker, veje og jernbaner fra OpenStreetMap,
 © OpenStreetMap-bidragydere, ODbL) bygges ind i siden. Det vælges automatisk, når kortfliser ikke kan hentes.
@@ -97,7 +114,13 @@ med hver venteliste og om den er åben for offentlig tilmelding; de aflæses dir
 
 **Hvem kan skrive sig op** (`acc`) læses af navnet på den åbne liste: *alle* (ekstern/offentlig venteliste),
 *kun familie/relation* (relations-, børne-, familieliste), *kræver indstilling* eller *kun beboere* (intern liste).
+Skriver foreningen i sin Waitly-tekst et strengere krav end listens navn (»OBS. Dette er en relationsliste«), gælder teksten,
+og citatet vises på kortet (`acc_why`).
 Kortet viser alle foreningens Waitly-lister med åben/lukket og antal opskrevne.
+
+**Øvrige felter:** antal på listen, ventetid og pris vises kun fra Waitly. Gebyr vises fra Waitly-teksten; ældre beløb vises som
+*ubekræftet*. Waitlys årstal er foreningens stiftelsesår (`st`), ikke ejendommens byggeår (`yr`). Prototypens håndskrevne
+noter bruges ikke, da de ofte modsagde status.
 
 **Tilknytning** (Waitly-side ↔ forening, `pipeline/waitly.py: score`): navnet skal passe (stavevarianter som aa/å og
 A/B/Andelsboligforeningen udlignes), og intet må modsige det. Samme gade+husnummer eller samme navn i samme bydel giver
@@ -119,20 +142,18 @@ og `vdate` (aflæsningsdato). Manuelle afgørelser står med begrundelse i `data
 run.py, Makefile        kør pipelinen
 pipeline/               common (hentning/cache), collect, match, read, waitly, classify, validate, build, build_web, kml
 agents/                 instruksfiler og skemaer til underagenter (kontrakter)
-data/                   JSON pr. trin, cache, overrides.json
+data/                   JSON pr. trin, cache, overrides.json, rettelser.json, adresser.json.gz
 web/                    template.html, vendor/ (Leaflet), index.html, andelsforeninger.kml
-tests/                  unit-tests (classify, udtræk) og Playwright-test (test_web.py)
+tests/                  unit-tests, test_pipeline.py (hele opdateringen mod et stubbet net), test_web.py (Playwright) og check_data.py (konsistenstjek af data)
 reference/              prototypen
 ```
 
 ## Kendte begrænsninger
 
-- **Koordinater:** DAWA kræver nu en nøgle (svarer 401), så pipelinen bruger Waitlys koordinater, når Waitly-adressen har samme gade og husnummer, ellers prototypens koordinater eller interpolation pr. gade. Browseren forsøger at forfine placeringer ved åbning (DAWA, ellers Photon) og gemmer resultatet lokalt. Nogle nye foreninger har kun administratorens adresse i Andelsbasen; det står i noten, og placeringen er usikker.
+- **Placering:** 7 foreninger har kun en omtrentlig placering, fordi adressen mangler eller er administratorens; det står på kortet.
 - **Kortfliser, satellit og Street View** kræver net. Liste, filtre, prikker, metrolinjer og det indlejrede grundkort virker offline. Som claude.ai-artefakt vises hverken satellit eller Street View (eksterne billeder er blokeret).
-- **Første automatiske kørsel på GitHub** har ingen gemte sider. En midlertidig fejl på en side kan da give `nv` for den forening én gang. Fra anden kørsel genbruges den seneste vellykkede aflæsning.
 - **Status *Ikke oplyst*** betyder ikke, at listen er lukket – kun at Waitly ikke oplyser det. Mange foreninger har ventelisten på egen hjemmeside eller hos administratoren; kortet linker dertil.
 - **Waitly er selvmodsigende** for enkelte sider (knap uden åben liste eller omvendt); de vises som *Ikke oplyst*.
 - **Waitly-sider uden adresse** eller med administratorens adresse kan ikke altid knyttes; de tilføjes som egne foreninger, hvis de har ventelister.
-- **34 Waitly-sider vises ikke på kortet:** de har hverken ventelister eller adresse (eller kun et navn, der ikke findes i vores data), så de ville alligevel være *Ikke oplyst* og kan ikke placeres. Alle 187 Waitly-sider med ventelister står på kortet.
-- **Dubletter i vores egne data** (samme forening under to navne, fx Marienborg / Mariendalsvej 29A-37B) kobles begge til samme Waitly-side, så de viser samme status.
-- **Nye foreninger** fra Andelsbasen får id ≥ 1000 i alfabetisk rækkefølge; tilføjes der senere en ny forening, kan disse id'er rykke.
+- **Waitly-sider uden ventelister og adresse** vises ikke på kortet; de ville være *Ikke oplyst* og kan ikke placeres. Alle Waitly-sider med ventelister er på kortet (kontrolleres af `tests/check_data.py`).
+- **Nye foreninger** fra Andelsbasen får et fast id ≥ 1000 (`data/ids.json`).

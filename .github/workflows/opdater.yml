@@ -5,7 +5,7 @@ name: Opdater og udgiv
 on:
   # GitHub starter planlagte kørsler "best effort" og springer dem af og til over.
   # Derfor er der en reservekørsel 2 timer efter hver; den opdaterer kun, hvis
-  # seneste opdatering er over 6 timer gammel (se jobbet "tjek").
+  # seneste opdatering er over 3 timer gammel (se jobbet "tjek").
   schedule:
     - cron: "17 4,6 * * *"    # ca. kl. 05.17 (reserve 07.17) dansk vintertid
     - cron: "17 15,17 * * *"  # ca. kl. 16.17 (reserve 18.17) dansk vintertid
@@ -15,9 +15,13 @@ on:
         description: "Kør også collect + match (Andelsbasen)"
         type: boolean
         default: false
+      accept:
+        description: "Godkend en stor ændring, som datakontrollen har stoppet"
+        type: boolean
+        default: false
   push:
     branches: [main]
-    paths: ["pipeline/**", "web/template.html", "data/overrides.json", "tests/**", "run.py", ".github/workflows/**"]
+    paths: ["pipeline/**", "web/template.html", "data/overrides.json", "data/rettelser.json", "data/adresser.json.gz", "tests/**", "run.py", ".github/workflows/**"]
 
 permissions:
   contents: write
@@ -27,6 +31,9 @@ permissions:
 concurrency:
   group: opdater
   cancel-in-progress: false
+
+env:
+  TZ: Europe/Copenhagen  # datoer på siden er danske
 
 jobs:
   tjek:
@@ -50,7 +57,7 @@ jobs:
               age = (datetime.datetime.now() - datetime.datetime.fromisoformat(last)).total_seconds() / 3600
           except Exception:
               age = 999
-          print("run=" + ("true" if age > 6 else "false"))
+          print("run=" + ("true" if age > 3 else "false"))
           PY
         env:
           EVENT: ${{ github.event_name }}
@@ -59,9 +66,11 @@ jobs:
     needs: tjek
     if: needs.tjek.outputs.run == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main  # nyeste data, også når kørslen har ventet i kø
 
       - uses: actions/setup-python@v5
         with:
@@ -70,7 +79,7 @@ jobs:
       - name: Installér afhængigheder
         run: pip install -r requirements.txt
 
-      # Gemte sider (med hentedato) genbruges mellem kørsler; kun sider ældre end 10 t hentes igen.
+      # Gemte sider (med hentedato) genbruges mellem kørsler; Waitly-sider ældre end 2,5 t hentes igen.
       - uses: actions/cache@v4
         with:
           path: data/cache
@@ -81,7 +90,10 @@ jobs:
         run: python run.py --test
 
       - name: Opdatér data (waitly → validate → build; collect + match + read ugentligt)
-        run: python run.py --update ${{ inputs.full && '--full' || '' }}
+        run: python run.py --update ${{ inputs.full && '--full' || '' }} ${{ inputs.accept && '--accept' || '' }}
+
+      - name: Konsistenstjek af data
+        run: python tests/check_data.py
 
       - name: Browsertest af siden
         run: |
@@ -93,11 +105,12 @@ jobs:
         run: |
           git config user.name "andelsbolig-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/recs.json data/validated.json data/foreninger.json data/candidates.json \
-                  data/waitly.json data/waitly_match.json data/foreninger_waitly.json \
+          git add data/recs.json data/validated.json data/foreninger.json data/candidates.json data/ids.json data/foreninger_raw.json data/waitly_paths.txt \
+                  data/waitly.json data/waitly_match.json data/waitly_udenfor.json data/foreninger_waitly.json \
                   data/read/reads.json data/review_queue.json data/update_state.json web/index.html web/andelsforeninger.kml
           git diff --cached --quiet || git commit -m "Automatisk opdatering $(TZ=Europe/Copenhagen date '+%Y-%m-%d %H:%M')"
-          git push
+          # er der kommet en ny ændring i mellemtiden, lægges datakørslen ovenpå
+          git push || (git pull --rebase --autostash -X theirs origin main && git push)
 
       - name: Saml filerne til hjemmesiden
         run: mkdir -p _site && cp web/index.html web/andelsforeninger.kml _site/

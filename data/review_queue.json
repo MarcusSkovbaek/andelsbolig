@@ -373,6 +373,46 @@
   ]
  },
  {
+  "id": 32,
+  "n": "A/B Fru Hansens",
+  "ad": "Kronprinsessegade 68, 1306 København K",
+  "a": "Indre By",
+  "why": [
+   "status open"
+  ],
+  "s": "open",
+  "url": "https://waitly.eu/da/foreninger/koebenhavn-k-1304/a-b-fru-hansens-andelsboligforening",
+  "vq": "»Ekstern venteliste« · 253 opskrivninger · »Tilmeld dig listen«",
+  "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
+  "acc": "alle",
+  "pages": []
+ },
+ {
+  "id": 33,
+  "n": "A/B Na Tur",
+  "ad": "Turesensgade 17",
+  "a": "Indre By",
+  "why": [
+   "status open"
+  ],
+  "s": "open",
+  "url": "https://waitly.eu/da/foreninger/koebenhavn-k/a-b-na-tur",
+  "vq": "»Ekstern venteliste« · 130 opskrivninger · »Tilmeld dig listen«",
+  "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://abnatur.probo.dk",
+    "affil": true,
+    "affil_rule": "A",
+    "affil_reason": "Gade og husnummer passer (turesensgade 17)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   }
+  ]
+ },
+ {
   "id": 38,
   "n": "A/B Positiv",
   "ad": "Dronningensgade 4",
@@ -843,6 +883,31 @@
   ]
  },
  {
+  "id": 65,
+  "n": "A/B Blæsenborg",
+  "ad": "Frederikssundsvej 108",
+  "a": "Nordvest",
+  "why": [
+   "status open"
+  ],
+  "s": "open",
+  "url": "https://waitly.eu/da/foreninger/koebenhavn-nv/a-b-blaesenborg-2",
+  "vq": "»Ekstern venteliste« · 89 opskrivninger · »Tilmeld dig listen«",
+  "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://blaesenborg.probo.dk",
+    "affil": true,
+    "affil_rule": "A",
+    "affil_reason": "Gade og husnummer passer (frederikssundsvej 108)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   }
+  ]
+ },
+ {
   "id": 71,
   "n": "A/B Sønderborghus",
   "ad": "Genforeningspladsen 1",
@@ -1242,7 +1307,7 @@
   ],
   "s": "open",
   "url": "https://waitly.eu/da/foreninger/2300-koebenhavn-s/a-b-tjoerneraekken",
-  "vq": "»Ekstern venteliste« · 376 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 377 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "acc": "alle",
   "pages": [
@@ -1677,6 +1742,56 @@
   ]
  },
  {
+  "id": 119,
+  "n": "A/B Det Blå Stempel",
+  "ad": "Istedgade 107",
+  "a": "Vesterbro",
+  "why": [
+   "status open"
+  ],
+  "s": "open",
+  "url": "https://waitly.eu/da/foreninger/unlocated/a-b-det-blaa-stempel",
+  "vq": "»Ekstern venteliste« · 217 opskrivninger · »Tilmeld dig listen«",
+  "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://detblaastempel.probo.dk",
+    "affil": true,
+    "affil_rule": "A",
+    "affil_reason": "Gade og husnummer passer (istedgade 105)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   }
+  ]
+ },
+ {
+  "id": 120,
+  "n": "A/B Dybbølsgård",
+  "ad": "Dybbølsgade 18",
+  "a": "Vesterbro",
+  "why": [
+   "status open"
+  ],
+  "s": "open",
+  "url": "https://waitly.eu/da/foreninger/unlocated/a-b-dybboelsgaard",
+  "vq": "»Ekstern venteliste« · 200 opskrivninger · »Tilmeld dig listen«",
+  "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://dybboels.probo.dk",
+    "affil": true,
+    "affil_rule": "A",
+    "affil_reason": "Gade og husnummer passer (dybboelsgade 18)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   }
+  ]
+ },
+ {
   "id": 121,
   "n": "A/B Enghavevej 24-26 / Sundevedsgade 38",
   "ad": "Enghavevej 24",
@@ -1763,8 +1878,8 @@
   ],
   "s": "open",
   "url": "https://waitly.eu/da/foreninger/1610-koebenhavn-v/gammel-kongevej",
-  "vq": "»37 A - Ekstern venteliste« · 874 opskrivninger · »Tilmeld dig listen«",
-  "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (37 A - Ekstern venteliste)",
+  "vq": "»Ekstern venteliste« · 874 opskrivninger · »Tilmeld dig listen«",
+  "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "acc": "alle",
   "pages": [
    {
@@ -1899,6 +2014,31 @@
   ]
  },
  {
+  "id": 134,
+  "n": "A/B Colbjørnsensgade 31-33",
+  "ad": "Colbjørnsensgade 31",
+  "a": "Vesterbro",
+  "why": [
+   "status open"
+  ],
+  "s": "open",
+  "url": "https://waitly.eu/da/foreninger/vesterbro/a-b-colbjoernsensgade-31-33",
+  "vq": "»Ekstern venteliste« · 105 opskrivninger · »Tilmeld dig listen«",
+  "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://colbjoernsensgade31-33.probo.dk",
+    "affil": true,
+    "affil_rule": "A",
+    "affil_reason": "Gade og husnummer passer (colbjoernsensgade 31)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   }
+  ]
+ },
+ {
   "id": 135,
   "n": "A/B Gasværksvej 12 m.fl.",
   "ad": "Gasværksvej 12",
@@ -1978,7 +2118,7 @@
   "url": "https://waitly.eu/da/foreninger/1650-koebenhavn-v/a-b-istegade-140-mysundegade-26-30",
   "vq": "»Ekstern venteliste« · 355 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
-  "acc": "alle",
+  "acc": "indstilling",
   "pages": [
    {
     "url": "https://istedmysunde.probo.dk",
@@ -2231,7 +2371,7 @@
   "url": "https://waitly.eu/da/foreninger/2500-valby/a-b-dahlia-hus",
   "vq": "»Ekstern venteliste« · 344 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
-  "acc": "alle",
+  "acc": "indstilling",
   "pages": [
    {
     "url": "https://waitly.eu/da/foreninger/2500-valby/a-b-dahlia-hus",
@@ -2263,7 +2403,7 @@
   ],
   "s": "open",
   "url": "https://waitly.eu/da/foreninger/2500-valby/a-b-remisen",
-  "vq": "»Ekstern venteliste« · 545 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 546 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "acc": "alle",
   "pages": [
@@ -2646,7 +2786,7 @@
   "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-lyoevej-sprogoevej",
   "vq": "»Ekstern venteliste« · 104 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
-  "acc": "alle",
+  "acc": "relation",
   "pages": [
    {
     "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-lyoevej-sprogoevej",
@@ -2696,40 +2836,6 @@
     "affil": true,
     "affil_rule": "C",
     "affil_reason": "Foreningens eget domæne/administratorside (abmarienborg.probo.dk)",
-    "page_status": "nv",
-    "page_vq": null,
-    "s": "nv"
-   }
-  ]
- },
- {
-  "id": 208,
-  "n": "A/B Mariendalsvej 29A-37B",
-  "ad": "Mariendalsvej 29A, 2000 Frederiksberg",
-  "a": "Frederiksberg",
-  "why": [
-   "status open"
-  ],
-  "s": "open",
-  "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-marienborg",
-  "vq": "»Ekstern venteliste« · 352 opskrivninger · »Tilmeld dig listen«",
-  "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
-  "acc": "alle",
-  "pages": [
-   {
-    "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-mariendalsvej-58-til-60",
-    "affil": false,
-    "affil_rule": "anden-forening",
-    "affil_reason": "Siden viser samme gade med husnummer [58], foreningen har [29, 31, 33, 35, 37]",
-    "page_status": "nv",
-    "page_vq": null,
-    "s": "nv"
-   },
-   {
-    "url": "https://abmarienborg.probo.dk/member/login/",
-    "affil": false,
-    "affil_rule": "ingen",
-    "affil_reason": "Siden kan ikke knyttes sikkert til foreningen (hverken gade+nr, navn eller domæne)",
     "page_status": "nv",
     "page_vq": null,
     "s": "nv"
@@ -2864,65 +2970,6 @@
   ]
  },
  {
-  "id": 240,
-  "n": "Abf Bülowsvej 48 A-B",
-  "ad": "Bülowsvej 48A, 1870 Frederiksberg C",
-  "a": "Frederiksberg C",
-  "why": [
-   "Waitly-tilknytning: flere foreninger passer lige godt (alle tilknyttes) (Andelsboligforeningen Bülowsvej 48 A til B, https://waitly.eu/da/foreninger/1800-frederiksberg-c/andelsboligforeningen-bulowsvej-48-a-til-b)"
-  ],
-  "s": "nv",
-  "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/andelsboligforeningen-bulowsvej-48-a-til-b",
-  "vq": null,
-  "rule": "ingen ventelister på Waitly",
-  "acc": "alle",
-  "pages": [
-   {
-    "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/andelsboligforeningen-bulowsvej-48-a-til-b",
-    "affil": true,
-    "affil_rule": "B",
-    "affil_reason": "Waitly-navnet svarer præcist til foreningens navn",
-    "page_status": "nv",
-    "page_vq": null,
-    "s": "nv"
-   },
-   {
-    "url": "https://bulowsvej.probo.dk",
-    "affil": false,
-    "affil_rule": "postnr",
-    "affil_reason": "Sidens postnummer [2900] passer ikke til bydelen Frederiksberg C",
-    "page_status": "nv",
-    "page_vq": null,
-    "s": "nv"
-   }
-  ]
- },
- {
-  "id": 318,
-  "n": "A/B Bülowsvej 48 A til B",
-  "ad": "Vesterbrogade 164, 1800 Frederiksberg C",
-  "a": "Frederiksberg C",
-  "why": [
-   "Waitly-tilknytning: flere foreninger passer lige godt (alle tilknyttes) (Andelsboligforeningen Bülowsvej 48 A til B, https://waitly.eu/da/foreninger/1800-frederiksberg-c/andelsboligforeningen-bulowsvej-48-a-til-b)"
-  ],
-  "s": "nv",
-  "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/andelsboligforeningen-bulowsvej-48-a-til-b",
-  "vq": null,
-  "rule": "ingen ventelister på Waitly",
-  "acc": "alle",
-  "pages": [
-   {
-    "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/andelsboligforeningen-bulowsvej-48-a-til-b",
-    "affil": true,
-    "affil_rule": "A",
-    "affil_reason": "Gade og husnummer passer (vesterbrogade 164)",
-    "page_status": "nv",
-    "page_vq": null,
-    "s": "nv"
-   }
-  ]
- },
- {
   "id": 781,
   "n": "A/B Bellmansgade 7-37",
   "ad": "Bellmansgade 7, 2100 København Ø",
@@ -2932,9 +2979,9 @@
   ],
   "s": "open",
   "url": "https://waitly.eu/da/foreninger/2100-kobenhavn-o/2032-ab-bellmansgade-7-37",
-  "vq": "»Relationsventeliste« · 149 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Relationsventeliste« · 150 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Relationsventeliste)",
-  "acc": "relation",
+  "acc": "indstilling",
   "pages": [
    {
     "url": "https://waitly.eu/da/foreninger/2100-kobenhavn-o/2032-ab-bellmansgade-7-37",
@@ -2991,7 +3038,7 @@
   ],
   "s": "open",
   "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/andelsboligforeningen-jaeger",
-  "vq": "»Ekstern venteliste« · 1718 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 1717 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "acc": "alle",
   "pages": [
@@ -3163,6 +3210,31 @@
   ]
  },
  {
+  "id": 823,
+  "n": "A/B Tibirkegården",
+  "ad": "Fensmarkgade 49, 2200 København N",
+  "a": "Nørrebro",
+  "why": [
+   "status closed"
+  ],
+  "s": "closed",
+  "url": "https://waitly.eu/da/foreninger/hovedstaden/a-b-tibirkegaarden",
+  "vq": "»Intern venteliste«, »Relations venteliste« · ingen åben for tilmelding",
+  "rule": "Waitly: ventelisterne vises, men ingen er åben for tilmelding, og knappen »Tilmeld dig listen« vises ikke",
+  "acc": "relation",
+  "pages": [
+   {
+    "url": "https://tibirkegaarden.probo.dk",
+    "affil": true,
+    "affil_rule": "C",
+    "affil_reason": "Foreningens eget domæne/administratorside (tibirkegaarden.probo.dk)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   }
+  ]
+ },
+ {
   "id": 824,
   "n": "A/B Tømrerbo",
   "ad": "Tømrergade 11, 2200 København N",
@@ -3317,7 +3389,7 @@
   ],
   "s": "closed",
   "url": "https://waitly.eu/da/foreninger/2100-koebenhavn-oe/a-b-holsteinsgade-30-lipkesgade-30",
-  "vq": "»Sammenlægning«, »Intern venteliste«, »Ekstern venteliste« · ingen åben for tilmelding",
+  "vq": "»Intern venteliste - Sammenlægning«, »Intern venteliste«, »Ekstern venteliste« · ingen åben for tilmelding",
   "rule": "Waitly: ventelisterne vises, men ingen er åben for tilmelding, og knappen »Tilmeld dig listen« vises ikke",
   "acc": "alle",
   "pages": [
@@ -3401,7 +3473,7 @@
   ],
   "s": "closed",
   "url": "https://waitly.eu/da/foreninger/2100-kobenhavn-o/ab-ringkobinggarden",
-  "vq": "»Sammenlægninger og oprindeligt opskrevne før 2006«, »for andelshavere, der ønsker anden bolig i ejendommen«, ",
+  "vq": "»Intern venteliste 1 - Sammenlægninger og oprindeligt opskrevne før 2006«, »Intern venteliste 2 - for andelsha",
   "rule": "Waitly: ventelisterne vises, men ingen er åben for tilmelding, og knappen »Tilmeld dig listen« vises ikke",
   "acc": "relation",
   "pages": [
@@ -3426,7 +3498,7 @@
   ],
   "s": "open",
   "url": "https://waitly.eu/da/foreninger/2100-kobenhavn/2040-ab-ryparken",
-  "vq": "»Ekstern interesseliste« · 354 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern interesseliste« · 355 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern interesseliste)",
   "acc": "alle",
   "pages": [
@@ -3519,9 +3591,9 @@
   ],
   "s": "closed",
   "url": "https://waitly.eu/da/foreninger/2100-koebenhavn-oe/a-b-trekanten",
-  "vq": "»små lejligheder«, »store lejligheder« · ingen åben for tilmelding",
+  "vq": "»Intern venteliste - små lejligheder«, »Intern venteliste - store lejligheder« · ingen åben for tilmelding",
   "rule": "Waitly: ventelisterne vises, men ingen er åben for tilmelding, og knappen »Tilmeld dig listen« vises ikke",
-  "acc": "alle",
+  "acc": "beboere",
   "pages": [
    {
     "url": "https://waitly.eu/da/foreninger/2100-koebenhavn-oe/a-b-trekanten",
@@ -3637,6 +3709,31 @@
   ]
  },
  {
+  "id": 883,
+  "n": "A/B Nørre Søgade 15-17",
+  "ad": "Nørre Søgade 15A, 1370 København K",
+  "a": "Indre By",
+  "why": [
+   "status open"
+  ],
+  "s": "open",
+  "url": "https://waitly.eu/da/foreninger/koebenhavn-k/noerre-soegade-15-17",
+  "vq": "»Ekstern venteliste« · 158 opskrivninger · »Tilmeld dig listen«",
+  "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://waitly.eu/da/foreninger/1000-koebenhavn-k/andelsboligforeningen-noerre-soegade-33",
+    "affil": false,
+    "affil_rule": "anden-forening",
+    "affil_reason": "Siden viser samme gade med husnummer [33], foreningen har [15, 17]",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   }
+  ]
+ },
+ {
   "id": 889,
   "n": "A/B Sankt Annæ Gade 33-35",
   "ad": "Sankt Annæ Gade 33, 1416 København K",
@@ -3648,7 +3745,7 @@
   "url": "https://waitly.eu/da/foreninger/1416-koebenhavn-k/a-b-sankt-annae-gade-33-35",
   "vq": "»Relations venteliste« · 29 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Relations venteliste)",
-  "acc": "relation",
+  "acc": "indstilling",
   "pages": [
    {
     "url": "https://waitly.eu/da/foreninger/1416-koebenhavn-k/a-b-sankt-annae-gade-33-35",
@@ -3772,7 +3869,7 @@
   "url": "https://waitly.eu/da/foreninger/1656-koebenhavn-v/a-b-lutzhoefts-minde",
   "vq": "»Ekstern venteliste« · 52 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
-  "acc": "alle",
+  "acc": "relation",
   "pages": []
  },
  {
@@ -3937,6 +4034,21 @@
   "url": "https://waitly.eu/da/foreninger/1749-koebenhavn-v/a-b-kongens-bryghus",
   "vq": "»Ekstern venteliste« · 500 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
+  "acc": "alle",
+  "pages": []
+ },
+ {
+  "id": 5051,
+  "n": "A/B Hedebygård",
+  "ad": "Hedebygade 12, 1754 København V",
+  "a": "Vesterbro",
+  "why": [
+   "status closed"
+  ],
+  "s": "closed",
+  "url": "https://waitly.eu/da/foreninger/1754/a-b-hedebygaard",
+  "vq": "»Intern venteliste«, »Ekstern venteliste« · ingen åben for tilmelding",
+  "rule": "Waitly: ventelisterne vises, men ingen er åben for tilmelding, og knappen »Tilmeld dig listen« vises ikke",
   "acc": "alle",
   "pages": []
  },
@@ -4537,7 +4649,7 @@
   "url": "https://waitly.eu/da/foreninger/2400-koebenhavn-nv/a-b-groendalsvaenge",
   "vq": "»Venteliste for ekspektanter« · 433 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Venteliste for ekspektanter)",
-  "acc": "alle",
+  "acc": "relation",
   "pages": []
  },
  {
@@ -4820,7 +4932,7 @@
   ],
   "s": "open",
   "url": "https://waitly.eu/da/foreninger/2500-valby/a-b-vilhelm",
-  "vq": "»Ekstern liste« · 147 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern liste« · 146 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern liste)",
   "acc": "alle",
   "pages": []
@@ -4971,6 +5083,66 @@
   "s": "open",
   "url": "https://waitly.eu/da/foreninger/2720-vanlose/2102-ab-hyltevang",
   "vq": "»Ekstern venteliste« · 343 opskrivninger · »Tilmeld dig listen«",
+  "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
+  "acc": "alle",
+  "pages": []
+ },
+ {
+  "id": 5575,
+  "n": "Boligforeningen Sønder Boulevard",
+  "ad": "Sønder Boulevard 104, 1720 København V",
+  "a": "Vesterbro",
+  "why": [
+   "status closed"
+  ],
+  "s": "closed",
+  "url": "https://waitly.eu/da/foreninger/2740-skovlunde/skovlunde-byhave",
+  "vq": "»Intern venteliste« · ingen åben for tilmelding",
+  "rule": "Waitly: ventelisterne vises, men ingen er åben for tilmelding, og knappen »Tilmeld dig listen« vises ikke",
+  "acc": "beboere",
+  "pages": []
+ },
+ {
+  "id": 5506,
+  "n": "A/B Puggaardsgade 15",
+  "ad": "Puggaardsgade 15, 1573 København V",
+  "a": "Vesterbro",
+  "why": [
+   "status closed"
+  ],
+  "s": "closed",
+  "url": "https://waitly.eu/da/foreninger/danmark/a-b-puggaardsgade-15",
+  "vq": "»Intern venteliste«, »Relations venteliste« · ingen åben for tilmelding",
+  "rule": "Waitly: ventelisterne vises, men ingen er åben for tilmelding, og knappen »Tilmeld dig listen« vises ikke",
+  "acc": "relation",
+  "pages": []
+ },
+ {
+  "id": 5687,
+  "n": "A/B Niels Brocks Gade 6",
+  "ad": "Niels Brocks Gade 6, 1574 København V",
+  "a": "Vesterbro",
+  "why": [
+   "status open"
+  ],
+  "s": "open",
+  "url": "https://waitly.eu/da/foreninger/koebenhavn-v/a-b-niels-brocks-gade-6",
+  "vq": "»Interesseliste« · 118 opskrivninger · »Tilmeld dig listen«",
+  "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Interesseliste)",
+  "acc": "alle",
+  "pages": []
+ },
+ {
+  "id": 5436,
+  "n": "A/B Sorte Hest",
+  "ad": "Vesterbrogade 150, 1620 København V",
+  "a": "Vesterbro",
+  "why": [
+   "status open"
+  ],
+  "s": "open",
+  "url": "https://waitly.eu/da/foreninger/koebenhavn/a-b-sorte-hest",
+  "vq": "»Ekstern venteliste« · 247 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "acc": "alle",
   "pages": []

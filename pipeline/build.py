@@ -4,11 +4,8 @@ Fletter foreninger + validering til data/recs.json, beregner metroafstand og
 genererer web/index.html og web/andelsforeninger.kml.
 
 - Status, kilde, citat og dato kommer KUN fra data/validated.json.
-- Gamle statusnoter fra prototypen fjernes, og links der peger på Andelsbasen,
-  Ventelistevalg eller en anden forening (afvist tilknytning) fjernes.
-- Koordinater: seed-koordinater (omtrentlige). DAWA forsøges, hvis netværket
-  tillader det (kræver i dag nøgle → springes over). Nye foreninger uden
-  koordinater interpoleres pr. gade ud fra husnummer (start-/slutpunkt) med lille jitter.
+- Alt om ventelisten kommer fra Waitly; prototypens noter bruges ikke.
+- Placering: lokalt adresseregister (pipeline/adresser.py), ellers Waitlys koordinat, ellers omtrentligt.
 """
 from __future__ import annotations
 
@@ -20,18 +17,12 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from classify import NEVER_SOURCE, host_of, street_numbers  # noqa: E402
+import adresser
+from classify import ADMIN_SITE, NEVER_SOURCE, host_of, on_host, street_numbers  # noqa: E402
 from common import load_records, TODAY, WEB, area_for_zip, dpath, fold, load_json, save_json  # noqa: E402
+from waitly import shorten  # noqa: E402
 
-OLD_STATUS_NOTES = re.compile(
-    r"(Andelsbasen[^.]*\.?|Status ukendt\.?|Ingen venteliste-oplysninger fundet online[^.]*\.?|Intet fundet\.?|"
-    r"Hjemmeside kunne ikke hentes\.?|Kun relationsventeliste[^.]*\.?|Listen er kun for nuværende beboere[^.]*\.?|"
-    r"Waitly viser kontaktadressen[^.]*\.|Kun for beboere iflg\.?[^.]*\.?|Ingen ventelisteinfo[^.]*\.?|"
-    r"Nuværende link er[^.]*\.?|Tidligere link[^.]*\.?|Linket [^ ]+ gælder kun[^.]*\.?|"
-    r"Ingen egen venteliste fundet\.?|Listen er fyldt[^.]*\.?|Opskrivning kun i december[^.]*\.?|"
-    r"Det er ikke muligt at komme på den eksterne venteliste[^.]*\.?|Kræver (skriftlig )?indstilling[^.]*\.?)",
-    re.I,
-)
+ADDR_FLOOR = re.compile(r",\s*(?:st|kl|\d{1,2})\.?(?:\s*(?:th|tv|mf|\d+))?\.?(?=,)")
 
 
 def stations() -> list[tuple[str, float, float]]:
@@ -101,6 +92,23 @@ def interp_coords(recs: list[dict]) -> None:
             pt = (sum(p[0] for p in ps) / len(ps), sum(p[1] for p in ps) / len(ps))
         r["c"] = [round(pt[0] + rnd.uniform(-0.0004, 0.0004), 6), round(pt[1] + rnd.uniform(-0.0006, 0.0006), 6)]
         r["geo"] = "interp"
+
+
+_FAC = {"alt": re.compile(r"\baltan(?:en|er|erne)?\b", re.I), "el": re.compile(r"\belevator(?:en|er)?\b", re.I),
+        "gard": re.compile(r"\bgård(?:en|miljø\w*|anlæg\w*|have\w*)?\b|\bbaggård\b|\bhaver\b|\b(?:stor|lille|fælles|egen) have\b", re.I)}
+_NEG = re.compile(r"\b(?:ingen|uden|ikke|planlagt\w*|overvejer|mulighed for (?:at få |at etablere )?altan\w*)\b", re.I)
+
+
+def facilities_from_desc(r: dict) -> None:
+    """Faciliteter, der står ordret i foreningens beskrivelse, og ikke er benægtet i samme sætning."""
+    for s in re.split(r"(?<=[.!?])\s+", r.get("desc") or ""):
+        if _NEG.search(s):
+            continue
+        for k, rx in _FAC.items():
+            if not r.get(k) and rx.search(s):
+                r[k] = 1  # altan: 1 = nogle af boligerne, 2 = alle
+                if k == "alt" and re.search(r"\b(?:alle|samtlige) (?:andels)?(?:lejligheder|boliger)", s, re.I) and not re.search(r"undtagen|eller have", s):
+                    r[k] = 2
 
 
 def merge_facilities(out: list[dict], val: dict) -> None:
@@ -182,6 +190,52 @@ def waitly_coord(r: dict, v: dict, wpages: dict):
     return None
 
 
+def year(y, first=1600):
+    try:
+        y = abs(int(y))  # Waitly har enkelte årstal med minus foran
+    except (TypeError, ValueError):
+        return None
+    return y if first <= y <= int(TODAY[:4]) else None
+
+
+def locate(r: dict, v: dict, wpages: dict) -> None:
+    """Placering: adresseregister (OpenStreetMap) → Waitlys koordinat → gadens midte → prototypens koordinat.
+
+    geo: "adresse"/"waitly" = præcis; "gade"/"seed"/"interp" = omtrentlig."""
+    ad, name, z, area = r.get("ad") or "", r.get("n") or "", r.get("zip"), r.get("a")
+    mine, inname = street_numbers(ad), street_numbers(re.sub(r"^\s*A/?BF?\b", "", name))
+    waddr = [a["text"] for u in v.get("waitly") or [] for a in (wpages.get(u) or {}).get("addresses") or []]
+    if inname and not set(inname) & set(mine):
+        # adressen er en anden gade end den i navnet (administrator eller fejl i kilden): brug Waitlys adresse på
+        # navnets gade, hvis den findes ("A/B A.F. Beyersvej 17" lå på Bobakken 2)
+        alt = next((t for t in waddr if any(street_numbers(t).get(k, set()) & n for k, n in inname.items())), None)
+        if alt:
+            r["ad"] = ad = ADDR_FLOOR.sub("", alt)
+            r["zip"] = z = zip_of(alt) or z
+    hit = adresser.find(ad, z, area)
+    if hit and not hit[1]:
+        hit = adresser.find(name, z, area) or hit
+    if hit:
+        r["c"], r["geo"] = hit[0], "adresse" if hit[1] else "gade"
+    else:
+        wc = waitly_coord(r, v, wpages)
+        hit = adresser.find(name, z, area)
+        mid = adresser.find_street(ad, z, area) or adresser.find_street(name, z, area)
+        if wc and 55.6 < wc[0] < 55.75 and 12.44 < wc[1] < 12.66:
+            r["c"], r["geo"] = wc, "waitly"
+        elif hit:
+            r["c"], r["geo"] = hit[0], "adresse" if hit[1] else "gade"
+        elif mid:
+            r["c"], r["geo"] = mid, "gade"
+        elif r.get("c"):
+            r["geo"] = "seed"
+    if r.get("c") and not (55.6 < r["c"][0] < 55.75 and 12.44 < r["c"][1] < 12.66):
+        r["c"] = None  # uden for området: placeres omtrentligt af interp_coords
+    if r.get("admin_addr"):
+        r["geo"] = "admin"
+        r["note"] = (r["note"] + " Adressen er administratorens; foreningens egen adresse kendes ikke.").strip()
+
+
 def run(args=None) -> list[dict]:
     base = load_records()
     val = load_json("validated.json", {}) or {}
@@ -196,6 +250,7 @@ def run(args=None) -> list[dict]:
         r["s"] = s
         r["acc"] = v.get("acc") or "alle"
         r["home"] = v.get("home") or None  # foreningens egen hjemmeside (kun som link, aldrig statuskilde)
+        r["home_adm"] = on_host(r["home"], ADMIN_SITE)  # siden ligger hos administratoren
         r["lists"] = v.get("lists") or []
         r["vurl"], r["vq"], r["vdate"] = None, None, None
         if s in ("open", "closed"):
@@ -209,18 +264,12 @@ def run(args=None) -> list[dict]:
             r["src"] = "Flere Waitly-sider for foreningen viser forskellig status"
         else:
             r["src"] = "Ikke fundet på Waitly"
-        # ---- noter: fjern gamle statusnoter, tilføj nye
-        # hele sætninger med gamle statusudsagn fjernes (ikke kun et udsnit af dem)
-        sents = re.split(r"(?<=[.!?;])\s+(?=[A-ZÆØÅ0-9])", r.get("note") or "")
-        frag = re.compile(r"^\W*(?:[a-zæøå][\w.-]*|dk\)?)\W*$")  # løsrevne brudstykker fra prototypen ("praestekaervej.")
-        sents = [re.sub(r"^\s*(?:dk|com|net)\)\.?\s*", "", x) for x in sents]
-        note = " ".join(x for x in sents if x.strip() and not frag.match(x) and not OLD_STATUS_NOTES.search(x))
-        note = re.sub(r"\s{2,}", " ", note).strip(" ;.")
-        if re.fullmatch(r"[\d.\s]*", note or ""):
-            note = ""
-        notes = [note + "." if note else ""]
+        # ---- noter: kun fra pipelinen. Prototypens håndskrevne noter er udokumenterede og modsagde ofte
+        # status ("Kun intern venteliste" på en åben liste), så de vises ikke.
+        r["acc_why"] = v.get("acc_why") if s == "open" else None
+        notes = [r0.get("note") if r0.get("ny_kilde") == "waitly" else "", v.get("note") or ""]
         if s == "nv" and not r["vurl"]:
-            notes.append("Status er ikke oplyst, fordi foreningen ikke er fundet på Waitly" + (" – se foreningens egen hjemmeside." if r["home"] else "."))
+            notes.append("Status er ikke oplyst, fordi foreningen ikke er fundet på Waitly" + ((" – se foreningens side hos administratoren." if r["home_adm"] else " – se foreningens egen hjemmeside.") if r["home"] else "."))
         r["note"] = " ".join(x for x in notes if x).strip()
         # ---- link u: tilmelding (åben) eller Waitly-siden; ellers foreningens egen hjemmeside
         u = (v.get("signup") if s == "open" else None) or r["vurl"] or r["home"]
@@ -228,29 +277,28 @@ def run(args=None) -> list[dict]:
         if u and any(hu == x or hu.endswith("." + x) for x in NEVER_SOURCE):
             u = None
         r["u"] = u or None
-        # ---- fakta fra tilknyttede sider
+        # ---- fakta. Alt om ventelisten (antal, ventetid) kommer KUN fra Waitly
         f = v.get("facts") or {}
-        if "L" in f:
-            r["L"] = f["L"]
-        elif s == "nv" and r0.get("s") in ("open", "closed") and not any(p.get("affil") for p in v.get("pages", [])):
-            r["L"] = None  # tal fra en side, der ikke længere er tilknyttet
-        if f.get("h"):
-            r["h"] = f["h"]
-        if f.get("fee") and not r.get("fee"):
-            r["fee"] = f["fee"]
-        if f.get("wait") and not r.get("wait"):
-            r["wait"] = f["wait"]
+        r["L"] = f.get("L")
+        r["wait"] = f.get("wait")
+        r["wy"] = wait_years(r["wait"])
+        r["price"] = f.get("price")
+        # boliger: Waitly før prototypen før foreningens egen side (fritekst)
+        r["h"] = f.get("h_waitly") or r.get("h") or f.get("h")
+        if r["h"] is not None and not 2 <= r["h"] <= 2000:
+            r["h"] = None
+        # gebyr: Waitlys tekst, ellers et tidligere oplyst beløb, der markeres som ubekræftet
+        old = re.sub(r"\s+", " ", r.get("fee") or f.get("fee") or "").strip()
+        if len(old) > 45 or not re.search(r"\d|gratis", old, re.I):
+            old = ""  # løsrevne sætninger
+        r["fee"], r["fee_w"] = f.get("fee_waitly") or old, bool(f.get("fee_waitly"))
         if f.get("desc") and not r.get("desc"):
-            r["desc"] = re.sub(r"\s+", " ", f["desc"])[:600]
-        r["wy"] = wait_years(r.get("wait")) if r.get("wait") else None
-        r["fee"] = r.get("fee") or ""
+            r["desc"] = shorten(re.sub(r"\s+", " ", f["desc"]).strip(), 600)
+        r["st"] = year(f.get("founded"), 1850)  # stiftet (foreningen) er ikke byggeår (ejendommen)
+        r["yr"] = year(r.get("yr"))
         # ---- geo
         r["zip"] = r.get("zip") or zip_of(r.get("ad"))
-        if r.get("c"):
-            r.setdefault("geo", "seed")
-        wc = waitly_coord(r, v, wpages)
-        if wc and r.get("geo") != "dawa":
-            r["c"], r["geo"] = wc, "waitly"
+        locate(r, v, wpages)
         for k in ("h", "L", "sold", "wait", "price", "yr", "m2", "pets", "sun", "desc", "wy"):
             r.setdefault(k, None)
         for k in ("alt", "el", "gard"):
@@ -258,6 +306,8 @@ def run(args=None) -> list[dict]:
         r["desc"] = r.get("desc") or ""
         out.append(r)
     merge_facilities(out, val)
+    for r in out:
+        facilities_from_desc(r)
     interp_coords(out)
     for r in out:
         n, d = nearest(st, r["c"][0], r["c"][1])

@@ -15,6 +15,7 @@ import urllib.parse
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import common  # noqa: E402
+from classify import NOT_ANDEL_RX  # noqa: E402
 from common import area_for_zip, fold, norm_addr, norm_name, slug_name  # noqa: E402
 
 ADMIN_DOMAINS = (
@@ -157,7 +158,6 @@ def dedup_ab(raw: list[dict]) -> list[dict]:
 
 
 # ---------------------------------------------------------------- nye foreninger: dubletter og frasortering
-NOT_ANDEL_RX = re.compile(r"^(?:E/F|EF\b|Ejerforening|EJD\b|Grundejerforening|G[åa]rdlaug)|garageudlejning|g[åa]rdlauget", re.I)
 _HOUSE_RX = re.compile(r"([A-Za-zÆØÅæøåé.\- ]{3,}?)\s+(\d{1,3})(?:\s*([A-Za-z])\b)?")
 
 
@@ -301,8 +301,15 @@ def merge(seed: list[dict], ab: list[dict]) -> tuple[list[dict], dict[int, dict]
         if os.environ.get("ANDEL_VERBOSE"):
             for n in v:
                 print("     -", n)
-    nid = 1000
+    # faste id'er pr. Andelsbasen-side (data/ids.json), så en ny forening ikke flytter de andres id'er
+    ids = common.load_json("ids.json", None)
+    if ids is None:
+        ids = {r["ab_url"]: r["id"] for r in common.load_json("foreninger.json", []) or [] if r.get("ny") and r["id"] >= 1000}
+    nid = max([999, *ids.values()])
     for x in kept:
+        if x["ab_url"] not in ids:
+            ids[x["ab_url"]] = max([999, *ids.values()]) + 1
+        nid = ids[x["ab_url"]]
         z = x["zip"]
         ad, note = x["address"], ""
         name_streets = {k[0] for k in house_keys(x["name"])}
@@ -326,7 +333,7 @@ def merge(seed: list[dict], ab: list[dict]) -> tuple[list[dict], dict[int, dict]
         }
         ab_by_id[nid] = x
         recs.append(r)
-        nid += 1
+    common.save_json("ids.json", ids)
     return recs, ab_by_id
 
 

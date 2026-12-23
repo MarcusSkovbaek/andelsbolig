@@ -105,8 +105,8 @@ class WebTest(unittest.TestCase):
             self.assertTrue(page.evaluate("!!document.querySelector('.leaflet-grund-pane canvas')"), "grundkort ikke tegnet")
             base2 = page.evaluate("(()=>{const l=[...document.querySelectorAll('.leaflet-control-layers-base input')].find(x=>x.checked);return l?l.parentElement.textContent.trim():null})()")
             self.assertIn("Grundkort", base2 or "")
-            # adresseopslag blokeret: statuslinjen må ikke hænge på "finjusterer …"
-            page.wait_for_function("!/finjusterer/.test(document.getElementById('prog').textContent)", timeout=15000)
+            # placeringerne ligger i data: siden slår ikke adresser op i den besøgendes browser
+            self.assertRegex(page.text_content("#prog"), r"med præcis adresse")
             page.screenshot(path=os.path.join(SHOTS, f"accept_{w}.png"), full_page=False)
             # filterpanelet skal kunne scrolles, så alle filtre og "Nulstil" kan nås
             page.click("#fbtn")
@@ -145,22 +145,24 @@ class WebTest(unittest.TestCase):
         R = self.R
         ctx, page, errors = self.open(1440, 900)
         page.click("#fbtn")
-        # ELLER inden for gruppe: adgang = indstilling ELLER beboere
+        # ELLER inden for gruppe: adgang = indstilling ELLER relation (kun åbne lister har en adgang)
         self.chip(page, "c", "indstilling")
-        self.chip(page, "c", "beboere")
-        exp = sum(1 for r in R if r["acc"] in ("indstilling", "beboere"))
+        self.chip(page, "c", "relation")
+        exp = sum(1 for r in R if r["s"] == "open" and r["acc"] in ("indstilling", "relation"))
         self.assertEqual(self.count(page)[0], exp)
         self.assertEqual(self.legend_sum(page), exp)
         # OG på tværs: + bydel Frederiksberg ELLER Frederiksberg C
         self.chip(page, "a", "Frederiksberg")
         self.chip(page, "a", "Frederiksberg C")
-        exp2 = sum(1 for r in R if r["acc"] in ("indstilling", "beboere") and r["a"] in ("Frederiksberg", "Frederiksberg C"))
+        exp2 = sum(1 for r in R if r["s"] == "open" and r["acc"] in ("indstilling", "relation") and r["a"] in ("Frederiksberg", "Frederiksberg C"))
         self.assertEqual(self.count(page)[0], exp2)
         # Nulstil
         page.click("#reset")
         self.assertEqual(self.count(page)[0], len(R))
-        # status: fravælg nv → open + closed
-        self.chip(page, "s", "nv")
+        # status: åben ELLER lukket
+        self.chip(page, "s", "open")
+        self.assertEqual(self.count(page)[0], sum(1 for r in R if r["s"] == "open"))
+        self.chip(page, "s", "closed")
         exp3 = sum(1 for r in R if r["s"] in ("open", "closed"))
         self.assertEqual(self.count(page)[0], exp3)
         self.assertEqual(self.legend_sum(page), exp3)
@@ -176,6 +178,46 @@ class WebTest(unittest.TestCase):
         self.assertGreaterEqual(n_q, 5)
         self.assertEqual(errors, [])
         page.screenshot(path=os.path.join(SHOTS, "accept_1440_filter.png"))
+        # "Alle kan skrive sig op" må ikke tage foreninger uden kendt status med
+        page.click("#reset")
+        self.chip(page, "c", "alle")
+        self.assertEqual(self.count(page)[0], sum(1 for r in R if r["s"] == "open" and r["acc"] == "alle"))
+        page.click("#reset")
+        # direkte tilmeldingslink = Waitlys tilmelding, kun ved åbne lister
+        self.chip(page, "o", "link")
+        self.assertEqual(self.count(page)[0], sum(1 for r in R if r["s"] == "open"))
+        page.click("#reset")
+        # stavemåder: forkortelser og accenter giver samme resultat
+        for a, b in (("ndr. fasanvej", "nordre fasanvej"), ("lykkesholms alle", "lykkesholms allé"), ("gl. kongevej", "gammel kongevej")):
+            page.fill("#q", a)
+            x = self.count(page)[0]
+            page.fill("#q", b)
+            self.assertEqual(self.count(page)[0], x, a)
+            self.assertGreater(x, 0, a)
+        page.fill("#q", "")
+        # klynger uden kortfliser må ikke fryse siden (kræver maxZoom på kortet)
+        page.evaluate("localStorage.setItem('andel_view', JSON.stringify({cl:true,color:'findes-ikke'}))")
+        page.reload()
+        page.wait_for_selector(".card")
+        page.wait_for_selector("#tilewarn", state="visible", timeout=8000)
+        page.click("#fbtn")
+        self.chip(page, "s", "closed")
+        self.assertEqual(self.count(page)[0], sum(1 for r in R if r["s"] == "closed"))
+        self.assertGreater(page.evaluate("document.querySelectorAll('.marker-cluster, path.leaflet-interactive').length"), 10)
+        # "Se billeder og detaljer" for en forening langt nede må ikke give dobbelte kort
+        page.click("#reset")
+        page.evaluate("(()=>{const a=document.createElement('a');a.dataset.go=__APP.items.length-1;document.body.append(a);a.click();})()")
+        ids = page.evaluate("[...document.querySelectorAll('.card')].map(c=>c.dataset.i)")
+        self.assertEqual(len(ids), len(set(ids)))
+        self.assertIn(str(len(R) - 1), ids)
+        self.assertEqual(errors, [])
+        # sortering
+        page.select_option("#sort", "list")
+        L = page.evaluate("__APP.visible().map(x=>x.L).filter(x=>x!=null)")
+        self.assertEqual(L, sorted(L))
+        page.select_option("#sort", "metro")
+        d = page.evaluate("__APP.visible().map(x=>x.dm)")
+        self.assertEqual(d, sorted(d))
         ctx.close()
 
 
