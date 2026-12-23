@@ -645,8 +645,8 @@
   "863": [
    {
     "url": "https://waitly.eu/da/foreninger/2100-koebenhavn-oe/a-b-trekanten",
-    "p": 3,
-    "why": "samme navn i samme bydel (Waitly viser en anden adresse, fx en anden opgang eller bestyrelsens adresse)"
+    "p": 4,
+    "why": "samme navn og samme gade/husnummer (kildevaeldsgade)"
    }
   ],
   "867": [
@@ -974,8 +974,8 @@
   "825": [
    {
     "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/andelsboligforeningen-valhalla",
-    "p": 3,
-    "why": "samme navn i samme bydel (Waitly viser en anden adresse, fx en anden opgang eller bestyrelsens adresse)"
+    "p": 4,
+    "why": "samme navn og samme gade/husnummer (bragesgade)"
    }
   ],
   "826": [
