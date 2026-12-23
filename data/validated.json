@@ -5059,7 +5059,7 @@
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
   "s": "open",
-  "vq": "»Ekstern venteliste« · 377 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 376 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "signup": "https://app.waitly.dk/signup/f56ec7b5-f99f-4d9f-a35e-e3fc79fbeebd",
   "acc": "alle",
@@ -5067,7 +5067,7 @@
   "note": "",
   "kind": "waitly",
   "facts": {
-   "L": 377,
+   "L": 376,
    "wait": null,
    "founded": 2006,
    "fee_waitly": null,
@@ -5109,7 +5109,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 377,
+    "total": 376,
     "public": true
    }
   ],
@@ -8323,7 +8323,7 @@
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
   "s": "open",
-  "vq": "»Ekstern venteliste« · 546 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 545 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "signup": "https://app.waitly.dk/signup/e42623f2-48c2-40b7-b609-9b18052a74eb",
   "acc": "alle",
@@ -8331,7 +8331,7 @@
   "note": "",
   "kind": "waitly",
   "facts": {
-   "L": 546,
+   "L": 545,
    "wait": null,
    "founded": 1998,
    "fee_waitly": null,
@@ -8373,7 +8373,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 546,
+    "total": 545,
     "public": true
    }
   ],
@@ -28797,7 +28797,7 @@
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
   "s": "open",
-  "vq": "»Relationsventeliste« · 150 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Relationsventeliste« · 149 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Relationsventeliste)",
   "signup": "https://app.waitly.dk/signup/63298eef-1d21-4522-95f5-991b2045f3e8",
   "acc": "indstilling",
@@ -28805,7 +28805,7 @@
   "note": "",
   "kind": "waitly",
   "facts": {
-   "L": 150,
+   "L": 149,
    "wait": null,
    "founded": 1997,
    "fee_waitly": null,
@@ -28847,7 +28847,7 @@
    {
     "name": "Relationsventeliste",
     "kind": "relation",
-    "total": 150,
+    "total": 149,
     "public": true
    }
   ],
@@ -29786,7 +29786,7 @@
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
   "s": "open",
-  "vq": "»Ekstern venteliste« · 1717 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 1718 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "signup": "https://app.waitly.dk/signup/9e6b730a-a16b-42c2-8915-1bd9ab5ca3fd",
   "acc": "alle",
@@ -29795,7 +29795,7 @@
   "kind": "waitly",
   "facts": {
    "h": 450,
-   "L": 1717,
+   "L": 1718,
    "wait": null,
    "founded": null,
    "fee_waitly": null,
@@ -29873,7 +29873,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 1717,
+    "total": 1718,
     "public": true
    }
   ],
@@ -32292,14 +32292,14 @@
   "page_rule": "waitly-signup-knap",
   "page_vq": "Knap: “Tilmeld dig listen”",
   "s": "open",
-  "vq": "»Ekstern interesseliste« · 355 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern interesseliste« · 354 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern interesseliste)",
   "acc": "alle",
   "acc_why": null,
   "note": "",
   "kind": "waitly",
   "facts": {
-   "L": 355,
+   "L": 354,
    "wait": null,
    "founded": 1997,
    "fee_waitly": null,
@@ -32341,7 +32341,7 @@
    {
     "name": "Ekstern interesseliste",
     "kind": "alle",
-    "total": 355,
+    "total": 354,
     "public": true
    }
   ],
@@ -38725,14 +38725,14 @@
  },
  "5128": {
   "s": "open",
-  "vq": "»Ekstern liste« · 146 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern liste« · 147 opskrivninger · »Tilmeld dig listen«",
   "url": "https://waitly.eu/da/foreninger/2500-valby/a-b-vilhelm",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern liste)",
   "acc": "alle",
   "note": "",
   "id": 5128,
   "facts": {
-   "L": 146,
+   "L": 147,
    "wait": null,
    "founded": null,
    "fee_waitly": null,
@@ -38761,7 +38761,7 @@
    {
     "name": "Ekstern liste",
     "kind": "alle",
-    "total": 146,
+    "total": 147,
     "public": true
    }
   ],
