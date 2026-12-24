@@ -1,15 +1,15 @@
 {
  "last_full": "2026-12-18T10:30:58",
- "last_update": "2026-12-24T12:26:56",
+ "last_update": "2026-12-24T21:43:33",
  "counts": {
   "open": 162,
   "closed": 37,
   "nv": 840
  },
  "counts_before": {
-  "open": 161,
+  "open": 162,
   "closed": 37,
-  "nv": 841
+  "nv": 840
  },
  "full": false
 }

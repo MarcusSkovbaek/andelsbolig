@@ -2861,7 +2861,7 @@
   "note": "",
   "s": "open",
   "src": "Waitly · aflæst 24.12.2026",
-  "L": 305,
+  "L": 306,
   "sold": null,
   "wait": null,
   "price": null,
@@ -2879,7 +2879,7 @@
    12.542183
   ],
   "vurl": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/a-b-lersoegaard",
-  "vq": "»Relationsventeliste« · 305 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Relationsventeliste« · 306 opskrivninger · »Tilmeld dig listen«",
   "id": 59,
   "zip": 2200,
   "home": "https://www.abl1926.dk/",
@@ -2901,7 +2901,7 @@
    {
     "name": "Relationsventeliste",
     "kind": "relation",
-    "total": 305,
+    "total": 306,
     "public": true
    }
   ],
@@ -3525,7 +3525,7 @@
    {
     "name": "Intern venteliste",
     "kind": "beboere",
-    "total": 56,
+    "total": 55,
     "public": false
    },
    {
@@ -3738,7 +3738,7 @@
    {
     "name": "Anbefalet venteliste",
     "kind": "indstilling",
-    "total": 87,
+    "total": 86,
     "public": false
    },
    {
@@ -4020,7 +4020,7 @@
   "note": "",
   "s": "open",
   "src": "Waitly · aflæst 24.12.2026",
-  "L": 532,
+  "L": 530,
   "sold": null,
   "wait": null,
   "price": "0,82–2,45 mio. kr. · 2.300–7.500 kr./md.",
@@ -4041,7 +4041,7 @@
    12.597409
   ],
   "vurl": "https://waitly.eu/da/foreninger/2300-kobenhavn-s/2029-ab-amagervold",
-  "vq": "»Ekstern venteliste« · 532 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 530 opskrivninger · »Tilmeld dig listen«",
   "id": 81,
   "zip": 2300,
   "home": "https://amagervold.dk/",
@@ -4057,7 +4057,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 532,
+    "total": 530,
     "public": true
    }
   ],
@@ -6497,7 +6497,7 @@
    {
     "name": "Intern Venteliste",
     "kind": "beboere",
-    "total": 327,
+    "total": 328,
     "public": false
    },
    {
@@ -6570,7 +6570,7 @@
   "note": "",
   "s": "open",
   "src": "Waitly · aflæst 24.12.2026",
-  "L": 873,
+  "L": 874,
   "sold": null,
   "wait": null,
   "price": null,
@@ -6588,7 +6588,7 @@
    12.553153
   ],
   "vurl": "https://waitly.eu/da/foreninger/1610-koebenhavn-v/gammel-kongevej",
-  "vq": "»Ekstern venteliste« · 873 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 874 opskrivninger · »Tilmeld dig listen«",
   "id": 129,
   "zip": 1610,
   "home": "https://abglkongevej.probo.dk",
@@ -6604,7 +6604,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 873,
+    "total": 874,
     "public": true
    }
   ],
@@ -6627,7 +6627,7 @@
   "note": "",
   "s": "open",
   "src": "Waitly · aflæst 24.12.2026",
-  "L": 154,
+  "L": 155,
   "sold": null,
   "wait": null,
   "price": null,
@@ -6645,7 +6645,7 @@
    12.550198
   ],
   "vurl": "https://waitly.eu/da/foreninger/1650-koebenhavn-v/a-b-isto",
-  "vq": "»Ekstern venteliste« · 154 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 155 opskrivninger · »Tilmeld dig listen«",
   "id": 130,
   "zip": 1663,
   "home": "https://isto.probo.dk/",
@@ -6667,7 +6667,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 154,
+    "total": 155,
     "public": true
    }
   ],
@@ -7227,7 +7227,7 @@
    {
     "name": "Intern venteliste",
     "kind": "beboere",
-    "total": 58,
+    "total": 59,
     "public": false
    },
    {
@@ -9527,7 +9527,7 @@
    {
     "name": "Relations venteliste",
     "kind": "relation",
-    "total": 76,
+    "total": 75,
     "public": false
    }
   ],
@@ -35544,7 +35544,7 @@
   "note": "",
   "s": "open",
   "src": "Waitly · aflæst 24.12.2026",
-  "L": 149,
+  "L": 148,
   "sold": null,
   "wait": null,
   "price": "0,75–3,24 mio. kr. · 2.430–12.313 kr./md.",
@@ -35562,7 +35562,7 @@
    12.570503
   ],
   "vurl": "https://waitly.eu/da/foreninger/2100-kobenhavn-o/2032-ab-bellmansgade-7-37",
-  "vq": "»Relationsventeliste« · 149 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Relationsventeliste« · 148 opskrivninger · »Tilmeld dig listen«",
   "id": 781,
   "zip": 2100,
   "home": "https://bellmansgade.dk/",
@@ -35578,7 +35578,7 @@
    {
     "name": "Relationsventeliste",
     "kind": "relation",
-    "total": 149,
+    "total": 148,
     "public": true
    }
   ],
@@ -36509,7 +36509,7 @@
    {
     "name": "Relationsventeliste",
     "kind": "relation",
-    "total": 29,
+    "total": 28,
     "public": false
    }
   ],
@@ -38188,7 +38188,7 @@
   "note": "",
   "s": "open",
   "src": "Waitly · aflæst 24.12.2026",
-  "L": 54,
+  "L": 53,
   "sold": null,
   "wait": null,
   "price": null,
@@ -38206,7 +38206,7 @@
    12.570335
   ],
   "vurl": "https://waitly.eu/da/foreninger/2100-koebenhavn-oe/a-b-hesselminde",
-  "vq": "»Relations venteliste« · 54 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Relations venteliste« · 53 opskrivninger · »Tilmeld dig listen«",
   "id": 838,
   "zip": 2100,
   "home": "https://hesselminde.probo.dk/",
@@ -38222,7 +38222,7 @@
    {
     "name": "Relations venteliste",
     "kind": "relation",
-    "total": 54,
+    "total": 53,
     "public": true
    }
   ],
@@ -47935,7 +47935,7 @@
    {
     "name": "Relations venteliste",
     "kind": "relation",
-    "total": 196,
+    "total": 197,
     "public": false
    },
    {
