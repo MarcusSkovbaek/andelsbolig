@@ -422,7 +422,7 @@
   ],
   "s": "open",
   "url": "https://waitly.eu/da/foreninger/1420-koebenhavn-k/a-b-positiv",
-  "vq": "»Ekstern venteliste« · 813 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 814 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "acc": "alle",
   "pages": [
@@ -732,7 +732,7 @@
   ],
   "s": "open",
   "url": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/a-b-lersoegaard",
-  "vq": "»Relationsventeliste« · 303 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Relationsventeliste« · 305 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Relationsventeliste)",
   "acc": "relation",
   "pages": [
@@ -917,7 +917,7 @@
   ],
   "s": "open",
   "url": "https://waitly.eu/da/foreninger/2400-koebenhavn-nv/a-b-soenderborghus",
-  "vq": "»Ekstern venteliste« · 509 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 508 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "acc": "alle",
   "pages": [
@@ -1069,7 +1069,7 @@
   ],
   "s": "open",
   "url": "https://waitly.eu/da/foreninger/2300-kobenhavn-s/2029-ab-amagervold",
-  "vq": "»Ekstern venteliste« · 531 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 532 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "acc": "alle",
   "pages": [
@@ -1171,7 +1171,7 @@
   ],
   "s": "open",
   "url": "https://waitly.eu/da/foreninger/2300-koebenhavn-s/a-b-kornblomsten",
-  "vq": "»Ekstern venteliste« · 319 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 320 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "acc": "alle",
   "pages": [
@@ -1307,7 +1307,7 @@
   ],
   "s": "open",
   "url": "https://waitly.eu/da/foreninger/2300-koebenhavn-s/a-b-tjoerneraekken",
-  "vq": "»Ekstern venteliste« · 377 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 376 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "acc": "alle",
   "pages": [
@@ -1405,6 +1405,40 @@
     "page_status": "open",
     "page_vq": "Knap: “Skriv dig på sammenlægningsventelisten”",
     "s": "open"
+   }
+  ]
+ },
+ {
+  "id": 105,
+  "n": "A/B Svanen",
+  "ad": "Sundbyvestervej 67",
+  "a": "Amager",
+  "why": [
+   "status open"
+  ],
+  "s": "open",
+  "url": "https://waitly.eu/da/foreninger/2300-kobenhavn-s/2173-andelsboligforeningen-svanen",
+  "vq": "»Ekstern Venteliste« · 0 opskrivninger · »Tilmeld dig listen«",
+  "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern Venteliste)",
+  "acc": "alle",
+  "pages": [
+   {
+    "url": "https://absvanen.probo.dk/venteliste/",
+    "affil": true,
+    "affil_rule": "A",
+    "affil_reason": "Gade og husnummer passer (sundbyvestervej 67)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
+   },
+   {
+    "url": "https://absvanen.probo.dk",
+    "affil": true,
+    "affil_rule": "A",
+    "affil_reason": "Gade og husnummer passer (sundbyvestervej 67)",
+    "page_status": "nv",
+    "page_vq": null,
+    "s": "nv"
    }
   ]
  },
@@ -1717,7 +1751,7 @@
   ],
   "s": "open",
   "url": "https://waitly.eu/da/foreninger/2450-koebenhavn-sv/a-b-enggaarden",
-  "vq": "»Ekstern venteliste« · 251 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 250 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "acc": "alle",
   "pages": [
@@ -1751,7 +1785,7 @@
   ],
   "s": "open",
   "url": "https://waitly.eu/da/foreninger/unlocated/a-b-det-blaa-stempel",
-  "vq": "»Ekstern venteliste« · 218 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 217 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "acc": "alle",
   "pages": [
@@ -1878,7 +1912,7 @@
   ],
   "s": "open",
   "url": "https://waitly.eu/da/foreninger/1610-koebenhavn-v/gammel-kongevej",
-  "vq": "»Ekstern venteliste« · 874 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 873 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "acc": "alle",
   "pages": [
@@ -2351,7 +2385,7 @@
   ],
   "s": "open",
   "url": "https://waitly.eu/da/foreninger/2500-valby/a-b-dahlia-hus",
-  "vq": "»Ekstern venteliste« · 344 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 345 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "acc": "indstilling",
   "pages": [
@@ -2571,7 +2605,7 @@
   ],
   "s": "open",
   "url": "https://waitly.eu/da/foreninger/2720-vanloese/a-b-bakkegaarden",
-  "vq": "»Ekstern venteliste« · 223 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 222 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "acc": "alle",
   "pages": [
@@ -2893,7 +2927,7 @@
   ],
   "s": "open",
   "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/a-b-vesterbrogade-176-kochsvej-44-46",
-  "vq": "»Ekstern venteliste« · 249 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 250 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "acc": "alle",
   "pages": [
@@ -4145,7 +4179,7 @@
   ],
   "s": "open",
   "url": "https://waitly.eu/da/foreninger/2300-kobenhavn-s/2099-ab-telemarken",
-  "vq": "»Ekstern venteliste« · 85 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 86 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "acc": "alle",
   "pages": []
@@ -4385,7 +4419,7 @@
   ],
   "s": "open",
   "url": "https://waitly.eu/da/foreninger/2300-koebenhavn-s/a-b-sognefjorden",
-  "vq": "»Ekstern venteliste« · 101 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 100 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "acc": "alle",
   "pages": []
@@ -4505,7 +4539,7 @@
   ],
   "s": "open",
   "url": "https://waitly.eu/da/foreninger/2400-kobenhavn/1934-ab-skoleholdergarden-af-1997",
-  "vq": "»Ekstern venteliste« · 1501 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 1500 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "acc": "alle",
   "pages": []
@@ -4895,7 +4929,7 @@
   ],
   "s": "open",
   "url": "https://waitly.eu/da/foreninger/2500-valby/a-b-vilhelm",
-  "vq": "»Ekstern liste« · 146 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern liste« · 147 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern liste)",
   "acc": "alle",
   "pages": []
@@ -4925,7 +4959,7 @@
   ],
   "s": "open",
   "url": "https://waitly.eu/da/foreninger/2700-broenshoej/a-b-a-s-t",
-  "vq": "»Ekstern venteliste« · 131 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 130 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "acc": "alle",
   "pages": []
@@ -4955,7 +4989,7 @@
   ],
   "s": "open",
   "url": "https://waitly.eu/da/foreninger/2700-broenshoej/a-b-kabbelejevej-24-28",
-  "vq": "»Ekstern venteliste« · 123 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 122 opskrivninger · »Tilmeld dig listen«",
   "rule": "Waitly: knappen »Tilmeld dig listen« vises, og listen er åben for tilmelding (Ekstern venteliste)",
   "acc": "alle",
   "pages": []
