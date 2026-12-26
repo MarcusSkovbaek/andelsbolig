@@ -2161,7 +2161,7 @@
   "note": "",
   "s": "open",
   "src": "Waitly · aflæst 26.12.2026",
-  "L": 1996,
+  "L": 1995,
   "sold": null,
   "wait": null,
   "price": null,
@@ -2182,7 +2182,7 @@
    12.542834
   ],
   "vurl": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/a-b-hellebaekgaard",
-  "vq": "»Ekstern venteliste« · 1996 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 1995 opskrivninger · »Tilmeld dig listen«",
   "id": 45,
   "zip": 2200,
   "home": "http://hbg-kbh.dk/",
@@ -2192,7 +2192,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 1996,
+    "total": 1995,
     "public": true
    }
   ],
@@ -2924,7 +2924,7 @@
   "note": "",
   "s": "open",
   "src": "Waitly · aflæst 26.12.2026",
-  "L": 171,
+  "L": 170,
   "sold": null,
   "wait": null,
   "price": "1,40–2,40 mio. kr. · 2.500–5.300 kr./md.",
@@ -2942,7 +2942,7 @@
    12.535918
   ],
   "vurl": "https://waitly.eu/da/foreninger/2200-kobenhavn/2009-ab-bjornen",
-  "vq": "»Ekstern venteliste« · 171 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 170 opskrivninger · »Tilmeld dig listen«",
   "id": 60,
   "zip": 2200,
   "home": null,
@@ -2958,7 +2958,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 171,
+    "total": 170,
     "public": true
    }
   ],
@@ -4020,7 +4020,7 @@
   "note": "",
   "s": "open",
   "src": "Waitly · aflæst 26.12.2026",
-  "L": 530,
+  "L": 531,
   "sold": null,
   "wait": null,
   "price": "0,82–2,45 mio. kr. · 2.300–7.500 kr./md.",
@@ -4041,7 +4041,7 @@
    12.597409
   ],
   "vurl": "https://waitly.eu/da/foreninger/2300-kobenhavn-s/2029-ab-amagervold",
-  "vq": "»Ekstern venteliste« · 530 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 531 opskrivninger · »Tilmeld dig listen«",
   "id": 81,
   "zip": 2300,
   "home": "https://amagervold.dk/",
@@ -4057,7 +4057,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 530,
+    "total": 531,
     "public": true
    }
   ],
@@ -4757,7 +4757,7 @@
   "note": "",
   "s": "open",
   "src": "Waitly · aflæst 26.12.2026",
-  "L": 378,
+  "L": 379,
   "sold": null,
   "wait": null,
   "price": null,
@@ -4778,7 +4778,7 @@
    12.615919
   ],
   "vurl": "https://waitly.eu/da/foreninger/2300-koebenhavn-s/a-b-tjoerneraekken",
-  "vq": "»Ekstern venteliste« · 378 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 379 opskrivninger · »Tilmeld dig listen«",
   "id": 95,
   "zip": 2300,
   "home": "https://tjoerneraekken.probo.dk/",
@@ -4794,7 +4794,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 378,
+    "total": 379,
     "public": true
    }
   ],
@@ -5231,7 +5231,7 @@
    {
     "name": "Indstillingsliste",
     "kind": "indstilling",
-    "total": 88,
+    "total": 89,
     "public": false
    },
    {
@@ -6003,7 +6003,7 @@
   "note": "",
   "s": "open",
   "src": "Waitly · aflæst 26.12.2026",
-  "L": 250,
+  "L": 251,
   "sold": null,
   "wait": null,
   "price": null,
@@ -6024,7 +6024,7 @@
    12.527137
   ],
   "vurl": "https://waitly.eu/da/foreninger/2450-koebenhavn-sv/a-b-enggaarden",
-  "vq": "»Ekstern venteliste« · 250 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 251 opskrivninger · »Tilmeld dig listen«",
   "id": 118,
   "zip": 2450,
   "home": "https://abenggaarden.probo.dk",
@@ -6046,7 +6046,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 250,
+    "total": 251,
     "public": true
    }
   ],
@@ -6195,7 +6195,7 @@
   "note": "",
   "s": "open",
   "src": "Waitly · aflæst 26.12.2026",
-  "L": 449,
+  "L": 450,
   "sold": null,
   "wait": null,
   "price": null,
@@ -6213,7 +6213,7 @@
    12.545156
   ],
   "vurl": "https://waitly.eu/da/foreninger/1674-koebenhavn-v/a-b-tusindfryd",
-  "vq": "»Ekstern venteliste« · 449 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 450 opskrivninger · »Tilmeld dig listen«",
   "id": 121,
   "zip": 1674,
   "home": "https://tusindfryd.probo.dk/",
@@ -6223,7 +6223,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 449,
+    "total": 450,
     "public": true
    }
   ],
@@ -6469,7 +6469,7 @@
   "note": "",
   "s": "open",
   "src": "Waitly · aflæst 26.12.2026",
-  "L": 949,
+  "L": 948,
   "sold": 20,
   "wait": null,
   "price": null,
@@ -6487,7 +6487,7 @@
    12.53988
   ],
   "vurl": "https://waitly.eu/da/foreninger/1500-koebenhavn-v/andelsboligforeningen-enghaven",
-  "vq": "»Ekstern Venteliste« · 949 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern Venteliste« · 948 opskrivninger · »Tilmeld dig listen«",
   "id": 127,
   "zip": 1674,
   "home": "https://www.abenghaven.dk/",
@@ -6497,13 +6497,13 @@
    {
     "name": "Intern Venteliste",
     "kind": "beboere",
-    "total": 328,
+    "total": 327,
     "public": false
    },
    {
     "name": "Ekstern Venteliste",
     "kind": "alle",
-    "total": 949,
+    "total": 948,
     "public": true
    }
   ],
@@ -6627,7 +6627,7 @@
   "note": "",
   "s": "open",
   "src": "Waitly · aflæst 26.12.2026",
-  "L": 154,
+  "L": 155,
   "sold": null,
   "wait": null,
   "price": null,
@@ -6645,7 +6645,7 @@
    12.550198
   ],
   "vurl": "https://waitly.eu/da/foreninger/1650-koebenhavn-v/a-b-isto",
-  "vq": "»Ekstern venteliste« · 154 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 155 opskrivninger · »Tilmeld dig listen«",
   "id": 130,
   "zip": 1663,
   "home": "https://isto.probo.dk/",
@@ -6667,7 +6667,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 154,
+    "total": 155,
     "public": true
    }
   ],
@@ -7196,7 +7196,7 @@
   "note": "",
   "s": "open",
   "src": "Waitly · aflæst 26.12.2026",
-  "L": 567,
+  "L": 566,
   "sold": null,
   "wait": null,
   "price": null,
@@ -7217,7 +7217,7 @@
    12.569286
   ],
   "vurl": "https://waitly.eu/da/foreninger/2100-koebenhavn-oe/a-b-taasingegaard",
-  "vq": "»Ekstern venteliste« · 567 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 566 opskrivninger · »Tilmeld dig listen«",
   "id": 141,
   "zip": 2100,
   "home": "https://taasingegaard.probo.dk",
@@ -7239,7 +7239,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 567,
+    "total": 566,
     "public": true
    }
   ],
@@ -7262,7 +7262,7 @@
   "note": "",
   "s": "open",
   "src": "Waitly · aflæst 26.12.2026",
-  "L": 394,
+  "L": 395,
   "sold": null,
   "wait": null,
   "price": null,
@@ -7280,7 +7280,7 @@
    12.577111
   ],
   "vurl": "https://waitly.eu/da/foreninger/2100-koebenhavn-oe/a-b-oebrocentret",
-  "vq": "»Ekstern venteliste« · 394 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 395 opskrivninger · »Tilmeld dig listen«",
   "id": 142,
   "zip": 2100,
   "home": "https://obrocentret.dk/",
@@ -7296,13 +7296,13 @@
    {
     "name": "Relations venteliste",
     "kind": "relation",
-    "total": 89,
+    "total": 90,
     "public": false
    },
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 394,
+    "total": 395,
     "public": true
    }
   ],
@@ -7479,7 +7479,7 @@
   "note": "",
   "s": "open",
   "src": "Waitly · aflæst 26.12.2026",
-  "L": 236,
+  "L": 237,
   "sold": null,
   "wait": null,
   "price": "1,60–3,60 mio. kr. · 2.850–6.500 kr./md.",
@@ -7497,7 +7497,7 @@
    12.559175
   ],
   "vurl": "https://waitly.eu/da/foreninger/2100-kobenhavn/2030-ab-haraldsgarden",
-  "vq": "»Ekstern venteliste« · 236 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 237 opskrivninger · »Tilmeld dig listen«",
   "id": 146,
   "zip": null,
   "home": "https://abharaldsgaarden.probo.dk/",
@@ -7513,7 +7513,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 236,
+    "total": 237,
     "public": true
    }
   ],
@@ -7876,7 +7876,7 @@
   "note": "",
   "s": "open",
   "src": "Waitly · aflæst 26.12.2026",
-  "L": 546,
+  "L": 547,
   "sold": null,
   "wait": null,
   "price": null,
@@ -7897,7 +7897,7 @@
    12.510698
   ],
   "vurl": "https://waitly.eu/da/foreninger/2500-valby/a-b-remisen",
-  "vq": "»Ekstern venteliste« · 546 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 547 opskrivninger · »Tilmeld dig listen«",
   "id": 153,
   "zip": 2500,
   "home": "https://abremisen.probo.dk/",
@@ -7913,7 +7913,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 546,
+    "total": 547,
     "public": true
    }
   ],
@@ -35544,7 +35544,7 @@
   "note": "",
   "s": "open",
   "src": "Waitly · aflæst 26.12.2026",
-  "L": 148,
+  "L": 149,
   "sold": null,
   "wait": null,
   "price": "0,75–3,24 mio. kr. · 2.430–12.313 kr./md.",
@@ -35562,7 +35562,7 @@
    12.570503
   ],
   "vurl": "https://waitly.eu/da/foreninger/2100-kobenhavn-o/2032-ab-bellmansgade-7-37",
-  "vq": "»Relationsventeliste« · 148 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Relationsventeliste« · 149 opskrivninger · »Tilmeld dig listen«",
   "id": 781,
   "zip": 2100,
   "home": "https://bellmansgade.dk/",
@@ -35578,7 +35578,7 @@
    {
     "name": "Relationsventeliste",
     "kind": "relation",
-    "total": 148,
+    "total": 149,
     "public": true
    }
   ],
@@ -36532,7 +36532,7 @@
   "note": "",
   "s": "open",
   "src": "Waitly · aflæst 26.12.2026",
-  "L": 1717,
+  "L": 1716,
   "sold": null,
   "wait": null,
   "price": null,
@@ -36550,7 +36550,7 @@
    12.545437
   ],
   "vurl": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/andelsboligforeningen-jaeger",
-  "vq": "»Ekstern venteliste« · 1717 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 1716 opskrivninger · »Tilmeld dig listen«",
   "id": 803,
   "zip": 2200,
   "home": "https://ab-jaeger.dk/",
@@ -36566,7 +36566,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 1717,
+    "total": 1716,
     "public": true
    }
   ],
@@ -36721,7 +36721,7 @@
   "note": "",
   "s": "open",
   "src": "Waitly · aflæst 26.12.2026",
-  "L": 174,
+  "L": 173,
   "sold": null,
   "wait": null,
   "price": null,
@@ -36739,7 +36739,7 @@
    12.544348
   ],
   "vurl": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/a-b-nannasgaard",
-  "vq": "»Ekstern venteliste« · 174 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 173 opskrivninger · »Tilmeld dig listen«",
   "id": 807,
   "zip": 2200,
   "home": "https://nannasgaard.probo.dk/",
@@ -36761,7 +36761,7 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 174,
+    "total": 173,
     "public": true
    }
   ],
@@ -44039,16 +44039,16 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 86,
+    "total": 87,
     "public": true
    }
   ],
   "vurl": "https://waitly.eu/da/foreninger/2300-kobenhavn-s/2099-ab-telemarken",
-  "vq": "»Ekstern venteliste« · 86 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 87 opskrivninger · »Tilmeld dig listen«",
   "vdate": "2026-12-26",
   "src": "Waitly · aflæst 26.12.2026",
   "acc_why": null,
-  "L": 86,
+  "L": 87,
   "wait": null,
   "wy": null,
   "price": "1,91–4,75 mio. kr. · 2.121–5.286 kr./md.",
@@ -44216,16 +44216,16 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 202,
+    "total": 203,
     "public": true
    }
   ],
   "vurl": "https://waitly.eu/da/foreninger/2300-kobenhavn-s/ab-ungarnsgade-21-25-bulgariensgade-1",
-  "vq": "»Ekstern venteliste« · 202 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 203 opskrivninger · »Tilmeld dig listen«",
   "vdate": "2026-12-26",
   "src": "Waitly · aflæst 26.12.2026",
   "acc_why": null,
-  "L": 202,
+  "L": 203,
   "wait": null,
   "wy": null,
   "price": null,
@@ -44693,7 +44693,7 @@
    {
     "name": "Intern venteliste",
     "kind": "beboere",
-    "total": 72,
+    "total": 73,
     "public": false
    },
    {
@@ -46506,16 +46506,16 @@
    {
     "name": "Ekstern",
     "kind": "alle",
-    "total": 140,
+    "total": 141,
     "public": true
    }
   ],
   "vurl": "https://waitly.eu/da/foreninger/2400-koebenhavn-nv/a-b-frederikssundsvej-14ab-og-16",
-  "vq": "»Ekstern« · 140 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern« · 141 opskrivninger · »Tilmeld dig listen«",
   "vdate": "2026-12-26",
   "src": "Waitly · aflæst 26.12.2026",
   "acc_why": null,
-  "L": 140,
+  "L": 141,
   "wait": null,
   "wy": null,
   "price": null,
@@ -47194,16 +47194,16 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 336,
+    "total": 340,
     "public": true
    }
   ],
   "vurl": "https://waitly.eu/da/foreninger/2450-kobenhavn-sv/2115-ab-sondertrandhus",
-  "vq": "»Ekstern venteliste« · 336 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 340 opskrivninger · »Tilmeld dig listen«",
   "vdate": "2026-12-26",
   "src": "Waitly · aflæst 26.12.2026",
   "acc_why": null,
-  "L": 336,
+  "L": 340,
   "wait": null,
   "wy": null,
   "price": "1,12–3,08 mio. kr. · 2.340–6.400 kr./md.",
@@ -47600,16 +47600,16 @@
    {
     "name": "Ekstern venteliste",
     "kind": "alle",
-    "total": 352,
+    "total": 353,
     "public": true
    }
   ],
   "vurl": "https://waitly.eu/da/foreninger/2500-valby/a-b-lange-carl",
-  "vq": "»Ekstern venteliste« · 352 opskrivninger · »Tilmeld dig listen«",
+  "vq": "»Ekstern venteliste« · 353 opskrivninger · »Tilmeld dig listen«",
   "vdate": "2026-12-26",
   "src": "Waitly · aflæst 26.12.2026",
   "acc_why": null,
-  "L": 352,
+  "L": 353,
   "wait": null,
   "wy": null,
   "price": null,
@@ -47929,13 +47929,13 @@
    {
     "name": "Intern venteliste",
     "kind": "beboere",
-    "total": 58,
+    "total": 59,
     "public": false
    },
    {
     "name": "Relations venteliste",
     "kind": "relation",
-    "total": 197,
+    "total": 196,
     "public": false
    },
    {
