@@ -1,6 +1,6 @@
 {
  "last_full": "2026-12-18T10:30:58",
- "last_update": "2027-01-01T13:45:20",
+ "last_update": "2027-01-01T22:44:07",
  "counts": {
   "open": 162,
   "closed": 37,
@@ -11,6 +11,6 @@
   "closed": 37,
   "nv": 840
  },
- "full": true,
+ "full": false,
  "full_failed": "2027-01-01T13:45:20"
 }
